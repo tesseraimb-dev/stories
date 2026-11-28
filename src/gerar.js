@@ -1,12 +1,11 @@
 #!/usr/bin/env node
 // Gera o story "Resumo do dia" (dólar + agro).
-// Uso: node src/gerar.js [--demo] [--data AAAA-MM-DD] [--publicar whatsapp,instagram] [--aguardar 06:00]
+// Uso: node src/gerar.js [--demo] [--data AAAA-MM-DD]
 import fs from 'node:fs';
 import path from 'node:path';
 import { chromium } from 'playwright';
 import { dolar, agrolink, fito } from './fontes.js';
 import { montarResumo } from './resumo.js';
-import { postarStory, enviarWhatsApp } from './publicar.js';
 import { montarPagina } from './pagina.js';
 
 const RAIZ = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -105,37 +104,6 @@ async function main() {
     arquivos: { storyJpg: 'resumo.jpg', storyPng: 'resumo.png', csv: 'historico.csv', json: 'cotacoes.json' } }));
   console.log('🌐 saida/site/index.html');
 
-  const destinos = String(arg('--publicar') || '').split(',').filter(Boolean);
-  if (!destinos.length) return;
-  if (demo) throw new Error('não publico dados de exemplo (--demo)');
-
-  // Gera alguns minutos antes e só publica no horário exato
-  const alvo = arg('--aguardar');
-  if (alvo) {
-    const agora = new Date();
-    const [h, m] = alvo.split(':').map(Number);
-    const hojeSP = agora.toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' });
-    const quando = new Date(`${hojeSP}T${String(h).padStart(2, '0')}:${String(m).padStart(2, '0')}:00-03:00`);
-    const ms = quando - agora;
-    if (ms > 0 && ms < 60 * 60 * 1000) {
-      console.log(`⏳ aguardando até ${alvo} (${Math.round(ms / 1000)} s)…`);
-      await new Promise((ok) => setTimeout(ok, ms));
-    }
-  }
-
-  const legenda = `Bom dia! Resumo Téssera de ${hoje.toLocaleDateString('pt-BR', { timeZone: 'America/Sao_Paulo' })}: dólar e cotações do agro em Londrina.`;
-  let falhas = 0;
-  for (const d of destinos) {
-    try {
-      if (d === 'whatsapp') console.log('📲 WhatsApp:', (await enviarWhatsApp(jpg, legenda)).join(' | '));
-      else if (d === 'instagram') console.log('📸 Story publicado no Instagram:', await postarStory(jpg));
-      else throw new Error(`destino desconhecido: ${d}`);
-    } catch (e) {
-      falhas++;
-      console.error(`❌ ${d}: ${e.message}`);
-    }
-  }
-  if (falhas) process.exit(1); // faz o GitHub avisar por e-mail que algo falhou
 }
 
 main().catch((e) => { console.error(e); process.exit(1); });

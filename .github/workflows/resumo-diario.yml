@@ -1,36 +1,25 @@
-name: Resumo diário Téssera (WhatsApp + Stories)
+name: Atualizar cotações Téssera
 
+# Gera o story e a landing page com as cotações do dia. Não posta nada:
+# a equipe abre o link no celular e salva a imagem manualmente.
 on:
   schedule:
-    # 05:40 em Brasília (08:40 UTC). O script gera o story e espera até 06:00 para publicar,
-    # absorvendo o atraso que o agendador do GitHub costuma ter.
-    - cron: "40 8 * * *"
-  workflow_dispatch:
-    inputs:
-      publicar:
-        description: "Destinos (whatsapp,instagram) — deixe vazio para só gerar a imagem"
-        default: "whatsapp,instagram"
+    - cron: "40 8 * * *"   # 05:40 em Brasília, para a página estar pronta antes das 06:00
+  workflow_dispatch: {}    # botão "Run workflow" para atualizar na hora
 
 permissions:
   contents: write
   pages: write
   id-token: write
 
-concurrency: resumo-diario
+concurrency: atualizar-cotacoes
 
 jobs:
-  resumo:
+  gerar:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 20
     env:
       TZ: America/Sao_Paulo
-      META_TOKEN: ${{ secrets.META_TOKEN }}
-      FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
-      IG_USER_ID: ${{ secrets.IG_USER_ID }}
-      WA_TOKEN: ${{ secrets.WA_TOKEN }}
-      WA_PHONE_ID: ${{ secrets.WA_PHONE_ID }}
-      WA_DESTINOS: ${{ secrets.WA_DESTINOS }}
-      WA_TEMPLATE: ${{ vars.WA_TEMPLATE }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -38,44 +27,19 @@ jobs:
           node-version: 22
       - run: npm install
       - run: npx playwright install --with-deps chromium
-
-      - name: Gerar e publicar
-        run: |
-          if [ "${{ github.event_name }}" = "schedule" ]; then
-            node src/gerar.js --publicar whatsapp,instagram --aguardar 06:00
-          elif [ -n "${{ inputs.publicar }}" ]; then
-            node src/gerar.js --publicar "${{ inputs.publicar }}"
-          else
-            node src/gerar.js
-          fi
-
-      - name: Guardar a imagem do dia
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: resumo-${{ github.run_id }}
-          path: saida/
-          retention-days: 30
-
-      - name: Preparar landing page
-        if: always()
-        uses: actions/upload-pages-artifact@v3
+      - run: node src/gerar.js
+      - uses: actions/upload-pages-artifact@v3
         with:
           path: saida/site
-
-      - name: Salvar cache e histórico das cotações
-        if: always()
+      - name: Salvar histórico das cotações
         run: |
           git config user.name "tessera-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add dados/cache-*.json dados/historico.json 2>/dev/null || true
-          git diff --cached --quiet || (git commit -m "cache de cotações $(date +%F)" && git push)
+          git add dados/cache-*.json dados/historico.json
+          git diff --cached --quiet || (git commit -m "cotações $(date +%F)" && git push)
 
-  # Publica saida/site/ no GitHub Pages (Settings → Pages → Source: GitHub Actions).
-  # Em repositório privado, o GitHub Pages exige plano pago; alternativa no CONFIGURAR.md.
-  site:
-    needs: resumo
-    if: always() && needs.resumo.result != 'cancelled'
+  publicar-pagina:
+    needs: gerar
     runs-on: ubuntu-latest
     environment:
       name: github-pages

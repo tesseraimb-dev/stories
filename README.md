@@ -34,11 +34,7 @@ Se uma fonte cair, o story usa o último valor salvo dela (`dados/cache-*.json`)
 
 
 
-## Publicação automática
+## Uso diário
 
-Todo dia às **06:00** o story é enviado no WhatsApp e publicado nos Stories do Instagram
-(`.github/workflows/resumo-diario.yml` e `src/publicar.js`). O passo a passo para ativar está em **CONFIGURAR.md**.
-
-```bash
-npm run publicar   # gera e publica agora (precisa das variáveis do CONFIGURAR.md)
-```
+A página **https://tesseraimb-dev.github.io/stories/** é atualizada todo dia por volta das 06:00. Abra no celular e salve o story.
+Detalhes em **CONFIGURAR.md**.

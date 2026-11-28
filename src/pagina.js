@@ -115,8 +115,8 @@ svg text{font:13px 'Plus Jakarta Sans',sans-serif;fill:var(--sub);paint-order:st
 .extra{background:var(--card);border-radius:16px;padding:16px 18px}
 .extra b{display:block}.extra .un{margin-bottom:6px}
 .extra .p{font-size:22px;font-weight:800;color:var(--preco);white-space:nowrap}
-.story{display:grid;grid-template-columns:auto minmax(0,1fr);gap:36px;align-items:center}
-.story img{width:min(270px,60vw);border-radius:18px;display:block;box-shadow:0 10px 30px rgb(0 0 0/.18)}
+.story{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:36px;align-items:center}
+.story a:has(img){display:block}.story img{width:100%;border-radius:18px;display:block;box-shadow:0 10px 30px rgb(0 0 0/.18)}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
 .btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:700;text-decoration:none;border:1.5px solid var(--verde)}
 .btn.cheio{background:var(--verde);color:#fff}
@@ -128,13 +128,13 @@ footer{background:var(--verde);color:#dfe8e3}
 footer .tel{white-space:nowrap;font-size:26px;font-weight:800;color:var(--creme);text-decoration:none}
 footer small{display:block;color:#9fb5a9;margin-top:14px;font-size:13px}
 @media(max-width:860px){.hero,.grade,.rod{grid-template-columns:minmax(0,1fr)}.grafico{position:static}}
-@media(max-width:600px){.story{grid-template-columns:minmax(0,1fr)}nav ul{gap:14px;font-size:14px}nav img{height:46px}
+@media(max-width:600px){.story{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center}.story .btns{justify-content:center}.story img{width:min(320px,86vw)}nav ul{gap:14px;font-size:14px}nav img{height:46px}
   th,td{padding-right:6px}.preco{font-size:17px}.data{display:none}}
 </style></head>
 <body>
 <header class="band topo"><div class="wrap">
   <nav><img src="data:image/png;base64,${logo}" alt="Téssera Negócios Imobiliários">
-    <ul><li><a href="#cotacoes">Cotações</a></li><li><a href="#story">Story do dia</a></li><li><a href="#historico">Histórico</a></li><li><a href="#contato">Contato</a></li></ul></nav>
+    <ul><li><a href="#story">Story do dia</a></li><li><a href="#cotacoes">Cotações</a></li><li><a href="#historico">Histórico</a></li><li><a href="#contato">Contato</a></li></ul></nav>
   <div class="hero">
     <div><h1>Cotações de hoje em Londrina</h1>
       <p>${esc(hojeTxt[0].toUpperCase() + hojeTxt.slice(1))} · boletim de ${dia(dataBoletim, { day: '2-digit', month: '2-digit', year: 'numeric' })} · atualizado todo dia às 06:00</p></div>
@@ -145,6 +145,16 @@ footer small{display:block;color:#9fb5a9;margin-top:14px;font-size:13px}
 </div></header>
 
 <main>
+<section class="band" id="story" style="background:var(--card)"><div class="wrap story">
+  <a href="${esc(arquivos.storyJpg)}"><img src="${esc(arquivos.storyJpg)}" alt="Story do resumo do dia: dólar e cotações do agro em Londrina"></a>
+  <div><h2>Story do dia</h2>
+    <p class="lead" style="max-width:52ch">Pronto para postar nos Stories do @tesseraimob ou enviar no WhatsApp. No celular, <b>toque e segure a imagem</b> e escolha <b>Salvar</b>, ou use o botão abaixo.</p>
+    <div class="btns"><a class="btn cheio" href="${esc(arquivos.storyJpg)}" download>Salvar story</a>
+      <a class="btn" href="${esc(arquivos.storyPng)}" download>PNG</a>
+      <a class="btn" href="${esc(arquivos.csv)}" download>Histórico em planilha (CSV)</a>
+      <a class="btn" href="${esc(arquivos.json)}" download>Dados do dia (JSON)</a></div></div>
+</div></section>
+
 <section class="band" id="cotacoes"><div class="wrap grade">
   <div><h2>Quadro de preços</h2><p class="lead">Mercado físico na praça de Londrina (PR). Grãos em saca de 60 kg; pecuária em arroba.</p>
     ${grupos.filter((g) => g.itens.length).map(tabela).join('')}</div>
@@ -158,15 +168,7 @@ ${extras.length ? `<section class="band" style="padding-top:0"><div class="wrap"
     <div class="p">R$ ${brl(e.valor)}</div><span class="${cls(e.variacaoPct)}">${seta(e.variacaoPct)} ${pct(e.variacaoPct)}</span></div>`).join('')}</div>
 </div></section>` : ''}
 
-<section class="band" id="story" style="background:var(--card)"><div class="wrap story">
-  <img src="${esc(arquivos.storyJpg)}" alt="Story do resumo do dia" loading="lazy">
-  <div><h2>Story do dia</h2>
-    <p class="lead" style="max-width:52ch">A mesma imagem que vai para o WhatsApp e para os Stories do @tesseraimob às 06:00. Baixe para compartilhar com clientes.</p>
-    <div class="btns"><a class="btn cheio" href="${esc(arquivos.storyJpg)}" download>Baixar story (JPG)</a>
-      <a class="btn" href="${esc(arquivos.storyPng)}" download>PNG</a>
-      <a class="btn" href="${esc(arquivos.csv)}" download>Histórico em planilha (CSV)</a>
-      <a class="btn" href="${esc(arquivos.json)}" download>Dados do dia (JSON)</a></div></div>
-</div></section>
+
 
 <section class="band" id="historico"><div class="wrap">
   <h2>Histórico</h2><p class="lead">Valores registrados a cada boletim. A tabela cresce um dia por vez.</p>
