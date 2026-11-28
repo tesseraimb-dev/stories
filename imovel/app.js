@@ -24,7 +24,7 @@ const params = new URLSearchParams(location.search);
 function codigoAtual() {
   const q = params.get('codigo') || params.get('cod');
   const h = location.hash.replace('#', '');
-  const c = (q || (/^[A-Za-z]{1,4}\d{2,}$/.test(h) ? h : '') || 'AP0123').toUpperCase();
+  const c = (q || (/^[A-Za-z]{1,4}\d{2,}$/.test(h) ? h : '')).toUpperCase();
   return c.replace(/[^A-Z0-9-]/g, '');
 }
 $('#busca').addEventListener('submit', e => {
@@ -39,6 +39,12 @@ addEventListener('hashchange', () => carregar());
 async function carregar() {
   const cod = codigoAtual();
   $('#cod').value = cod;
+  if (!cod) {
+    $('#app').innerHTML = `<div class="vazio"><h1>Qual imóvel você quer ver?</h1>
+      <p class="sub">Digite o código do imóvel no campo acima, por exemplo CA0183.</p></div>`;
+    $('#cod').focus();
+    return;
+  }
   try {
     const r = await fetch(`dados/${cod}.json`, { cache: 'no-cache' });
     if (!r.ok) throw new Error('nao-encontrado');
@@ -52,18 +58,20 @@ async function carregar() {
 
 /* ---------- página ---------- */
 function render(d) {
+  marcaGravada = !!d.fotosComMarca;
   const v = d.valores, m = d.medidas, c = d.condominio || {}, end = d.endereco, cor = d.corretor;
   const fins = [v.venda && 'venda', v.locacao && 'locacao'].filter(Boolean);
   const finInicial = fins.includes(params.get('finalidade')) ? params.get('finalidade') : fins[0];
-  const fachada = d.fotos.find(f => /fachada/i.test(f.legenda)) || d.fotos[d.fotos.length - 1];
+  const fachada = d.fotos.find(f => /fachada/i.test(f.legenda)) || d.fotos[d.fotos.length > 1 ? 1 : 0];
   const zapLink = fin => `https://wa.me/${cor.whatsapp}?text=${encodeURIComponent(`Olá, ${cor.nome.split(' ')[0]}! Tenho interesse ${fin === 'locacao' ? 'em alugar' : fin === 'venda' ? 'em comprar' : 'n'}o imóvel ${d.codigo} (${d.titulo}).`)}`;
 
   document.title = `${d.tipo} ${end.bairro} · ${d.codigo} · Téssera`;
   $('#onde').innerHTML = `<b>${esc(d.tipo)} · ${esc(end.bairro)}</b>${esc(end.cidade)} · ${esc(end.uf)}`;
 
   const suitesTxt = m.suites === m.quartos ? plural(m.suites, 'suíte', 'suítes') : `${plural(m.quartos, 'quarto', 'quartos')}`;
+  const rArea = m.rotuloArea || 'Área privativa', rTotal = m.rotuloAreaTotal || 'Área total';
   const capaDados = [
-    ['Área privativa', `${n1(m.areaPrivativa)} m²`, true],
+    [rArea, `${n1(m.areaPrivativa)} m²`, true],
     ['Tipologia', suitesTxt],
     ['Vagas', plural(m.vagas, 'vaga', 'vagas')],
     m.andar ? ['Andar', `${m.andar}º`] : ['Banheiros', m.banheiros],
@@ -72,7 +80,7 @@ function render(d) {
   ].filter(Boolean);
 
   const dados = [
-    ['Área privativa', `${n1(m.areaPrivativa)} m²`, true], ['Área total', m.areaTotal && `${n1(m.areaTotal)} m²`, true],
+    [rArea, `${n1(m.areaPrivativa)} m²`, true], [rTotal, m.areaTotal && `${n1(m.areaTotal)} m²`, true],
     ['Quartos', m.quartos], ['Suítes', m.suites], ['Banheiros', m.banheiros], ['Vagas', m.vagas],
     ['Andar', m.andar && `${m.andar}º`], ['Posição solar', m.posicaoSolar], ['Face', m.face], ['Situação', d.situacao],
   ].filter(x => x[1] != null && x[1] !== '');
@@ -84,7 +92,7 @@ function render(d) {
       <span class="sobre">${fins.map(f => f === 'venda' ? 'Venda' : 'Locação').join(' · ')}</span>
       <span class="barra"></span>
       <h1>${esc(d.titulo)}</h1>
-      <p class="end">${esc(end.rua)} · ${esc(end.bairro)}, ${esc(end.cidade)}/${esc(end.uf)}</p>
+      <p class="end">${end.rua ? `${esc(end.rua)} · ` : ''}${esc(end.bairro)}, ${esc(end.cidade)}/${esc(end.uf)}</p>
       ${c.nome ? `<p class="chamada">${esc(c.nome)}${c.entrega ? ` · entregue em ${esc(c.entrega)}` : ''}</p>` : ''}
       <div class="pils"><span class="pilula">Cód. ${esc(d.codigo)}</span>${d.situacao ? `<span class="pilula l">${esc(d.situacao)}</span>` : ''}</div>
       <div class="capa-dados">${capaDados.map(([k, x, l]) => `<div><span class="rotulo">${esc(k)}</span><b class="num ${l ? 'l' : ''}">${esc(x)}</b></div>`).join('')}</div>
@@ -107,12 +115,13 @@ function render(d) {
     <div class="principal">
       <section class="sec desc" id="imovel">
         <div class="cab-sec"><div><h2>O imóvel</h2></div><p>${esc(d.tipo)} · ${esc(end.bairro)}</p></div>
-        ${d.descricao.map(p => `<p>${esc(p)}</p>`).join('')}
+        ${d.descricao.map(p => Array.isArray(p) ? `<ul class="lista lista-desc">${p.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p>${esc(p)}</p>`).join('')}
+        ${d.avisoDescricao ? `<p class="aviso">${esc(d.avisoDescricao)}</p>` : ''}
         <div class="dados">${dados.map(([k, x, l]) => `<div><span class="rotulo">${esc(k)}</span><b class="${l ? 'l' : ''}">${esc(x)}</b></div>`).join('')}</div>
       </section>
 
       <section class="sec" id="plantas">
-        <div class="cab-sec"><div><h2>Plantas</h2></div><p>${n1(m.areaPrivativa)} m² privativos${d.planta ? ` em ${d.planta.comodos.length} ambientes` : ''}</p></div>
+        <div class="cab-sec"><div><h2>Plantas</h2></div><p>${n1(m.areaPrivativa)} m² de ${rArea.toLowerCase()}${d.planta ? ` em ${d.planta.comodos.length} ambientes` : ''}</p></div>
         <div class="plantas">
           <div>
             ${lista(d.plantasOficiais).length ? `<div class="cartoes">${d.plantasOficiais.map((p, i) => `
@@ -136,7 +145,7 @@ function render(d) {
 
       ${d.condominio ? `<section class="sec" id="condominio">
         <div class="cab-sec"><div><h2>${esc(c.nome)}</h2></div><p>O condomínio</p></div>
-        <p style="margin:0;max-width:68ch">${esc(c.sobre)}</p>
+        ${c.sobre ? `<p style="margin:0;max-width:68ch">${esc(c.sobre)}</p>` : ''}
         <div class="ficha">${[
           ['Construtora', c.construtora], ['Entrega', c.entrega], ['Estrutura', [c.torres && plural(c.torres, 'torre', 'torres'), c.pavimentos && `${c.pavimentos} pavimentos`].filter(Boolean).join(' · ')],
           ['Unidades', [c.totalUnidades && `${c.totalUnidades} unidades`, c.unidadesPorAndar && `${c.unidadesPorAndar} por andar`].filter(Boolean).join(' · ')],
@@ -144,7 +153,7 @@ function render(d) {
         ].filter(x => x[1] != null && x[1] !== '').map(([k, x]) => `<div><span class="rotulo">${esc(k)}</span><b>${esc(x)}</b></div>`).join('')}</div>
         ${lista(d.caracteristicas?.['Condomínio']).length ? `<h3 style="margin-top:28px">Lazer e áreas comuns</h3>
           <div class="listas">${metades(d.caracteristicas['Condomínio']).map(p => `<ul class="lista">${p.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`).join('')}</div>` : ''}
-        <span class="fonte">Fonte das informações do condomínio: ${esc(d.fontes?.condominio || 'Téssera')}</span>
+        ${d.fontes?.condominio ? `<span class="fonte">Fonte das informações do condomínio: ${esc(d.fontes.condominio)}</span>` : ''}
       </section>` : ''}
 
       ${d.regiao ? regiaoHTML(d) : ''}
@@ -152,15 +161,15 @@ function render(d) {
       <section class="sec" id="ficha">
         <div class="cab-sec"><div><h2>Ficha técnica</h2></div><p>Atualizada em ${new Date(d.atualizadoEm + 'T12:00').toLocaleDateString('pt-BR')}</p></div>
         <div class="tecnica"><table><tbody>${[
-          ['Código', d.codigo], ['Tipo', d.tipo], ['Finalidade', fins.map(f => f === 'venda' ? 'Venda' : 'Locação').join(' e ')],
-          ['Área privativa', `${n1(m.areaPrivativa)} m²`], ['Área total', m.areaTotal ? `${n1(m.areaTotal)} m²` : null],
+          ['Código', d.codigo], ['Anúncio', d.tituloSite], ['Tipo', d.tipo], ['Finalidade', fins.map(f => f === 'venda' ? 'Venda' : 'Locação').join(' e ')],
+          [rArea, `${n1(m.areaPrivativa)} m²`], [rTotal, m.areaTotal ? `${n1(m.areaTotal)} m²` : null],
           ['Quartos', `${m.quartos}${m.suites ? ` (${plural(m.suites, 'suíte', 'suítes')})` : ''}`], ['Banheiros', m.banheiros], ['Vagas de garagem', m.vagas],
           ['Andar', m.andar ? `${m.andar}º` : null], ['Posição solar', m.posicaoSolar],
-          ['Valor de venda', v.venda ? brl(v.venda) : null], ['Valor do m² (venda)', v.venda ? brl(v.venda / m.areaPrivativa) : null],
+          ['Valor de venda', v.venda ? brl(v.venda) : null], [`Valor do m² (${rArea.toLowerCase()})`, v.venda ? brl(v.venda / m.areaPrivativa) : null],
           ['Aluguel', v.locacao ? `${brl(v.locacao)} por mês` : null],
           ['Condomínio', v.condominio ? `${brl(v.condominio)} por mês` : null], ['IPTU', v.iptuAnual ? `${brl(v.iptuAnual)} por ano` : null],
           ['Edifício', c.nome], ['Construtora', c.construtora],
-          ['Endereço', `${end.rua}, ${end.bairro}, ${end.cidade}/${end.uf}${end.cep ? ', CEP ' + end.cep : ''}`],
+          ['Localização', `${end.rua ? end.rua + ', ' : ''}${end.bairro}, ${end.cidade}/${end.uf}${end.cep ? ', CEP ' + end.cep : ''}`],
         ].filter(x => x[1] != null && x[1] !== '').map(([k, x]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(x)}</td></tr>`).join('')}</tbody></table></div>
       </section>
     </div>
@@ -192,10 +201,12 @@ function render(d) {
     let topo;
     if (fin === 'venda') {
       topo = `<small class="rotulo">Valor de venda</small><div class="preco num">${brl(v.venda)}</div>
-        <div class="m2"><span class="num">${brl(v.venda / m.areaPrivativa)}</span> por m² privativo</div>`;
+        <div class="m2"><span class="num">${brl(v.venda / m.areaPrivativa)}</span> por m² de ${rArea.toLowerCase()}</div>`;
       if (v.condominio) linhas.push(['Condomínio', brl(v.condominio)]);
+      else if (c.nome) linhas.push(['Condomínio', '<span class="sub" style="font-weight:500">a consultar</span>']);
       if (iptuMes) linhas.push([`IPTU <span class="sub">(${brl(v.iptuAnual)}/ano)</span>`, brl(iptuMes)]);
-      if (linhas.length > 1) linhas.push(['Encargos mensais', brl((v.condominio || 0) + iptuMes), true]);
+      else linhas.push(['IPTU', '<span class="sub" style="font-weight:500">a consultar</span>']);
+      if (v.condominio && iptuMes) linhas.push(['Encargos mensais', brl(v.condominio + iptuMes), true]);
     } else {
       topo = `<small class="rotulo">Aluguel</small><div class="preco num">${brl(v.locacao)}<small> /mês</small></div>
         <div class="m2">Valor do aluguel, sem os encargos</div>`;
@@ -228,12 +239,13 @@ function render(d) {
 
 const metades = arr => { const k = Math.ceil(arr.length / 2); return [arr.slice(0, k), arr.slice(k)]; };
 
+let marcaGravada = false;
 function fotoBtn(f, i, cod, mais = 0) {
   return `<button class="foto" data-foto="${i}" aria-label="Abrir foto: ${esc(f.legenda)}">
     <img src="${esc(f.src)}" alt="${esc(f.legenda)}" loading="${i < 3 ? 'eager' : 'lazy'}" draggable="false">
     ${marcaDagua(cod)}${mais ? `<span class="mais">+${mais} fotos</span>` : ''}</button>`;
 }
-const marcaDagua = cod => `<span class="marca"><img src="assets/marca-branca.png" alt=""><span>Téssera · Cód. ${esc(cod)}</span></span>`;
+const marcaDagua = cod => marcaGravada ? '' : `<span class="marca"><img src="assets/marca-branca.png" alt=""><span>Téssera · Cód. ${esc(cod)}</span></span>`;
 const tempo = km => km <= 1.5 ? `${Math.max(1, Math.round(km / 5 * 60))} min a pé` : `${Math.max(2, Math.round(km / 30 * 60))} min de carro`;
 
 /* ---------- região ---------- */
@@ -243,7 +255,7 @@ function regiaoHTML(d) {
   const min = t => ps.find(p => p.tipo === t);
   const resumo = [
     [perto, 'locais a até 1 km'],
-    min('compras') && [`${n1(min('compras').km)} km`, `até ${min('compras').nome.toLowerCase()}`],
+    min('compras') && [`${n1(min('compras').km)} km`, 'do mercado mais próximo'],
     min('educacao') && [`${n1(min('educacao').km)} km`, 'da escola mais próxima'],
   ].filter(Boolean);
   const grupos = Object.keys(CATS).map(t => [t, ps.filter(p => p.tipo === t)]).filter(([, l]) => l.length);
@@ -257,8 +269,8 @@ function regiaoHTML(d) {
       </div>
     </div>
         <div class="cats">${grupos.map(([t, l]) => `<div class="cat"><h4><i style="background:${CATS[t].cor}"></i>${CATS[t].nome}</h4><ul>${l.map(p =>
-          `<li><span>${esc(p.nome)}</span><b class="num">${n1(p.km)} km<small>${tempo(p.km)}</small></b></li>`).join('')}</ul></div>`).join('')}</div>
-    <p class="aviso">Distâncias em linha reta, aproximadas. Fonte: ${esc(d.fontes?.regiao || 'Téssera')}. <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(d.endereco.lat + ',' + d.endereco.lng)}" target="_blank" rel="noopener">Ver no mapa</a></p>
+          `<li><span>${esc(p.nome)}${p.categoria ? `<small class="cat-tipo">${esc(p.categoria)}</small>` : ''}</span><b class="num">${n1(p.km)} km<small>${tempo(p.km)}</small></b></li>`).join('')}</ul></div>`).join('')}</div>
+    <p class="aviso">Distâncias em linha reta, aproximadas. Fonte: ${esc(d.fontes?.regiao || 'Téssera')}. <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(d.endereco.lat != null ? d.endereco.lat + ',' + d.endereco.lng : d.regiao.centro ? d.regiao.centro.lat + ',' + d.regiao.centro.lng : `${d.endereco.bairro}, ${d.endereco.cidade} ${d.endereco.uf}`)}" target="_blank" rel="noopener">Ver no mapa</a></p>
   </section>`;
 }
 

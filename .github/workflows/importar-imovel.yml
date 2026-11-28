@@ -1,0 +1,48 @@
+name: Importar imóvel
+
+# Busca um ou mais imóveis no site da Téssera pelo código, baixa as fotos com marca
+# d'água, monta a planta ilustrativa e a região, salva em imovel/ e republica o site.
+# Depois de rodar, o imóvel fica em:
+#   https://tesseraimb-dev.github.io/stories/imovel/?codigo=CODIGO
+on:
+  workflow_dispatch:
+    inputs:
+      codigos:
+        description: "Código(s) do imóvel, separados por espaço (ex.: CA0183 AP0456)"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency: importar-imovel
+
+jobs:
+  importar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      TZ: America/Sao_Paulo
+      CODIGOS: ${{ inputs.codigos }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install
+      - name: Importar do site da Téssera
+        run: node imovel/importar/importar.mjs $CODIGOS
+      - name: Salvar no repositório
+        run: |
+          git config user.name "tessera-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add imovel/dados imovel/fotos
+          git diff --cached --quiet || (git commit -m "imóvel: $CODIGOS" && git pull --rebase && git push)
+      - name: Republicar o site
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run resumo-diario.yml --ref "${{ github.ref_name }}"
+      - name: Links
+        run: |
+          for c in $CODIGOS; do echo "https://tesseraimb-dev.github.io/stories/imovel/?codigo=$(echo $c | tr a-z A-Z)" >> "$GITHUB_STEP_SUMMARY"; done

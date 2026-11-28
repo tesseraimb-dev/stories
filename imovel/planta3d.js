@@ -80,7 +80,7 @@ window.Planta = (() => {
     }
 
     // rótulos
-    const rotulos = p.comodos.map(r => {
+    const rotulos = p.comodos.filter(r => r.tipo !== 'circulacao').map(r => {
       const d = document.createElement('div'); d.textContent = r.nome; rot.appendChild(d);
       return { d, v: new T.Vector3(r.x + r.w / 2 - W / 2, 0.1, r.y + r.h / 2 - D / 2), area: r.w * r.h };
     });
