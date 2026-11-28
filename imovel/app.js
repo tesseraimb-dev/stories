@@ -11,7 +11,7 @@ const lista = v => (Array.isArray(v) ? v : v ? [v] : []);
 const CORES = { social: '#e9dcc4', intimo: '#d6e4da', banho: '#cfe0ea', servico: '#e6e1d8', externo: '#dfe9c9', circulacao: '#eeeeea' };
 const CATS = {
   lazer: { nome: 'Lazer', cor: '#4caf7a' },
-  compras: { nome: 'Compras', cor: '#e8781e' },
+  compras: { nome: 'Compras', cor: '#e0a85a' },
   educacao: { nome: 'Educação', cor: '#5b8def' },
   saude: { nome: 'Saúde', cor: '#e0574a' },
   servicos: { nome: 'Serviços', cor: '#b58cd9' },
@@ -280,13 +280,13 @@ function mapa(lista) {
       });
     });
     el.innerHTML = `<svg viewBox="0 0 ${W} ${H}">
-      ${aneis.map(k => `<circle cx="${cx}" cy="${cy}" r="${r(k)}" fill="none" stroke="#3d3836" stroke-width="1.5" stroke-dasharray="4 5"/>
-        <text x="${cx + 5}" y="${cy - r(k) - 5}" fill="#9d958f">${String(k).replace('.', ',')} km</text>`).join('')}
+      ${aneis.map(k => `<circle cx="${cx}" cy="${cy}" r="${r(k)}" fill="none" stroke="#2c5a47" stroke-width="1.5" stroke-dasharray="4 5"/>
+        <text x="${cx + 5}" y="${cy - r(k) - 5}" fill="#9fb5a9">${String(k).replace('.', ',')} km</text>`).join('')}
       ${pts.map(p => `<line x1="${cx}" y1="${cy}" x2="${p.x}" y2="${p.y}" stroke="${p.cor}" stroke-opacity=".35" stroke-width="1.5"/>`).join('')}
-      ${pts.map(p => `<circle cx="${p.x}" cy="${p.y}" r="7" fill="${p.cor}" stroke="#1c1a1a" stroke-width="2"><title>${esc(p.nome)}: ${n1(p.km)} km</title></circle>`).join('')}
-      <circle cx="${cx}" cy="${cy}" r="17" fill="#e8781e"/>
-      <path d="M${cx - 7} ${cy + 1} L${cx} ${cy - 6} L${cx + 7} ${cy + 1} M${cx - 5} ${cy} V${cy + 7} H${cx + 5} V${cy}" stroke="#1c1a1a" stroke-width="2" fill="none" stroke-linejoin="round"/>
-      ${tipos.map((t, i) => `<g transform="translate(14,${H - 14 - (tipos.length - 1 - i) * 18})"><circle r="5" cy="-4" fill="${CATS[t].cor}"/><text x="10" fill="#d8d2cc">${CATS[t].nome}</text></g>`).join('')}
+      ${pts.map(p => `<circle cx="${p.x}" cy="${p.y}" r="7" fill="${p.cor}" stroke="#0b2a20" stroke-width="2"><title>${esc(p.nome)}: ${n1(p.km)} km</title></circle>`).join('')}
+      <circle cx="${cx}" cy="${cy}" r="17" fill="#eadcc2"/>
+      <path d="M${cx - 7} ${cy + 1} L${cx} ${cy - 6} L${cx + 7} ${cy + 1} M${cx - 5} ${cy} V${cy + 7} H${cx + 5} V${cy}" stroke="#0b2a20" stroke-width="2" fill="none" stroke-linejoin="round"/>
+      ${tipos.map((t, i) => `<g transform="translate(14,${H - 14 - (tipos.length - 1 - i) * 18})"><circle r="5" cy="-4" fill="${CATS[t].cor}"/><text x="10" fill="#dfe8e3">${CATS[t].nome}</text></g>`).join('')}
     </svg>`;
   };
   const ro = new ResizeObserver(draw); ro.observe(el);
