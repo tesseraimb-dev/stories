@@ -1,0 +1,81 @@
+{
+  "marca": {
+    "nome": "TÉSSERA",
+    "subtitulo": "NEGÓCIOS IMOBILIÁRIOS",
+    "instagram": "@tesseraimob",
+    "telefone": "(43) 98837-0005",
+    "creci": "CRECI 8380J",
+    "cidade": "Londrina/PR"
+  },
+  "cotacoes": {
+    "comentario": "Ordem de busca de cada item: Fito App (campo 'fito' = produto na praça fitoPraca) → Agrolink (campo 'slug', praça 'praca') → valor manual em dados/cotacoes.json.",
+    "fitoPraca": "londrina-pr",
+    "graos": {
+      "titulo": "Grãos · Londrina",
+      "itens": [
+        {
+          "chave": "soja",
+          "nome": "Soja",
+          "unidade": "R$/sc 60 kg",
+          "fito": "soja",
+          "slug": "soja-em-grao-sc-60kg",
+          "praca": "Londrina (PR)"
+        },
+        {
+          "chave": "milho",
+          "nome": "Milho",
+          "unidade": "R$/sc 60 kg",
+          "fito": "milho",
+          "slug": "milho-seco-sc-60kg",
+          "praca": "Londrina (PR)"
+        },
+        {
+          "chave": "trigo",
+          "nome": "Trigo",
+          "unidade": "R$/sc 60 kg",
+          "fito": "trigo",
+          "slug": "trigo-em-grao-nacional-sc-60kg",
+          "praca": "Londrina (PR)"
+        }
+      ]
+    },
+    "pecuaria": {
+      "titulo": "Pecuária · Londrina",
+      "itens": [
+        {
+          "chave": "boi",
+          "nome": "Boi gordo",
+          "unidade": "R$/@",
+          "fito": "boi-gordo",
+          "slug": "boi-gordo-15kg",
+          "praca": "Londrina (PR)"
+        },
+        {
+          "chave": "vaca",
+          "nome": "Vaca de corte",
+          "unidade": "R$/@",
+          "fito": "vaca-corte",
+          "slug": "vaca-gorda-15kg",
+          "praca": "Londrina (PR)"
+        },
+        {
+          "chave": "novilha",
+          "nome": "Novilha",
+          "unidade": "R$/@ · média PR",
+          "slug": "novilha-gorda-15kg",
+          "praca": "media"
+        },
+        {
+          "chave": "bezerro",
+          "nome": "Bezerro nelore",
+          "unidade": "R$/@"
+        },
+        {
+          "chave": "bezerra",
+          "nome": "Bezerra nelore",
+          "unidade": "R$/@"
+        }
+      ]
+    }
+  }
+}

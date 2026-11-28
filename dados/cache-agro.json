@@ -1,0 +1,38 @@
+{
+  "soja": {
+    "praca": "Londrina (PR)",
+    "valor": 137.72,
+    "variacaoPct": 4.5,
+    "data": "2026-11-24"
+  },
+  "milho": {
+    "praca": "Londrina (PR)",
+    "valor": 53.45,
+    "variacaoPct": 4,
+    "data": "2026-11-24"
+  },
+  "trigo": {
+    "praca": "Londrina (PR)",
+    "valor": 79.06,
+    "variacaoPct": 0.5,
+    "data": "2026-11-24"
+  },
+  "boi": {
+    "praca": "Londrina (PR)",
+    "valor": 393.48,
+    "variacaoPct": 2.6,
+    "data": "2026-11-24"
+  },
+  "vaca": {
+    "praca": "Londrina (PR)",
+    "valor": 354.13,
+    "variacaoPct": 2.9,
+    "data": "2026-11-24"
+  },
+  "novilha": {
+    "valor": 386,
+    "variacaoPct": 0.5,
+    "data": "2026-11-27",
+    "praca": "média PR (21 praças)"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "comentario": "Valores digitados à mão para itens que o Agrolink não cobre no Paraná (bezerro e bezerra nelore). Deixe null para não exibir.",
+  "data": "2026-11-27",
+  "fonte": "manual",
+  "valores": {
+    "bezerro": null,
+    "bezerra": null
+  }
+}

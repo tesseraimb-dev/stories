@@ -1,0 +1,18 @@
+{
+  "name": "tessera-stories",
+  "version": "1.0.0",
+  "description": "Story diário \"Resumo do dia\" da Téssera: dólar + cotações do agro em Londrina, enviado no WhatsApp e publicado nos Stories",
+  "type": "module",
+  "scripts": {
+    "gerar": "node src/gerar.js",
+    "demo": "node src/gerar.js --demo",
+    "publicar": "node src/gerar.js --publicar whatsapp,instagram",
+    "ids": "node src/descobrir-ids.js"
+  },
+  "dependencies": {
+    "playwright": "^1.49.1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
