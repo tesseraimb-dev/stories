@@ -6,236 +6,305 @@ const esc = v => String(v ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 const brl = (v, dec = 0) => Number(v).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL', minimumFractionDigits: dec, maximumFractionDigits: dec });
 const n1 = v => Number(v).toLocaleString('pt-BR', { maximumFractionDigits: 1 });
 const plural = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
+const lista = v => (Array.isArray(v) ? v : v ? [v] : []);
 
 const CORES = { social: '#e9dcc4', intimo: '#d6e4da', banho: '#cfe0ea', servico: '#e6e1d8', externo: '#dfe9c9', circulacao: '#eeeeea' };
-const CORES_PROX = { lazer: '#2e8b57', mercado: '#c58a1b', escola: '#3b6fb6', saude: '#c2453a', compras: '#8a4fb0', centro: '#5f6b66' };
-const NOMES_PROX = { lazer: 'Lazer', mercado: 'Mercado', escola: 'Escola', saude: 'Saúde', compras: 'Compras', centro: 'Centro' };
-
+const CATS = {
+  lazer: { nome: 'Lazer', cor: '#4caf7a' },
+  compras: { nome: 'Compras', cor: '#e8781e' },
+  educacao: { nome: 'Educação', cor: '#5b8def' },
+  saude: { nome: 'Saúde', cor: '#e0574a' },
+  servicos: { nome: 'Serviços', cor: '#b58cd9' },
+  transporte: { nome: 'Transporte', cor: '#d9c24a' },
+};
 const ICONE_ZAP = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>';
 
 /* ---------- código do imóvel ---------- */
+const params = new URLSearchParams(location.search);
 function codigoAtual() {
-  const q = new URLSearchParams(location.search).get('codigo') || new URLSearchParams(location.search).get('cod');
+  const q = params.get('codigo') || params.get('cod');
   const h = location.hash.replace('#', '');
   const c = (q || (/^[A-Za-z]{1,4}\d{2,}$/.test(h) ? h : '') || 'AP0123').toUpperCase();
   return c.replace(/[^A-Z0-9-]/g, '');
 }
-
 $('#busca').addEventListener('submit', e => {
   e.preventDefault();
   const c = $('#cod').value.trim().toUpperCase().replace(/[^A-Z0-9-]/g, '');
   if (!c) return;
-  if (location.protocol.startsWith('http') && !location.hostname.endsWith('claude.ai') && !location.hostname.includes('claudeusercontent')) {
-    location.search = '?codigo=' + c;
-  } else {
-    location.hash = c; carregar();
-  }
+  if (/^https?:$/.test(location.protocol) && !/claude/.test(location.hostname)) location.search = '?codigo=' + c;
+  else { location.hash = c; carregar(); }
 });
 addEventListener('hashchange', () => carregar());
 
 async function carregar() {
   const cod = codigoAtual();
   $('#cod').value = cod;
-  const app = $('#app');
   try {
     const r = await fetch(`dados/${cod}.json`, { cache: 'no-cache' });
     if (!r.ok) throw new Error('nao-encontrado');
-    const d = await r.json();
-    render(d);
+    render(await r.json());
   } catch (e) {
-    app.innerHTML = `<div class="vazio"><h1>Imóvel ${esc(cod)} não encontrado</h1>
-      <p class="sub">Confira o código e tente de novo, ou fale com a gente no WhatsApp <b class="num">(43) 98837-0005</b>.</p></div>`;
+    $('#app').innerHTML = `<div class="vazio"><h1>Imóvel ${esc(cod)} não encontrado</h1>
+      <p class="sub">Confira o código e tente de novo, ou fale com a Téssera pelo WhatsApp.</p></div>`;
     document.title = 'Imóvel não encontrado · Téssera';
   }
 }
 
 /* ---------- página ---------- */
 function render(d) {
-  const v = d.valores, m = d.medidas, c = d.condominio || {}, end = d.endereco;
-  const iptuMes = v.iptuAnual ? v.iptuAnual / 12 : 0;
-  const totalMes = (v.condominio || 0) + iptuMes;
-  const m2 = v.venda && m.areaPrivativa ? v.venda / m.areaPrivativa : 0;
-  const zap = `https://wa.me/${d.corretor.whatsapp}?text=${encodeURIComponent(`Olá! Tenho interesse no imóvel ${d.codigo} (${d.titulo}). Podemos agendar uma visita?`)}`;
-  $('#zapTopo').href = zap;
-  document.title = `${d.tipo} ${end.bairro} · ${d.codigo} · Téssera`;
+  const v = d.valores, m = d.medidas, c = d.condominio || {}, end = d.endereco, cor = d.corretor;
+  const fins = [v.venda && 'venda', v.locacao && 'locacao'].filter(Boolean);
+  const finInicial = fins.includes(params.get('finalidade')) ? params.get('finalidade') : fins[0];
+  const fachada = d.fotos.find(f => /fachada/i.test(f.legenda)) || d.fotos[d.fotos.length - 1];
+  const zapLink = fin => `https://wa.me/${cor.whatsapp}?text=${encodeURIComponent(`Olá, ${cor.nome.split(' ')[0]}! Tenho interesse ${fin === 'locacao' ? 'em alugar' : fin === 'venda' ? 'em comprar' : 'n'}o imóvel ${d.codigo} (${d.titulo}).`)}`;
 
-  const fatos = [
-    [n1(m.areaPrivativa), 'm²', 'área privativa'],
-    [m.quartos, '', m.suites === m.quartos ? 'suítes' : m.suites ? `quartos, ${plural(m.suites, 'suíte', 'suítes')}` : 'quartos'],
-    [m.banheiros, '', 'banheiros'],
-    [m.vagas, '', m.vagas === 1 ? 'vaga' : 'vagas'],
-    m.andar ? [m.andar + 'º', '', 'andar'] : null,
-    m.posicaoSolar ? [m.posicaoSolar, '', 'sol'] : null,
+  document.title = `${d.tipo} ${end.bairro} · ${d.codigo} · Téssera`;
+  $('#onde').innerHTML = `<b>${esc(d.tipo)} · ${esc(end.bairro)}</b>${esc(end.cidade)} · ${esc(end.uf)}`;
+
+  const suitesTxt = m.suites === m.quartos ? plural(m.suites, 'suíte', 'suítes') : `${plural(m.quartos, 'quarto', 'quartos')}`;
+  const capaDados = [
+    ['Área privativa', `${n1(m.areaPrivativa)} m²`, true],
+    ['Tipologia', suitesTxt],
+    ['Vagas', plural(m.vagas, 'vaga', 'vagas')],
+    m.andar ? ['Andar', `${m.andar}º`] : ['Banheiros', m.banheiros],
+    v.venda ? ['Venda', brl(v.venda), true] : null,
+    v.locacao ? ['Aluguel', brl(v.locacao) + '/mês', true] : null,
   ].filter(Boolean);
 
-  const app = $('#app');
-  app.innerHTML = `
+  const dados = [
+    ['Área privativa', `${n1(m.areaPrivativa)} m²`, true], ['Área total', m.areaTotal && `${n1(m.areaTotal)} m²`, true],
+    ['Quartos', m.quartos], ['Suítes', m.suites], ['Banheiros', m.banheiros], ['Vagas', m.vagas],
+    ['Andar', m.andar && `${m.andar}º`], ['Posição solar', m.posicaoSolar], ['Face', m.face], ['Situação', d.situacao],
+  ].filter(x => x[1] != null && x[1] !== '');
+
+  $('#app').innerHTML = `
   ${d.exemplo ? '<div class="exemplo">Dados e fotos de exemplo, para aprovação do layout</div>' : ''}
-  <section class="band galeria"><div class="wrap">
-    <div class="mosaico">${d.fotos.slice(0, 5).map((f, i) => fotoBtn(f, i, d.codigo)).join('')}</div>
-    <div class="carrossel">${d.fotos.map((f, i) => fotoBtn(f, i, d.codigo)).join('')}</div>
-    <button class="vertodas" data-foto="0">${iconeGrade()} Ver as ${d.fotos.length} fotos</button>
-  </div></section>
+  <section class="capa">
+    <div class="capa-txt">
+      <span class="sobre">${fins.map(f => f === 'venda' ? 'Venda' : 'Locação').join(' · ')}</span>
+      <span class="barra"></span>
+      <h1>${esc(d.titulo)}</h1>
+      <p class="end">${esc(end.rua)} · ${esc(end.bairro)}, ${esc(end.cidade)}/${esc(end.uf)}</p>
+      ${c.nome ? `<p class="chamada">${esc(c.nome)}${c.entrega ? ` · entregue em ${esc(c.entrega)}` : ''}</p>` : ''}
+      <div class="pils"><span class="pilula">Cód. ${esc(d.codigo)}</span>${d.situacao ? `<span class="pilula l">${esc(d.situacao)}</span>` : ''}</div>
+      <div class="capa-dados">${capaDados.map(([k, x, l]) => `<div><span class="rotulo">${esc(k)}</span><b class="num ${l ? 'l' : ''}">${esc(x)}</b></div>`).join('')}</div>
+    </div>
+    <div class="capa-foto">${fotoBtn(d.fotos[0], 0, d.codigo)}</div>
+  </section>
+
+  <div class="band"><div class="wrap">
+    <div class="faixa">${d.fotos.slice(1, 6).map((f, k) => fotoBtn(f, k + 1, d.codigo, k === 4 && d.fotos.length > 6 ? d.fotos.length - 6 : 0)).join('')}</div>
+  </div></div>
 
   <div class="band"><div class="wrap corpo">
-    <div class="titulo">
-      <div class="cab"><span class="tag cod">Cód. ${esc(d.codigo)}</span><span class="tag">${esc(d.finalidade)}</span><span class="tag">${esc(d.tipo)}</span></div>
-      <h1>${esc(d.titulo)}</h1>
-      <p class="end">${esc(end.bairro)}, ${esc(end.cidade)}/${esc(end.uf)}${c.nome ? ` · ${esc(c.nome)}` : ''}</p>
-      <div class="fatos">${fatos.map(([n, u, l]) => `<div class="fato"><b>${esc(n)}${u ? ` <small>${u}</small>` : ''}</b><span>${esc(l)}</span></div>`).join('')}</div>
-    </div>
     <aside class="lateral">
       <div class="valores">
-        <small>Valor de venda</small>
-        <div class="preco num">${brl(v.venda)}</div>
-        ${m2 ? `<div class="m2"><span class="num">${brl(m2)}</span> por m² privativo</div>` : ''}
-        <div class="linhas">
-          ${v.condominio ? `<div><span>Condomínio</span><b class="num">${brl(v.condominio)}</b></div>` : ''}
-          ${v.iptuAnual ? `<div><span>IPTU <span class="sub">(${brl(v.iptuAnual)}/ano)</span></span><b class="num">${brl(iptuMes)}</b></div>` : ''}
-          ${totalMes ? `<div class="total"><span>Total mensal</span><b class="num">${brl(totalMes)}</b></div>` : ''}
-        </div>
-        <div class="aceita">${[v.aceitaFinanciamento && 'Aceita financiamento', v.fgts && 'Aceita FGTS', v.aceitaPermuta && 'Aceita permuta'].filter(Boolean).map(t => `<span>${t}</span>`).join('')}</div>
-        <a class="btn cheio" href="${zap}" target="_blank" rel="noopener">${ICONE_ZAP} Falar no WhatsApp</a>
-        <a class="btn linha" href="#financiamento">Simular financiamento</a>
-        <p class="contato-txt">${esc(d.corretor.nome)}<br><b class="num">${esc(d.corretor.telefone)}</b> · ${esc(d.corretor.creci)}</p>
+        ${fins.length > 1 ? `<div class="tabs" role="group" aria-label="Finalidade">${fins.map(f => `<button data-fin="${f}" aria-pressed="${f === finInicial}">${f === 'venda' ? 'Venda' : 'Locação'}</button>`).join('')}</div>` : ''}
+        <div class="in" id="valoresIn"></div>
       </div>
     </aside>
+
     <div class="principal">
-
-      <section class="sec desc" id="descricao">
-        <h2>Sobre o imóvel</h2>
+      <section class="sec desc" id="imovel">
+        <div class="cab-sec"><div><h2>O imóvel</h2></div><p>${esc(d.tipo)} · ${esc(end.bairro)}</p></div>
         ${d.descricao.map(p => `<p>${esc(p)}</p>`).join('')}
+        <div class="dados">${dados.map(([k, x, l]) => `<div><span class="rotulo">${esc(k)}</span><b class="${l ? 'l' : ''}">${esc(x)}</b></div>`).join('')}</div>
       </section>
 
-      <section class="sec" id="caracteristicas">
-        <h2>Características</h2>
-        <div class="carac" style="margin-top:16px">${Object.entries(d.caracteristicas).map(([g, itens]) =>
-          `<div><h3>${esc(g)}</h3><ul>${itens.map(i => `<li>${esc(i)}</li>`).join('')}</ul></div>`).join('')}</div>
-      </section>
-
-      ${d.planta ? `<section class="sec" id="planta">
-        <h2>Planta ${d.planta.ilustrativa ? 'ilustrativa' : ''}</h2>
-        <p class="lead">${n1(m.areaPrivativa)} m² privativos em ${d.planta.comodos.length} ambientes. Gire com o dedo ou o mouse.</p>
-        <div class="planta">
-          <div class="abas" role="group" aria-label="Visualização da planta">
-            <button aria-pressed="true" data-vista="3d">3D</button>
-            <button aria-pressed="false" data-vista="2d">Planta baixa</button>
-            <span class="dica">Arraste para girar · role para aproximar</span>
+      <section class="sec" id="plantas">
+        <div class="cab-sec"><div><h2>Plantas</h2></div><p>${n1(m.areaPrivativa)} m² privativos${d.planta ? ` em ${d.planta.comodos.length} ambientes` : ''}</p></div>
+        <div class="plantas">
+          <div>
+            ${lista(d.plantasOficiais).length ? `<div class="cartoes">${d.plantasOficiais.map((p, i) => `
+              <button class="cartao" data-planta="${i}"><span class="t">${esc(p.titulo)}<span>${n1(p.area)} m²</span></span><small>${esc(p.descricao || '')}</small><img src="${esc(p.src)}" alt="${esc(p.titulo)}" loading="lazy"></button>`).join('')}</div>` : ''}
+            ${d.planta ? `<div class="planta">
+              <div class="abas" role="group" aria-label="Visualização da planta">
+                <button aria-pressed="true" data-vista="3d">3D</button>
+                <button aria-pressed="false" data-vista="2d">Planta baixa</button>
+                <span class="dica">Arraste para girar · role para aproximar</span>
+              </div>
+              <div class="palco" id="palco"></div>
+            </div>
+            ${d.planta.ilustrativa ? '<p class="aviso">Modelo 3D montado a partir das medidas e ambientes anunciados. Disposição e medidas aproximadas.</p>' : ''}` : ''}
           </div>
-          <div class="palco" id="palco"></div>
-          <div class="legenda">${legendaPlanta(d.planta)}</div>
+          <div>
+            ${lista(d.destaques).length ? `<h3>Destaques</h3><ul class="lista forte">${d.destaques.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+            ${lista(d.caracteristicas?.['Imóvel']).length ? `<h3 style="margin-top:24px">No imóvel</h3><ul class="lista">${d.caracteristicas['Imóvel'].map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+          </div>
         </div>
-        ${d.planta.ilustrativa ? '<p class="aviso">Planta montada a partir das medidas e ambientes anunciados. Disposição e medidas são aproximadas; a planta oficial está com a construtora.</p>' : ''}
-      </section>` : ''}
+      </section>
 
       ${d.condominio ? `<section class="sec" id="condominio">
-        <h2>${esc(c.nome)}</h2>
-        <p class="lead">O condomínio</p>
-        <div class="cond">
-          <div><p style="margin:0 0 16px">${esc(c.sobre)}</p>
-            <div class="ficha">${[
-              ['Construtora', c.construtora], ['Entrega', c.entrega], ['Torres', c.torres], ['Pavimentos', c.pavimentos],
-              ['Unidades por andar', c.unidadesPorAndar], ['Total de unidades', c.totalUnidades], ['Elevadores', c.elevadores], ['Administradora', c.administradora],
-            ].filter(x => x[1] != null && x[1] !== '').map(([k, x]) => `<div><span>${esc(k)}</span><b>${esc(x)}</b></div>`).join('')}</div>
-            <span class="fonte">Informações do condomínio: ${esc(d.fontes?.condominio || 'Téssera')}</span>
-          </div>
-          <div><h3>Lazer e serviços</h3><div class="carac" style="grid-template-columns:minmax(0,1fr)"><ul>${(d.caracteristicas['Condomínio'] || []).map(i => `<li>${esc(i)}</li>`).join('')}</ul></div></div>
-        </div>
+        <div class="cab-sec"><div><h2>${esc(c.nome)}</h2></div><p>O condomínio</p></div>
+        <p style="margin:0;max-width:68ch">${esc(c.sobre)}</p>
+        <div class="ficha">${[
+          ['Construtora', c.construtora], ['Entrega', c.entrega], ['Estrutura', [c.torres && plural(c.torres, 'torre', 'torres'), c.pavimentos && `${c.pavimentos} pavimentos`].filter(Boolean).join(' · ')],
+          ['Unidades', [c.totalUnidades && `${c.totalUnidades} unidades`, c.unidadesPorAndar && `${c.unidadesPorAndar} por andar`].filter(Boolean).join(' · ')],
+          ['Elevadores', c.elevadores], ['Administradora', c.administradora],
+        ].filter(x => x[1] != null && x[1] !== '').map(([k, x]) => `<div><span class="rotulo">${esc(k)}</span><b>${esc(x)}</b></div>`).join('')}</div>
+        ${lista(d.caracteristicas?.['Condomínio']).length ? `<h3 style="margin-top:28px">Lazer e áreas comuns</h3>
+          <div class="listas">${metades(d.caracteristicas['Condomínio']).map(p => `<ul class="lista">${p.map(x => `<li>${esc(x)}</li>`).join('')}</ul>`).join('')}</div>` : ''}
+        <span class="fonte">Fonte das informações do condomínio: ${esc(d.fontes?.condominio || 'Téssera')}</span>
       </section>` : ''}
 
-      ${d.regiao ? `<section class="sec" id="regiao">
-        <h2>${esc(end.bairro)} e arredores</h2>
-        <p class="lead">${esc(d.regiao.sobre)}</p>
-        <div class="regiao">
-          <div class="mapa" id="mapa" role="img" aria-label="Distâncias até os pontos de interesse"></div>
-          <div><ul class="prox">${[...d.regiao.proximidades].sort((a, b) => a.km - b.km).map((p, i) => `
-            <li><i style="background:${CORES_PROX[p.tipo] || '#888'}">${i + 1}</i><span>${esc(p.nome)}<span class="sub" style="display:block;font-size:13px">${esc(NOMES_PROX[p.tipo] || p.tipo)}</span></span>
-            <span class="km num">${n1(p.km)} km<span class="min">${tempo(p.km)}</span></span></li>`).join('')}</ul>
-            <p class="aviso">Distâncias em linha reta, aproximadas. <a href="https://www.google.com/maps/search/?api=1&query=${end.lat},${end.lng}" rel="noopener" target="_blank">Ver no mapa</a></p>
-          </div>
-        </div>
-      </section>` : ''}
-
-      ${v.aceitaFinanciamento ? `<section class="sec" id="financiamento">
-        <h2>Simule o financiamento</h2>
-        <p class="lead">Estimativa para planejamento. A aprovação e as taxas finais dependem do banco.</p>
-        <div class="sim">
-          <div>
-            <div class="campo"><label for="sEnt">Entrada <output id="oEnt"></output></label><input type="range" id="sEnt" min="20" max="80" step="5" value="30"></div>
-            <div class="campo"><label for="sPrazo">Prazo <output id="oPrazo"></output></label><input type="range" id="sPrazo" min="5" max="35" step="1" value="30"></div>
-            <div class="campo"><label for="sJuros">Juros ao ano <output id="oJuros"></output></label><input type="range" id="sJuros" min="8" max="14" step="0.1" value="11.5"></div>
-          </div>
-          <div class="res" aria-live="polite">
-            <small class="sub">Primeira parcela (SAC)</small>
-            <div class="grande num" id="rSac"></div>
-            <div class="linhas">
-              <div><span>Entrada</span><b class="num" id="rEnt"></b></div>
-              <div><span>Valor financiado</span><b class="num" id="rFin"></b></div>
-              <div><span>Última parcela (SAC)</span><b class="num" id="rUlt"></b></div>
-              <div><span>Parcela fixa (Price)</span><b class="num" id="rPrice"></b></div>
-              <div class="total"><span>Renda familiar sugerida</span><b class="num" id="rRenda"></b></div>
-            </div>
-          </div>
-        </div>
-      </section>` : ''}
+      ${d.regiao ? regiaoHTML(d) : ''}
 
       <section class="sec" id="ficha">
-        <h2>Ficha técnica</h2>
-        <div class="tecnica" style="margin-top:12px"><table><tbody>${[
-          ['Código', d.codigo], ['Tipo', d.tipo], ['Finalidade', d.finalidade],
+        <div class="cab-sec"><div><h2>Ficha técnica</h2></div><p>Atualizada em ${new Date(d.atualizadoEm + 'T12:00').toLocaleDateString('pt-BR')}</p></div>
+        <div class="tecnica"><table><tbody>${[
+          ['Código', d.codigo], ['Tipo', d.tipo], ['Finalidade', fins.map(f => f === 'venda' ? 'Venda' : 'Locação').join(' e ')],
           ['Área privativa', `${n1(m.areaPrivativa)} m²`], ['Área total', m.areaTotal ? `${n1(m.areaTotal)} m²` : null],
           ['Quartos', `${m.quartos}${m.suites ? ` (${plural(m.suites, 'suíte', 'suítes')})` : ''}`], ['Banheiros', m.banheiros], ['Vagas de garagem', m.vagas],
-          ['Andar', m.andar ? `${m.andar}º` : null], ['Posição solar', m.posicaoSolar], ['Face', m.face],
-          ['Valor de venda', v.venda ? brl(v.venda) : null], ['Valor do m²', m2 ? brl(m2) : null],
+          ['Andar', m.andar ? `${m.andar}º` : null], ['Posição solar', m.posicaoSolar],
+          ['Valor de venda', v.venda ? brl(v.venda) : null], ['Valor do m² (venda)', v.venda ? brl(v.venda / m.areaPrivativa) : null],
+          ['Aluguel', v.locacao ? `${brl(v.locacao)} por mês` : null],
           ['Condomínio', v.condominio ? `${brl(v.condominio)} por mês` : null], ['IPTU', v.iptuAnual ? `${brl(v.iptuAnual)} por ano` : null],
-          ['Edifício', c.nome], ['Construtora', c.construtora], ['Ano de entrega', c.entrega],
+          ['Edifício', c.nome], ['Construtora', c.construtora],
           ['Endereço', `${end.rua}, ${end.bairro}, ${end.cidade}/${end.uf}${end.cep ? ', CEP ' + end.cep : ''}`],
-          ['Informações atualizadas em', new Date(d.atualizadoEm + 'T12:00').toLocaleDateString('pt-BR')],
         ].filter(x => x[1] != null && x[1] !== '').map(([k, x]) => `<tr><th scope="row">${esc(k)}</th><td>${esc(x)}</td></tr>`).join('')}</tbody></table></div>
       </section>
     </div>
-
   </div></div>
 
-  <section class="band fim"><div class="wrap">
-    <div><h2>Quer conhecer o ${esc(d.codigo)} pessoalmente?</h2><p>Agende uma visita. Respondemos no WhatsApp em horário comercial.</p></div>
-    <div class="btns"><a class="btn cheio" href="${zap}" target="_blank" rel="noopener">${ICONE_ZAP} Agendar visita</a><a class="btn linha" href="tel:+${esc(d.corretor.whatsapp)}">${esc(d.corretor.telefone)}</a></div>
-  </div></section>
+  <section class="fim">
+    <div class="fim-txt">
+      <span class="sobre">Fale com o corretor</span>
+      <span class="barra"></span>
+      <h1>${esc(cor.nome)}</h1>
+      <p>${esc(cor.cargo)} · ${esc(cor.imobiliaria)}</p>
+      <a class="tel num" href="tel:+${esc(cor.whatsapp)}">${esc(cor.telefone)}</a>
+      <p style="font-size:14px">Visitas, documentação e condições sob consulta com o corretor.</p>
+      <div class="btns"><a class="btn laranja" href="${zapLink()}" target="_blank" rel="noopener">${ICONE_ZAP} Agendar visita</a></div>
+      <img src="assets/marca-branca.png" alt="Téssera Negócios Imobiliários">
+      <p class="legal">Imagens e informações sujeitas a alteração sem aviso prévio. Valores de condomínio e IPTU informados pelo proprietário ou administradora.</p>
+    </div>
+    <div class="fim-foto"><img src="${esc(fachada.src)}" alt=""></div>
+  </section>
   <footer class="band"><div class="wrap">
-    <img src="assets/marca-branca.png" alt="Téssera">
-    <span>${esc(d.corretor.creci)} · Londrina/PR · Valores sujeitos a alteração sem aviso prévio.</span>
+    <span><b>${esc(cor.nome)}</b> · ${esc(cor.telefone)}</span>
+    <span>${esc(cor.imobiliaria)} · ${esc(cor.creci)} · Londrina/PR</span>
   </div></footer>`;
 
-  galeria(d);
+  // valores por finalidade
+  const valores = fin => {
+    const iptuMes = v.iptuAnual ? v.iptuAnual / 12 : 0;
+    const linhas = [];
+    let topo;
+    if (fin === 'venda') {
+      topo = `<small class="rotulo">Valor de venda</small><div class="preco num">${brl(v.venda)}</div>
+        <div class="m2"><span class="num">${brl(v.venda / m.areaPrivativa)}</span> por m² privativo</div>`;
+      if (v.condominio) linhas.push(['Condomínio', brl(v.condominio)]);
+      if (iptuMes) linhas.push([`IPTU <span class="sub">(${brl(v.iptuAnual)}/ano)</span>`, brl(iptuMes)]);
+      if (linhas.length > 1) linhas.push(['Encargos mensais', brl((v.condominio || 0) + iptuMes), true]);
+    } else {
+      topo = `<small class="rotulo">Aluguel</small><div class="preco num">${brl(v.locacao)}<small> /mês</small></div>
+        <div class="m2">Valor do aluguel, sem os encargos</div>`;
+      linhas.push(['Aluguel', brl(v.locacao)]);
+      if (v.condominio) linhas.push(['Condomínio', brl(v.condominio)]);
+      if (iptuMes) linhas.push(['IPTU', brl(iptuMes)]);
+      if (v.seguroIncendioMensal) linhas.push(['Seguro incêndio', brl(v.seguroIncendioMensal)]);
+      linhas.push(['Total mensal', brl(v.locacao + (v.condominio || 0) + iptuMes + (v.seguroIncendioMensal || 0)), true]);
+    }
+    const obs = fin === 'venda'
+      ? (v.aceitaPermuta ? '<p class="obs"><b>Aceita permuta</b> · consulte condições</p>' : '')
+      : (lista(v.garantias).length ? `<p class="obs"><b>Garantias:</b> ${v.garantias.map(esc).join(', ')}</p>` : '');
+    $('#valoresIn').innerHTML = `${topo}
+      <div class="linhas">${linhas.map(([k, x, t]) => `<div class="${t ? 'total' : ''}"><span>${k}</span><b class="num">${x}</b></div>`).join('')}</div>
+      ${obs}
+      <a class="btn laranja" href="${zapLink(fin)}" target="_blank" rel="noopener">${ICONE_ZAP} ${fin === 'venda' ? 'Quero comprar' : 'Quero alugar'}</a>
+      <div class="corretor"><span class="ini">${esc(cor.nome.split(' ').map(p => p[0]).slice(0, 2).join(''))}</span>
+        <span><b>${esc(cor.nome)}</b><br><span class="sub">${esc(cor.cargo)} · <span class="num">${esc(cor.telefone)}</span></span></span></div>`;
+    document.querySelectorAll('[data-fin]').forEach(b => b.setAttribute('aria-pressed', b.dataset.fin === fin));
+  };
+  document.querySelectorAll('[data-fin]').forEach(b => b.onclick = () => valores(b.dataset.fin));
+  valores(finInicial);
+
+  const visor = criarVisor(d.codigo);
+  document.querySelectorAll('[data-foto]').forEach(b => b.onclick = () => visor(d.fotos, +b.dataset.foto));
+  document.querySelectorAll('[data-planta]').forEach(b => b.onclick = () => visor(d.plantasOficiais.map(p => ({ src: p.src, legenda: p.titulo })), +b.dataset.planta, false));
   if (d.planta) iniciarPlanta(d.planta);
   if (d.regiao) mapa(d.regiao.proximidades);
-  if (v.aceitaFinanciamento) simulador(v.venda);
 }
 
-function fotoBtn(f, i, cod) {
+const metades = arr => { const k = Math.ceil(arr.length / 2); return [arr.slice(0, k), arr.slice(k)]; };
+
+function fotoBtn(f, i, cod, mais = 0) {
   return `<button class="foto" data-foto="${i}" aria-label="Abrir foto: ${esc(f.legenda)}">
     <img src="${esc(f.src)}" alt="${esc(f.legenda)}" loading="${i < 3 ? 'eager' : 'lazy'}" draggable="false">
-    ${marcaDagua(cod)}</button>`;
+    ${marcaDagua(cod)}${mais ? `<span class="mais">+${mais} fotos</span>` : ''}</button>`;
 }
 const marcaDagua = cod => `<span class="marca"><img src="assets/marca-branca.png" alt=""><span>Téssera · Cód. ${esc(cod)}</span></span>`;
-const iconeGrade = () => '<svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M1 1h6v6H1zM9 1h6v6H9zM1 9h6v6H1zM9 9h6v6H9z"/></svg>';
-const tempo = km => km <= 1.5 ? `${Math.max(1, Math.round(km / 5 * 60))} min a pé` : `${Math.max(2, Math.round(km / 25 * 60))} min de carro`;
+const tempo = km => km <= 1.5 ? `${Math.max(1, Math.round(km / 5 * 60))} min a pé` : `${Math.max(2, Math.round(km / 30 * 60))} min de carro`;
 
-/* ---------- galeria + lightbox ---------- */
-function galeria(d) {
-  const lb = $('#lb'); let atual = 0;
+/* ---------- região ---------- */
+function regiaoHTML(d) {
+  const ps = [...d.regiao.proximidades].sort((a, b) => a.km - b.km).map((p, i) => ({ ...p, n: i + 1 }));
+  const perto = ps.filter(p => p.km <= 1).length;
+  const min = t => ps.find(p => p.tipo === t);
+  const resumo = [
+    [perto, 'locais a até 1 km'],
+    min('compras') && [`${n1(min('compras').km)} km`, `até ${min('compras').nome.toLowerCase()}`],
+    min('educacao') && [`${n1(min('educacao').km)} km`, 'da escola mais próxima'],
+  ].filter(Boolean);
+  const grupos = Object.keys(CATS).map(t => [t, ps.filter(p => p.tipo === t)]).filter(([, l]) => l.length);
+  return `<section class="sec" id="regiao">
+    <div class="cab-sec"><div><h2>O que tem na região</h2></div><p>${esc(d.endereco.bairro)} · ${esc(d.endereco.cidade)}</p></div>
+    <div class="regiao">
+      <div class="mapa" id="mapa" role="img" aria-label="Distâncias do imóvel até os pontos de interesse"></div>
+      <div>
+        <p style="margin:0 0 18px">${esc(d.regiao.sobre)}</p>
+        <div class="resumo">${resumo.map(([b, s]) => `<div><b class="num">${esc(b)}</b><span>${esc(s)}</span></div>`).join('')}</div>
+      </div>
+    </div>
+        <div class="cats">${grupos.map(([t, l]) => `<div class="cat"><h4><i style="background:${CATS[t].cor}"></i>${CATS[t].nome}</h4><ul>${l.map(p =>
+          `<li><span>${esc(p.nome)}</span><b class="num">${n1(p.km)} km<small>${tempo(p.km)}</small></b></li>`).join('')}</ul></div>`).join('')}</div>
+    <p class="aviso">Distâncias em linha reta, aproximadas. Fonte: ${esc(d.fontes?.regiao || 'Téssera')}. <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(d.endereco.lat + ',' + d.endereco.lng)}" target="_blank" rel="noopener">Ver no mapa</a></p>
+  </section>`;
+}
+
+function mapa(lista) {
+  const el = $('#mapa');
+  const draw = () => {
+    const W = el.clientWidth, H = el.clientHeight, cx = W / 2, cy = H / 2, R = Math.min(W, H) / 2 - 26;
+    const max = Math.max(...lista.map(p => p.km), 1);
+    const r = km => Math.sqrt(km / max) * R;
+    const aneis = [0.5, 1, 2, 5, 10].filter(k => k <= max * 1.05);
+    // cada categoria ocupa um setor, para os pontos não se amontoarem
+    const tipos = Object.keys(CATS).filter(t => lista.some(p => p.tipo === t));
+    const pts = tipos.flatMap((t, ti) => {
+      const l = lista.filter(p => p.tipo === t).sort((a, b) => a.km - b.km);
+      const a0 = -Math.PI / 2 + ti * 2 * Math.PI / tipos.length, setor = 2 * Math.PI / tipos.length;
+      return l.map((p, i) => {
+        const ang = p.ang ?? a0 + setor * (i + 0.5) / l.length;
+        return { ...p, x: cx + Math.cos(ang) * r(p.km), y: cy + Math.sin(ang) * r(p.km), cor: CATS[t].cor };
+      });
+    });
+    el.innerHTML = `<svg viewBox="0 0 ${W} ${H}">
+      ${aneis.map(k => `<circle cx="${cx}" cy="${cy}" r="${r(k)}" fill="none" stroke="#3d3836" stroke-width="1.5" stroke-dasharray="4 5"/>
+        <text x="${cx + 5}" y="${cy - r(k) - 5}" fill="#9d958f">${String(k).replace('.', ',')} km</text>`).join('')}
+      ${pts.map(p => `<line x1="${cx}" y1="${cy}" x2="${p.x}" y2="${p.y}" stroke="${p.cor}" stroke-opacity=".35" stroke-width="1.5"/>`).join('')}
+      ${pts.map(p => `<circle cx="${p.x}" cy="${p.y}" r="7" fill="${p.cor}" stroke="#1c1a1a" stroke-width="2"><title>${esc(p.nome)}: ${n1(p.km)} km</title></circle>`).join('')}
+      <circle cx="${cx}" cy="${cy}" r="17" fill="#e8781e"/>
+      <path d="M${cx - 7} ${cy + 1} L${cx} ${cy - 6} L${cx + 7} ${cy + 1} M${cx - 5} ${cy} V${cy + 7} H${cx + 5} V${cy}" stroke="#1c1a1a" stroke-width="2" fill="none" stroke-linejoin="round"/>
+      ${tipos.map((t, i) => `<g transform="translate(14,${H - 14 - (tipos.length - 1 - i) * 18})"><circle r="5" cy="-4" fill="${CATS[t].cor}"/><text x="10" fill="#d8d2cc">${CATS[t].nome}</text></g>`).join('')}
+    </svg>`;
+  };
+  const ro = new ResizeObserver(draw); ro.observe(el);
+}
+
+/* ---------- visor de fotos ---------- */
+function criarVisor(cod) {
+  const lb = $('#lb'); let fotos = [], atual = 0, comMarca = true;
   const mostrar = i => {
-    atual = (i + d.fotos.length) % d.fotos.length;
-    const f = d.fotos[atual];
-    $('#lbQuadro').innerHTML = `<img src="${esc(f.src)}" alt="${esc(f.legenda)}" draggable="false">${marcaDagua(d.codigo)}`;
-    $('#lbTxt').textContent = `${atual + 1} de ${d.fotos.length} · ${f.legenda}`;
+    atual = (i + fotos.length) % fotos.length;
+    const f = fotos[atual];
+    $('#lbQuadro').innerHTML = `<img src="${esc(f.src)}" alt="${esc(f.legenda)}" draggable="false">${comMarca ? marcaDagua(cod) : ''}`;
+    $('#lbTxt').textContent = `${atual + 1} de ${fotos.length} · ${f.legenda}`;
     $('#lbTiras').querySelectorAll('button').forEach((b, k) => b.setAttribute('aria-current', k === atual));
     $('#lbTiras').children[atual]?.scrollIntoView({ inline: 'center', block: 'nearest' });
   };
-  $('#lbTiras').innerHTML = d.fotos.map((f, i) => `<button data-i="${i}" aria-label="${esc(f.legenda)}"><img src="${esc(f.src)}" alt="" loading="lazy"></button>`).join('');
-  $('#lbTiras').onclick = e => { const b = e.target.closest('button'); if (b) mostrar(+b.dataset.i); };
-  document.querySelectorAll('[data-foto]').forEach(b => b.onclick = () => { lb.hidden = false; document.body.style.overflow = 'hidden'; mostrar(+b.dataset.foto); $('#lbFechar').focus(); });
   const fechar = () => { lb.hidden = true; document.body.style.overflow = ''; };
+  $('#lbTiras').onclick = e => { const b = e.target.closest('button'); if (b) mostrar(+b.dataset.i); };
   $('#lbFechar').onclick = fechar;
   $('#lbAnt').onclick = () => mostrar(atual - 1);
   $('#lbProx').onclick = () => mostrar(atual + 1);
@@ -246,78 +315,28 @@ function galeria(d) {
     if (e.key === 'ArrowRight') mostrar(atual + 1);
   };
   let x0 = null;
-  lb.addEventListener('touchstart', e => { x0 = e.touches[0].clientX; }, { passive: true });
-  lb.addEventListener('touchend', e => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) mostrar(atual + (dx < 0 ? 1 : -1)); x0 = null; });
-  // dificulta salvar as fotos pelo botão direito
+  lb.ontouchstart = e => { x0 = e.touches[0].clientX; };
+  lb.ontouchend = e => { if (x0 == null) return; const dx = e.changedTouches[0].clientX - x0; if (Math.abs(dx) > 50) mostrar(atual + (dx < 0 ? 1 : -1)); x0 = null; };
   document.addEventListener('contextmenu', e => { if (e.target.closest('.foto, .lb .quadro')) e.preventDefault(); });
+  return (lista, i, marca = true) => {
+    fotos = lista; comMarca = marca;
+    $('#lbTiras').innerHTML = fotos.map((f, k) => `<button data-i="${k}" aria-label="${esc(f.legenda)}"><img src="${esc(f.src)}" alt="" loading="lazy"></button>`).join('');
+    lb.hidden = false; document.body.style.overflow = 'hidden'; mostrar(i); $('#lbFechar').focus();
+  };
 }
 
-/* ---------- planta ---------- */
-function legendaPlanta(p) {
-  return p.comodos.map(r => `<div><span><i style="background:${CORES[r.tipo] || '#eee'}"></i>${esc(r.nome)}</span><span class="num sub">${n1(r.w * r.h)} m²</span></div>`).join('');
-}
+/* ---------- planta 3D / baixa ---------- */
 function iniciarPlanta(p) {
   const palco = $('#palco');
-  let vista = window.THREE ? '3d' : '2d';
-  let parar = null;
+  let vista = window.THREE ? '3d' : '2d', parar = null;
   const abrir = () => {
     parar?.(); parar = null; palco.innerHTML = '';
     document.querySelectorAll('[data-vista]').forEach(b => b.setAttribute('aria-pressed', b.dataset.vista === vista));
-    if (vista === '3d' && window.THREE) parar = Planta.tresD(palco, p, CORES);
-    else parar = Planta.duasD(palco, p, CORES, n1, esc);
+    parar = vista === '3d' && window.THREE ? Planta.tresD(palco, p, CORES) : Planta.duasD(palco, p, CORES, n1, esc);
   };
   document.querySelectorAll('[data-vista]').forEach(b => b.onclick = () => { vista = b.dataset.vista; abrir(); });
   if (!window.THREE) $('[data-vista="3d"]').hidden = true;
   abrir();
-}
-
-/* ---------- região: anéis de distância ---------- */
-function mapa(lista) {
-  const el = $('#mapa');
-  const draw = () => {
-    const W = el.clientWidth, H = el.clientHeight, cx = W / 2, cy = H / 2, R = Math.min(W, H) / 2 - 22;
-    const max = Math.max(...lista.map(p => p.km), 1);
-    const esc2 = km => Math.sqrt(km / max) * R;
-    const aneis = [0.5, 1, 2, 5].filter(k => k <= max * 1.05);
-    const ord = [...lista].sort((a, b) => a.km - b.km);
-    const pts = ord.map((p, i) => {
-      const ang = p.ang ?? (-90 + i * (360 / ord.length) + (i % 2 ? 14 : 0)) * Math.PI / 180;
-      const r = esc2(p.km);
-      return { ...p, x: cx + Math.cos(ang) * r, y: cy + Math.sin(ang) * r };
-    });
-    el.innerHTML = `<svg viewBox="0 0 ${W} ${H}">
-      ${aneis.map(k => `<circle cx="${cx}" cy="${cy}" r="${esc2(k)}" fill="none" stroke="var(--linha)" stroke-width="1.5" stroke-dasharray="4 5"/>
-        <text x="${cx + 4}" y="${cy - esc2(k) - 4}" style="font-weight:500;fill:var(--sub)">${String(k).replace('.', ',')} km</text>`).join('')}
-      ${pts.map(p => `<line x1="${cx}" y1="${cy}" x2="${p.x}" y2="${p.y}" stroke="${CORES_PROX[p.tipo] || '#888'}" stroke-opacity=".35" stroke-width="1.5"/>`).join('')}
-      ${pts.map((p, i) => `<circle cx="${p.x}" cy="${p.y}" r="12" fill="${CORES_PROX[p.tipo] || '#888'}" stroke="var(--card)" stroke-width="2"/>
-        <text x="${p.x}" y="${p.y + 4}" text-anchor="middle" style="fill:#fff;stroke:none">${i + 1}</text>`).join('')}
-      <circle cx="${cx}" cy="${cy}" r="16" fill="#0e4a33"/>
-      <path d="M${cx - 7} ${cy + 1} L${cx} ${cy - 6} L${cx + 7} ${cy + 1} M${cx - 5} ${cy} V${cy + 7} H${cx + 5} V${cy}" stroke="#fff" stroke-width="2" fill="none" stroke-linejoin="round"/>
-    </svg>`;
-  };
-  const ro = new ResizeObserver(draw); ro.observe(el);
-}
-
-/* ---------- financiamento ---------- */
-function simulador(preco) {
-  const ids = ['sEnt', 'sPrazo', 'sJuros'];
-  const calc = () => {
-    const ent = +$('#sEnt').value / 100, anos = +$('#sPrazo').value, ja = +$('#sJuros').value / 100;
-    const fin = preco * (1 - ent), n = anos * 12, i = Math.pow(1 + ja, 1 / 12) - 1;
-    const amort = fin / n, sac1 = amort + fin * i, sacN = amort + amort * i;
-    const price = fin * i / (1 - Math.pow(1 + i, -n));
-    $('#oEnt').textContent = `${Math.round(ent * 100)}%`;
-    $('#oPrazo').textContent = `${anos} anos`;
-    $('#oJuros').textContent = `${(ja * 100).toLocaleString('pt-BR', { minimumFractionDigits: 1 })}%`;
-    $('#rSac').textContent = brl(sac1);
-    $('#rEnt').textContent = brl(preco * ent);
-    $('#rFin').textContent = brl(fin);
-    $('#rUlt').textContent = brl(sacN);
-    $('#rPrice').textContent = brl(price);
-    $('#rRenda').textContent = brl(sac1 / 0.3);
-  };
-  ids.forEach(id => $('#' + id).addEventListener('input', calc));
-  calc();
 }
 
 carregar();
