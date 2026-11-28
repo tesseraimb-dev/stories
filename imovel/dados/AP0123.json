@@ -1,0 +1,112 @@
+{
+  "exemplo": true,
+  "codigo": "AP0123",
+  "finalidade": "Venda",
+  "tipo": "Apartamento",
+  "titulo": "Apartamento com 3 suítes e vista para o Lago Igapó",
+  "endereco": {
+    "rua": "Rua Exemplo, 000",
+    "bairro": "Gleba Palhano",
+    "cidade": "Londrina",
+    "uf": "PR",
+    "cep": "86050-000",
+    "lat": -23.3335,
+    "lng": -51.1817
+  },
+  "atualizadoEm": "2026-11-28",
+  "fontes": {
+    "imovel": "Site Téssera",
+    "condominio": "Diário de Imóveis",
+    "regiao": "OpenStreetMap"
+  },
+  "valores": {
+    "venda": 1290000,
+    "condominio": 1150,
+    "iptuAnual": 3840,
+    "aceitaFinanciamento": true,
+    "aceitaPermuta": true,
+    "fgts": true
+  },
+  "medidas": {
+    "areaPrivativa": 128.8,
+    "areaTotal": 196.4,
+    "quartos": 3,
+    "suites": 3,
+    "banheiros": 4,
+    "vagas": 2,
+    "andar": 14,
+    "posicaoSolar": "Norte",
+    "face": "Frente para o lago"
+  },
+  "descricao": [
+    "Apartamento de alto padrão no 14º andar, com sol da manhã e vista aberta para o Lago Igapó. A sala integrada de estar e jantar abre para a varanda gourmet com churrasqueira, e todos os ambientes sociais recebem luz natural o dia inteiro.",
+    "São três suítes, sendo a master com closet e banheiro com dupla cuba. A cozinha é planejada, com bancada em quartzo, e tem lavanderia separada. Piso em porcelanato nas áreas sociais e vinílico nos quartos.",
+    "Duas vagas de garagem cobertas e lado a lado, com depósito privativo no subsolo. Imóvel desocupado, pronto para morar."
+  ],
+  "caracteristicas": {
+    "Imóvel": ["Varanda gourmet com churrasqueira", "Cozinha planejada", "Bancada em quartzo", "Closet na suíte master", "Banheiro master com dupla cuba", "Ar-condicionado nas suítes", "Aquecimento a gás", "Porcelanato nas áreas sociais", "Depósito privativo", "Lavabo"],
+    "Condomínio": ["Piscina adulto e infantil", "Academia equipada", "Salão de festas", "Espaço gourmet", "Playground", "Brinquedoteca", "Quadra de esportes", "Portaria 24 horas", "Elevador social e de serviço", "Gerador nas áreas comuns"]
+  },
+  "fotos": [
+    { "src": "fotos/AP0123/01.svg", "legenda": "Sala de estar" },
+    { "src": "fotos/AP0123/02.svg", "legenda": "Sala de jantar" },
+    { "src": "fotos/AP0123/03.svg", "legenda": "Varanda gourmet com vista para o lago" },
+    { "src": "fotos/AP0123/04.svg", "legenda": "Cozinha planejada" },
+    { "src": "fotos/AP0123/05.svg", "legenda": "Suíte master" },
+    { "src": "fotos/AP0123/06.svg", "legenda": "Banheiro da suíte master" },
+    { "src": "fotos/AP0123/07.svg", "legenda": "Suíte 2" },
+    { "src": "fotos/AP0123/08.svg", "legenda": "Suíte 3" },
+    { "src": "fotos/AP0123/09.svg", "legenda": "Fachada do edifício" },
+    { "src": "fotos/AP0123/10.svg", "legenda": "Piscina do condomínio" }
+  ],
+  "planta": {
+    "ilustrativa": true,
+    "peDireito": 2.7,
+    "comodos": [
+      { "nome": "Varanda gourmet", "tipo": "externo", "x": 0, "y": 0, "w": 6, "h": 2.4 },
+      { "nome": "Estar e jantar", "tipo": "social", "x": 0, "y": 2.4, "w": 6, "h": 4.6 },
+      { "nome": "Cozinha", "tipo": "servico", "x": 0, "y": 7, "w": 2.6, "h": 2.2 },
+      { "nome": "Lavabo", "tipo": "banho", "x": 2.6, "y": 7, "w": 1.4, "h": 2.2 },
+      { "nome": "Lavanderia", "tipo": "servico", "x": 4, "y": 7, "w": 2, "h": 2.2 },
+      { "nome": "Suíte master", "tipo": "intimo", "x": 6, "y": 0, "w": 4.4, "h": 4 },
+      { "nome": "Banho master", "tipo": "banho", "x": 10.4, "y": 0, "w": 3.6, "h": 2 },
+      { "nome": "Closet", "tipo": "intimo", "x": 10.4, "y": 2, "w": 3.6, "h": 2 },
+      { "nome": "Circulação", "tipo": "circulacao", "x": 6, "y": 4, "w": 8, "h": 1.2 },
+      { "nome": "Suíte 2", "tipo": "intimo", "x": 6, "y": 5.2, "w": 3.2, "h": 4 },
+      { "nome": "Banho 2", "tipo": "banho", "x": 9.2, "y": 5.2, "w": 1.8, "h": 2 },
+      { "nome": "Banho 3", "tipo": "banho", "x": 9.2, "y": 7.2, "w": 1.8, "h": 2 },
+      { "nome": "Suíte 3", "tipo": "intimo", "x": 11, "y": 5.2, "w": 3, "h": 4 }
+    ]
+  },
+  "condominio": {
+    "nome": "Edifício Mirante do Lago",
+    "construtora": "Construtora Exemplo",
+    "entrega": 2019,
+    "torres": 1,
+    "pavimentos": 24,
+    "unidadesPorAndar": 2,
+    "totalUnidades": 44,
+    "elevadores": 3,
+    "administradora": "Administradora Exemplo",
+    "sobre": "Torre única com duas unidades por andar, hall social com pé-direito duplo e área de lazer completa no térreo. Fica a uma quadra do Lago Igapó, no trecho mais valorizado da Gleba Palhano."
+  },
+  "regiao": {
+    "sobre": "A Gleba Palhano é o bairro mais verticalizado de Londrina, entre o Lago Igapó e o Catuaí Shopping. Concentra edifícios de alto padrão, restaurantes, escolas particulares e a orla do lago para caminhada e ciclismo.",
+    "proximidades": [
+      { "nome": "Orla do Lago Igapó", "tipo": "lazer", "km": 0.2 },
+      { "nome": "Supermercado", "tipo": "mercado", "km": 0.6 },
+      { "nome": "Escola particular", "tipo": "escola", "km": 0.9 },
+      { "nome": "Farmácia", "tipo": "saude", "km": 0.4 },
+      { "nome": "Academia de rua", "tipo": "lazer", "km": 0.3 },
+      { "nome": "Catuaí Shopping", "tipo": "compras", "km": 3.1 },
+      { "nome": "Hospital", "tipo": "saude", "km": 4.2 },
+      { "nome": "Centro de Londrina", "tipo": "centro", "km": 5.5 }
+    ]
+  },
+  "corretor": {
+    "nome": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 98837-0005",
+    "whatsapp": "5543988370005"
+  }
+}

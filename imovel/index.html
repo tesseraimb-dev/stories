@@ -1,0 +1,246 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Imóvel Téssera</title>
+<meta name="description" content="Fotos, valores, planta, condomínio e região do imóvel. Téssera Negócios Imobiliários, Londrina/PR.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: ficha de apresentação de imóvel, enviada ao cliente pelo WhatsApp
+   IDEA o book de vendas impresso da imobiliária: fotos grandes, ficha técnica, planta e valores
+   PICTURE mosaico de fotos em alta com marca d'água; mais abaixo, a planta 3D girando
+   COLOUR branco, verde Téssera #0e4a33 em faixas, cinza da marca nos rótulos, creme #eadcc2 nos valores sobre verde
+   TYPE Plus Jakarta Sans 800 títulos e preços + 400 texto
+   LAYOUT laptop: mosaico de largura total; abaixo conteúdo 8/12 + cartão de valores fixo 4/12. celular: carrossel, título, valores, seções empilhadas */
+:root{color-scheme:light dark;
+  --verde:#0e4a33;--verde2:#0b3a28;--creme:#eadcc2;
+  --bg:light-dark(#ffffff,#0a1f17);--ink:light-dark(#14211b,#eef3ef);--sub:light-dark(#5f6b66,#a7b8af);
+  --linha:light-dark(#e4e8e5,#1f3a2e);--card:light-dark(#f5f6f3,#10291f);--acento:light-dark(#0e4a33,#9fd8b8);
+  --chip:light-dark(#e8f0eb,#163528)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'Plus Jakarta Sans','Inter',system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+button{font:inherit;color:inherit}
+.band{padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font-size:clamp(28px,3.6vw,42px);line-height:1.08;letter-spacing:-.02em;margin:0;font-weight:800;text-wrap:balance}
+h2{font-size:clamp(22px,2.4vw,28px);letter-spacing:-.02em;margin:0 0 6px;line-height:1.15;font-weight:800}
+h3{font-size:16px;margin:0 0 8px;font-weight:700}
+.sub{color:var(--sub)}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* topo */
+.topo{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--linha)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:21}
+.topo .wrap{display:flex;align-items:center;gap:16px;min-height:68px}
+.logo{height:40px;display:block}
+:root[data-theme=dark] .logo{filter:brightness(1.6)}
+.busca{margin-left:auto;display:flex;align-items:center;gap:6px;border:1px solid var(--linha);border-radius:999px;padding:4px 4px 4px 14px;background:var(--bg)}
+.busca label{font-size:13px;color:var(--sub);white-space:nowrap}
+.busca input{border:0;background:none;font:600 16px 'Plus Jakarta Sans',sans-serif;width:8ch;color:var(--ink);text-transform:uppercase;outline:none}
+.busca button{border:0;background:var(--chip);border-radius:999px;height:36px;padding:0 14px;font-weight:700;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font-weight:700;text-decoration:none;border:1.5px solid var(--verde);cursor:pointer;white-space:nowrap}
+.btn.cheio{background:var(--verde);color:#fff}
+.btn.linha{background:none;color:var(--acento);border-color:currentColor}
+.btn svg{width:18px;height:18px;fill:currentColor}
+
+/* galeria */
+.galeria{padding-top:20px}
+.mosaico{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:8px;height:min(62vh,560px);border-radius:18px;overflow:hidden}
+.foto{position:relative;overflow:hidden;background:var(--card);cursor:zoom-in;border:0;padding:0;display:block;width:100%;height:100%}
+.foto>img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s ease;user-select:none;-webkit-user-drag:none}
+.foto:hover>img{transform:scale(1.03)}
+.mosaico .foto:first-child{grid-row:span 2}
+.marca{position:absolute;inset:0;pointer-events:none;display:grid;place-items:center}
+.marca img{width:min(46%,340px);opacity:.38;filter:drop-shadow(0 1px 2px rgb(0 0 0/.35))}
+.marca span{position:absolute;right:12px;bottom:10px;color:#fff;font:600 12px 'Plus Jakarta Sans',sans-serif;opacity:.85;text-shadow:0 1px 3px rgb(0 0 0/.6)}
+.mosaico .foto:not(:first-child) .marca img{width:60%}
+.vertodas{position:absolute;right:14px;bottom:14px;z-index:2;background:#fff;color:#14211b;border:0;border-radius:999px;min-height:40px;padding:0 16px;font-weight:700;box-shadow:0 4px 14px rgb(0 0 0/.2);cursor:pointer;display:flex;align-items:center;gap:8px}
+.galeria .wrap{position:relative}
+.carrossel{display:none}
+
+/* cabeçalho do imóvel */
+.cab{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 12px}
+.tag{display:inline-flex;align-items:center;min-height:28px;padding:0 12px;border-radius:999px;background:var(--chip);color:var(--acento);font-weight:700;font-size:13px}
+.tag.cod{background:var(--verde);color:#fff}
+.end{margin:10px 0 0;color:var(--sub);font-size:16px}
+.fatos{display:grid;grid-template-columns:repeat(auto-fit,minmax(7.5em,1fr));gap:2px;margin:24px 0 0;background:var(--linha);border:1px solid var(--linha);border-radius:16px;overflow:hidden}
+.fato{background:var(--bg);padding:14px 16px}
+.fato b{display:block;font-size:22px;font-weight:800;letter-spacing:-.01em;line-height:1.2}
+.fato b small{font-size:14px;font-weight:600}
+.fato span{font-size:13px;color:var(--sub)}
+
+/* corpo */
+.corpo{display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);column-gap:40px;align-items:start;padding-bottom:56px}
+.corpo>.titulo{grid-column:1;grid-row:1}
+.corpo>.principal{grid-column:1;grid-row:2}
+.corpo>.lateral{grid-column:2;grid-row:1/span 2;align-self:stretch;padding-top:26px}
+.principal>.sec:first-child{border-top:1px solid var(--linha)}
+.sec{padding-top:44px;margin-top:44px;border-top:1px solid var(--linha)}
+.sec:first-of-type{border-top:0;margin-top:0}
+.lead{color:var(--sub);margin:0 0 18px}
+.desc p{margin:0 0 14px;max-width:68ch}
+.carac{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.carac ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.carac li{display:flex;gap:10px;align-items:flex-start}
+.carac li::before{content:"";flex:none;width:18px;height:18px;margin-top:3px;border-radius:50%;background:var(--chip) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M5 10.5l3 3 7-7' fill='none' stroke='%230e4a33' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+.fonte{display:inline-flex;align-items:center;gap:6px;font-size:13px;color:var(--sub);margin-top:14px}
+.fonte::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--acento)}
+
+/* valores */
+.valores{position:sticky;top:calc(env(safe-area-inset-top,0px) + 88px);background:var(--bg);border:1px solid var(--linha);border-radius:20px;padding:22px;box-shadow:0 12px 30px rgb(0 0 0/.06)}
+.valores small{color:var(--sub);font-size:14px;font-weight:600}
+.preco{font-size:clamp(32px,3vw,40px);font-weight:800;letter-spacing:-.02em;line-height:1.1;color:var(--acento);margin:2px 0 4px}
+.m2{font-size:14px;color:var(--sub)}
+.linhas{margin:18px 0;border-top:1px solid var(--linha)}
+.linhas div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--linha);font-size:15px}
+.linhas div b{font-weight:700}
+.linhas .total{font-size:16px}
+.linhas .total b{color:var(--acento)}
+.aceita{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 18px}
+.aceita span{font-size:13px;padding:2px 10px;border-radius:999px;border:1px solid var(--linha);color:var(--sub)}
+.valores .btn{width:100%;margin-top:8px}
+.contato-txt{text-align:center;font-size:14px;color:var(--sub);margin:12px 0 0}
+
+/* planta */
+.planta{border:1px solid var(--linha);border-radius:18px;overflow:hidden;background:var(--card)}
+.abas{display:flex;gap:4px;padding:8px;border-bottom:1px solid var(--linha);flex-wrap:wrap;align-items:center}
+.abas button{border:0;background:none;border-radius:999px;min-height:36px;padding:0 14px;font-weight:700;cursor:pointer;color:var(--sub)}
+.abas button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 4px rgb(0 0 0/.1)}
+.abas .dica{margin-left:auto;font-size:13px;color:var(--sub);padding-right:8px}
+.palco{position:relative;height:440px;touch-action:none;cursor:grab}
+.palco:active{cursor:grabbing}
+.palco canvas,.palco svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.rotulos{position:absolute;inset:0;pointer-events:none}
+.rotulos div{position:absolute;transform:translate(-50%,-50%);font-size:12px;font-weight:700;color:#14211b;background:rgb(255 255 255/.86);padding:2px 8px;border-radius:999px;white-space:nowrap}
+.legenda{display:grid;grid-template-columns:repeat(auto-fill,minmax(12em,1fr));gap:4px 20px;padding:14px 18px;border-top:1px solid var(--linha);font-size:14px}
+.legenda div{display:flex;justify-content:space-between;gap:8px;border-bottom:1px dashed var(--linha);padding:3px 0}
+.legenda i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:8px;vertical-align:0}
+.aviso{font-size:13px;color:var(--sub);margin:10px 0 0}
+#svgPlanta text{font:600 12px 'Plus Jakarta Sans',sans-serif;fill:#14211b}
+#svgPlanta .area{font-weight:500;fill:#4b5a53}
+
+/* condomínio */
+.cond{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start}
+.ficha{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2px;background:var(--linha);border-radius:14px;overflow:hidden;border:1px solid var(--linha)}
+.ficha div{background:var(--bg);padding:10px 14px}
+.ficha span{display:block;font-size:13px;color:var(--sub)}
+.ficha b{font-weight:700}
+
+/* região */
+.regiao{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px;align-items:start}
+.mapa{position:relative;aspect-ratio:1;border-radius:18px;overflow:hidden;background:var(--card);border:1px solid var(--linha)}
+.mapa svg{position:absolute;inset:0;width:100%;height:100%}
+.mapa svg text{font:600 12px 'Plus Jakarta Sans',sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:4px}
+.prox{list-style:none;margin:0;padding:0}
+.prox li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid var(--linha)}
+.prox i{width:24px;height:24px;border-radius:50%;color:#fff;font:700 12px/24px 'Plus Jakarta Sans',sans-serif;text-align:center;font-style:normal}
+.prox .km{font-weight:700}
+.prox .min{font-size:13px;color:var(--sub);display:block;text-align:right;font-weight:500}
+
+/* simulador */
+.sim{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;background:var(--card);border-radius:18px;padding:24px}
+.campo{margin-bottom:18px}
+.campo label{display:flex;justify-content:space-between;gap:10px;font-weight:600;font-size:15px;margin-bottom:6px}
+.campo label output{font-weight:800;color:var(--acento)}
+input[type=range]{width:100%;accent-color:var(--verde);height:28px}
+.res{background:var(--bg);border-radius:14px;padding:20px;border:1px solid var(--linha)}
+.res .grande{font-size:clamp(30px,3vw,38px);font-weight:800;letter-spacing:-.02em;color:var(--acento);line-height:1.1}
+.res .linhas{margin:14px 0 0}
+
+/* ficha técnica */
+.tecnica{overflow-x:auto}
+.tecnica table{width:100%;border-collapse:collapse}
+.tecnica th,.tecnica td{text-align:left;padding:10px 12px 10px 0;border-bottom:1px solid var(--linha);font-size:15px;vertical-align:top}
+.tecnica th{color:var(--sub);font-weight:600;width:42%}
+
+/* rodapé */
+.fim{background:var(--verde);color:#fff;padding-block:48px}
+.fim .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px;align-items:center}
+.fim h2{color:#fff}
+.fim p{color:#c8d8cf;margin:8px 0 0}
+.fim .btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end}
+.fim .btn.cheio{background:var(--creme);color:#0b3a28;border-color:var(--creme)}
+.fim .btn.linha{color:#fff}
+footer{background:var(--verde2);color:#a9c2b5;font-size:13px;padding-block:22px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+footer img{height:30px;opacity:.9}
+.exemplo{background:#fff4d6;color:#5b4410;text-align:center;font-size:13px;font-weight:600;padding:6px 16px}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:50;background:rgb(6 14 10/.96);display:grid;grid-template-rows:auto minmax(0,1fr) auto;color:#fff}
+.lb[hidden]{display:none}
+.lb header{display:flex;justify-content:space-between;align-items:center;padding:calc(env(safe-area-inset-top,0px) + 12px) 16px 12px;gap:12px}
+.lb .palcofoto{position:relative;display:grid;place-items:center;padding:0 64px;min-height:0}
+.lb .quadro{position:relative;max-width:100%;max-height:100%;display:inline-block}
+.lb .quadro>img{max-width:100%;max-height:calc(100svh - 190px);display:block;user-select:none;-webkit-user-drag:none}
+.lb .nav{position:absolute;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;border:0;background:rgb(255 255 255/.14);color:#fff;font-size:24px;cursor:pointer}
+.lb .nav:hover{background:rgb(255 255 255/.26)}
+.lb .ant{left:8px}.lb .prox2{right:8px}
+.lb .fechar{border:0;background:rgb(255 255 255/.14);width:44px;height:44px;border-radius:50%;font-size:22px;cursor:pointer;color:#fff}
+.lb .tiras{display:flex;gap:6px;overflow-x:auto;padding:12px 16px calc(env(safe-area-inset-bottom,0px) + 14px)}
+.lb .tiras button{flex:none;width:84px;height:56px;border:2px solid transparent;border-radius:8px;overflow:hidden;padding:0;cursor:pointer;opacity:.55;background:none}
+.lb .tiras button[aria-current=true]{border-color:var(--creme);opacity:1}
+.lb .tiras img{width:100%;height:100%;object-fit:cover;display:block}
+
+/* estados */
+.vazio{max-width:560px;margin:12vh auto;text-align:center;padding:0 16px}
+.vazio h1{margin-bottom:12px}
+
+@media(max-width:980px){
+  .corpo{grid-template-columns:minmax(0,1fr);gap:0}
+  .corpo>.titulo,.corpo>.principal,.corpo>.lateral{grid-column:1;grid-row:auto}
+  .corpo>.lateral{padding-top:0}
+  .valores{position:static;margin-top:24px;box-shadow:none}
+}
+@media(max-width:760px){
+  .mosaico{display:none}
+  .carrossel{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:6px;border-radius:14px;margin:0 calc(-1*max(4vw,16px));padding:0 max(4vw,16px);scrollbar-width:none}
+  .carrossel::-webkit-scrollbar{display:none}
+  .carrossel .foto{flex:0 0 88%;aspect-ratio:4/3;height:auto;scroll-snap-align:center;border-radius:14px}
+  .vertodas{right:max(4vw,16px);bottom:auto;top:10px;min-height:36px;font-size:14px}
+  .cond,.regiao,.sim,.carac,.fim .wrap{grid-template-columns:minmax(0,1fr)}
+  .fim .btns{justify-content:flex-start}
+  .palco{height:340px}
+  .abas .dica{display:none}
+  .busca label{display:none}
+  .topo .btn{display:none}
+  .lb .palcofoto{padding:0}
+  .lb .nav{display:none}
+}
+@media(max-width:420px){.logo{height:32px}.ficha{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.foto>img{transition:none}}
+</style>
+</head>
+<body>
+<header class="band topo"><div class="wrap">
+  <a href="./" aria-label="Téssera Negócios Imobiliários"><img class="logo" src="assets/logo.png" alt="Téssera Negócios Imobiliários"></a>
+  <form class="busca" id="busca">
+    <label for="cod">Código do imóvel</label>
+    <input id="cod" name="cod" autocomplete="off" placeholder="AP0123" aria-label="Código do imóvel">
+    <button type="submit">Buscar</button>
+  </form>
+  <a class="btn cheio" id="zapTopo" href="#">Agendar visita</a>
+</div></header>
+
+<main id="app"></main>
+
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Fotos do imóvel">
+  <header><span id="lbTxt"></span><button class="fechar" id="lbFechar" aria-label="Fechar">✕</button></header>
+  <div class="palcofoto">
+    <div class="quadro" id="lbQuadro"></div>
+    <button class="nav ant" id="lbAnt" aria-label="Foto anterior">‹</button>
+    <button class="nav prox2" id="lbProx" aria-label="Próxima foto">›</button>
+  </div>
+  <div class="tiras" id="lbTiras"></div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="planta3d.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
