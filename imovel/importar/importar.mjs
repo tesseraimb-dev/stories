@@ -9,7 +9,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
-import { gerarPlanta } from './planta.mjs';
+import { classificarFotos, AMBIENTES } from './ambientes.mjs';
 import { buscarRegiao } from './regiao.mjs';
 
 const RAIZ = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -39,6 +39,12 @@ const COMODIDADES = {
 // comodidades que normalmente são do condomínio
 const DO_CONDOMINIO = new Set(['SPORTS_COURT', 'GYM', 'PLAYGROUND', 'PARTY_ROOM', 'GOURMET_SPACE', 'ELEVATOR', 'CONCIERGE_24H',
   'SECURITY_24H', 'SAUNA', 'TENNIS_COURT', 'BICYCLES_PLACE', 'TOYS_PLACE', 'GAME_ROOM', 'CINEMA', 'COWORKING', 'GENERATOR']);
+
+// Contato fixo em todas as páginas
+export const CORRETOR = {
+  nome: 'Gabriel Zulian', cargo: 'Corretor e angariador', imobiliaria: 'Téssera Negócios Imobiliários',
+  creci: 'CRECI 8380J', telefone: '(43) 99987-7766', whatsapp: '5543999877766',
+};
 
 const lerJSON = (p, padrao) => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return padrao; } };
 const primeiro = v => (Array.isArray(v) ? v[0] : v);
@@ -167,6 +173,10 @@ export async function importar(codigo) {
   };
   const andar = desc.match(/(\d{1,2})\s*º?\s*andar/i);
   if (andar) medidas.andar = Number(andar[1]);
+  const frente = desc.match(/(\d+(?:[.,]\d+)?)\s*m(?:etros|ts)?\.?\s*de\s*frente/i);
+  if (frente) medidas.frente = Number(frente[1].replace(',', '.'));
+  const fundo = desc.match(/(\d+(?:[.,]\d+)?)\s*m(?:etros|ts)?\.?\s*de\s*fundos?/i);
+  if (fundo) medidas.fundo = Number(fundo[1].replace(',', '.'));
 
   // fotos
   const pastaFotos = path.join(RAIZ, 'fotos', codigo);
@@ -184,6 +194,23 @@ export async function importar(codigo) {
     } catch (e) { console.warn(`  ⚠ foto ${i + 1}: ${e.message}`); }
   }
   console.log(`  ${fotos.length} fotos com marca d'água`);
+
+  // ambiente de cada foto: dados/extra/<COD>.json → "ambientes" tem prioridade; senão, API do Claude
+  const extra = lerJSON(path.join(RAIZ, 'dados', 'extra', `${codigo}.json`), {});
+  let rotulos = {};
+  if (extra.ambientes) {
+    for (const [n, v] of Object.entries(extra.ambientes)) rotulos[Number(n)] = typeof v === 'string' ? { ambiente: v } : v;
+  } else {
+    const contexto = `${TIPOS[o.property_type] || 'imóvel'}, ${num(o.bedrooms) || 0} quartos sendo ${num(o.suites) || 0} suítes`;
+    rotulos = await classificarFotos(fotos.map(f => path.join(RAIZ, f.src)), contexto) || {};
+    if (Object.keys(rotulos).length) console.log(`  fotos classificadas por ambiente: ${Object.keys(rotulos).length}`);
+  }
+  fotos.forEach((f, i) => {
+    const r = rotulos[i + 1];
+    f.ambiente = r?.ambiente && AMBIENTES.includes(r.ambiente) ? r.ambiente : (r?.ambiente || 'Fotos');
+    if (r?.legenda) f.legenda = r.legenda;
+  });
+  delete extra.ambientes;
 
   const dados = {
     codigo,
@@ -210,22 +237,16 @@ export async function importar(codigo) {
     },
     fotos,
     condominio: condNome ? { nome: condNome } : null,
-    corretor: {
-      nome: 'Téssera Negócios Imobiliários', cargo: 'Atendimento', imobiliaria: 'Téssera Negócios Imobiliários',
-      creci: `CRECI ${o.listing_owner_credential || '8380J'}`, telefone: '(43) 98837-0005', whatsapp: '5543988370005',
-    },
+    corretor: CORRETOR,
   };
 
-  // complementos manuais (condomínio, corretor, destaques, coordenadas...)
-  const extra = lerJSON(path.join(RAIZ, 'dados', 'extra', `${codigo}.json`), {});
+  // complementos manuais (condomínio, valores, destaques, coordenadas...)
+  delete extra.corretor; // o contato é sempre o mesmo
   const mesclar = (a, b) => {
     for (const [k, v] of Object.entries(b)) a[k] = v && typeof v === 'object' && !Array.isArray(v) && a[k] && typeof a[k] === 'object' ? mesclar(a[k], v) : v;
     return a;
   };
   mesclar(dados, extra);
-
-  // planta ilustrativa a partir das quantidades e da área
-  if (!dados.planta) dados.planta = gerarPlanta({ ...dados.medidas, casa, amenities: amen, descricao: desc });
 
   // região: pontos de interesse ao redor (OpenStreetMap)
   if (!dados.regiao) {

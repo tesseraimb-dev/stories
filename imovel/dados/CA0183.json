@@ -32,7 +32,8 @@
     "quartos": 3,
     "suites": 3,
     "banheiros": 4,
-    "vagas": 2
+    "vagas": 2,
+    "frente": 16.5
   },
   "descricao": [
     "Excelente casa em condomínio fechado!! - Golden Park 2 - LONDRINA/PR",
@@ -67,286 +68,205 @@
   "fotos": [
     {
       "src": "fotos/CA0183/01.jpg",
-      "legenda": "Foto 1"
+      "legenda": "Fachada da casa",
+      "ambiente": "Fachada"
     },
     {
       "src": "fotos/CA0183/02.jpg",
-      "legenda": "Foto 2"
+      "legenda": "Vista lateral da casa",
+      "ambiente": "Fachada"
     },
     {
       "src": "fotos/CA0183/03.jpg",
-      "legenda": "Foto 3"
+      "legenda": "Fachada e garagem coberta",
+      "ambiente": "Fachada"
     },
     {
       "src": "fotos/CA0183/04.jpg",
-      "legenda": "Foto 4"
+      "legenda": "Sala com porta pivotante",
+      "ambiente": "Sala"
     },
     {
       "src": "fotos/CA0183/05.jpg",
-      "legenda": "Foto 5"
+      "legenda": "Sala integrada à cozinha",
+      "ambiente": "Sala"
     },
     {
       "src": "fotos/CA0183/06.jpg",
-      "legenda": "Foto 6"
+      "legenda": "Sala integrada à cozinha",
+      "ambiente": "Sala"
     },
     {
       "src": "fotos/CA0183/07.jpg",
-      "legenda": "Foto 7"
+      "legenda": "Cozinha com ilha em pedra",
+      "ambiente": "Cozinha"
     },
     {
       "src": "fotos/CA0183/08.jpg",
-      "legenda": "Foto 8"
+      "legenda": "Sala de estar",
+      "ambiente": "Sala"
     },
     {
       "src": "fotos/CA0183/09.jpg",
-      "legenda": "Foto 9"
+      "legenda": "Churrasqueira e área gourmet",
+      "ambiente": "Área gourmet"
     },
     {
       "src": "fotos/CA0183/10.jpg",
-      "legenda": "Foto 10"
+      "legenda": "Quintal com jardim",
+      "ambiente": "Área externa"
     },
     {
       "src": "fotos/CA0183/11.jpg",
-      "legenda": "Foto 11"
+      "legenda": "Área de serviço",
+      "ambiente": "Área de serviço"
     },
     {
       "src": "fotos/CA0183/12.jpg",
-      "legenda": "Foto 12"
+      "legenda": "Área de serviço com tanque",
+      "ambiente": "Área de serviço"
     },
     {
       "src": "fotos/CA0183/13.jpg",
-      "legenda": "Foto 13"
+      "legenda": "Área de serviço com tanque",
+      "ambiente": "Área de serviço"
     },
     {
       "src": "fotos/CA0183/14.jpg",
-      "legenda": "Foto 14"
+      "legenda": "Suíte com piso laminado",
+      "ambiente": "Suítes"
     },
     {
       "src": "fotos/CA0183/15.jpg",
-      "legenda": "Foto 15"
+      "legenda": "Suíte com banheiro",
+      "ambiente": "Suítes"
     },
     {
       "src": "fotos/CA0183/16.jpg",
-      "legenda": "Foto 16"
+      "legenda": "Banheiro com cuba dupla",
+      "ambiente": "Banheiros"
     },
     {
       "src": "fotos/CA0183/17.jpg",
-      "legenda": "Foto 17"
+      "legenda": "Banheiro da suíte",
+      "ambiente": "Banheiros"
     },
     {
       "src": "fotos/CA0183/18.jpg",
-      "legenda": "Foto 18"
+      "legenda": "Suíte",
+      "ambiente": "Suítes"
     },
     {
       "src": "fotos/CA0183/19.jpg",
-      "legenda": "Foto 19"
+      "legenda": "Banheiro da suíte",
+      "ambiente": "Banheiros"
     },
     {
       "src": "fotos/CA0183/20.jpg",
-      "legenda": "Foto 20"
+      "legenda": "Suíte",
+      "ambiente": "Suítes"
     },
     {
       "src": "fotos/CA0183/21.jpg",
-      "legenda": "Foto 21"
+      "legenda": "Banheiro da suíte",
+      "ambiente": "Banheiros"
     },
     {
       "src": "fotos/CA0183/22.jpg",
-      "legenda": "Foto 22"
+      "legenda": "Suíte",
+      "ambiente": "Suítes"
     },
     {
       "src": "fotos/CA0183/23.jpg",
-      "legenda": "Foto 23"
+      "legenda": "Banheiro",
+      "ambiente": "Banheiros"
     },
     {
       "src": "fotos/CA0183/24.jpg",
-      "legenda": "Foto 24"
+      "legenda": "Portaria e sede do condomínio",
+      "ambiente": "Área comum"
     },
     {
       "src": "fotos/CA0183/25.jpg",
-      "legenda": "Foto 25"
+      "legenda": "Academia",
+      "ambiente": "Área comum"
     },
     {
       "src": "fotos/CA0183/26.jpg",
-      "legenda": "Foto 26"
+      "legenda": "Vista aérea do lazer",
+      "ambiente": "Área comum"
     },
     {
       "src": "fotos/CA0183/27.jpg",
-      "legenda": "Foto 27"
+      "legenda": "Quadra poliesportiva",
+      "ambiente": "Área comum"
     },
     {
       "src": "fotos/CA0183/28.jpg",
-      "legenda": "Foto 28"
+      "legenda": "Área de lazer à noite",
+      "ambiente": "Área comum"
     },
     {
       "src": "fotos/CA0183/29.jpg",
-      "legenda": "Foto 29"
+      "legenda": "Piscina vista de cima",
+      "ambiente": "Área comum"
     },
     {
       "src": "fotos/CA0183/30.jpg",
-      "legenda": "Foto 30"
+      "legenda": "Espaço gourmet do condomínio",
+      "ambiente": "Área comum"
     },
     {
       "src": "fotos/CA0183/31.jpg",
-      "legenda": "Foto 31"
+      "legenda": "Piscina iluminada",
+      "ambiente": "Área comum"
     },
     {
       "src": "fotos/CA0183/32.jpg",
-      "legenda": "Foto 32"
+      "legenda": "Piscinas adulto e infantil",
+      "ambiente": "Área comum"
     },
     {
       "src": "fotos/CA0183/33.jpg",
-      "legenda": "Foto 33"
+      "legenda": "Piscina",
+      "ambiente": "Área comum"
     },
     {
       "src": "fotos/CA0183/34.jpg",
-      "legenda": "Foto 34"
+      "legenda": "Área verde e piscina",
+      "ambiente": "Área comum"
     },
     {
       "src": "fotos/CA0183/35.jpg",
-      "legenda": "Foto 35"
+      "legenda": "Caminhos e área verde",
+      "ambiente": "Área comum"
     },
     {
       "src": "fotos/CA0183/36.jpg",
-      "legenda": "Foto 36"
+      "legenda": "Quadra esportiva",
+      "ambiente": "Área comum"
     },
     {
       "src": "fotos/CA0183/37.jpg",
-      "legenda": "Foto 37"
+      "legenda": "Área verde e quadras",
+      "ambiente": "Área comum"
     },
     {
       "src": "fotos/CA0183/38.jpg",
-      "legenda": "Foto 38"
+      "legenda": "Academia",
+      "ambiente": "Área comum"
     }
   ],
   "condominio": {
     "nome": "Golden Park 2"
   },
   "corretor": {
-    "nome": "Téssera Negócios Imobiliários",
-    "cargo": "Atendimento",
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
     "imobiliaria": "Téssera Negócios Imobiliários",
     "creci": "CRECI 8380J",
-    "telefone": "(43) 98837-0005",
-    "whatsapp": "5543988370005"
-  },
-  "planta": {
-    "ilustrativa": true,
-    "gerada": true,
-    "peDireito": 2.8,
-    "comodos": [
-      {
-        "nome": "Garagem (2 vagas)",
-        "tipo": "externo",
-        "x": 0,
-        "y": 0,
-        "w": 8.9,
-        "h": 2.9
-      },
-      {
-        "nome": "Estar e jantar",
-        "tipo": "social",
-        "x": 0,
-        "y": 2.9,
-        "w": 8.9,
-        "h": 5.1
-      },
-      {
-        "nome": "Cozinha e gourmet",
-        "tipo": "servico",
-        "x": 0,
-        "y": 8,
-        "w": 8.9,
-        "h": 3.3
-      },
-      {
-        "nome": "Área de serviço",
-        "tipo": "servico",
-        "x": 0,
-        "y": 11.3,
-        "w": 2.2,
-        "h": 3
-      },
-      {
-        "nome": "Despensa",
-        "tipo": "servico",
-        "x": 2.2,
-        "y": 11.3,
-        "w": 1.3,
-        "h": 3
-      },
-      {
-        "nome": "Banho social",
-        "tipo": "banho",
-        "x": 3.6,
-        "y": 11.3,
-        "w": 1.8,
-        "h": 3
-      },
-      {
-        "nome": "Escritório",
-        "tipo": "intimo",
-        "x": 5.4,
-        "y": 11.3,
-        "w": 3.6,
-        "h": 3
-      },
-      {
-        "nome": "Circulação",
-        "tipo": "circulacao",
-        "x": 8.9,
-        "y": 2.9,
-        "w": 0.9,
-        "h": 11.3
-      },
-      {
-        "nome": "Suíte master",
-        "tipo": "intimo",
-        "x": 9.8,
-        "y": 2.9,
-        "w": 4.7,
-        "h": 4.6
-      },
-      {
-        "nome": "Banho master",
-        "tipo": "banho",
-        "x": 14.5,
-        "y": 2.9,
-        "w": 1.6,
-        "h": 4.6
-      },
-      {
-        "nome": "Suíte 2",
-        "tipo": "intimo",
-        "x": 9.8,
-        "y": 7.5,
-        "w": 4.7,
-        "h": 3.4
-      },
-      {
-        "nome": "Banho 2",
-        "tipo": "banho",
-        "x": 14.6,
-        "y": 7.5,
-        "w": 1.6,
-        "h": 3.4
-      },
-      {
-        "nome": "Suíte 3",
-        "tipo": "intimo",
-        "x": 9.8,
-        "y": 10.9,
-        "w": 4.7,
-        "h": 3.4
-      },
-      {
-        "nome": "Banho 3",
-        "tipo": "banho",
-        "x": 14.6,
-        "y": 10.9,
-        "w": 1.6,
-        "h": 3.4
-      }
-    ]
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
   },
   "regiao": {
     "sobre": "Morumbi, em Londrina/PR. Num raio de 1,5 km há 9 escolas, 6 farmácias e clínicas, 5 mercados e padarias e 11 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
@@ -464,8 +384,8 @@
       {
         "nome": "Ponto de ônibus",
         "tipo": "transporte",
-        "km": 0.3,
-        "ang": 2.16
+        "km": 0.2,
+        "ang": 0.49
       }
     ]
   }

@@ -11,9 +11,25 @@ Página única que mostra um imóvel pelo código:
 3. Em poucos minutos o link aparece no resumo da execução.
 
 O importador (`importar/importar.mjs`) busca no site da Téssera (Kenlo):
-fotos (com marca d'água no canto e o código), valores, áreas, quartos, descrição e
-características; monta a planta ilustrativa a partir desses números
-(`importar/planta.mjs`) e os pontos próximos pelo OpenStreetMap (`importar/regiao.mjs`).
+fotos (com marca d'água no canto e o código), valores, áreas, frente do terreno,
+quartos, descrição e características; separa as fotos por ambiente
+(`importar/ambientes.mjs`) e busca os pontos próximos pelo OpenStreetMap (`importar/regiao.mjs`).
+
+O contato em todas as páginas é sempre **Gabriel Zulian · (43) 99987-7766**
+(definido em `app.js` → `CORRETOR` e em `importar/importar.mjs` → `CORRETOR`).
+
+### Fotos por ambiente
+
+As fotos do site não vêm com legenda. Para separá-las (fachada, sala, cozinha, suítes,
+banheiros, área comum...) há duas formas:
+
+- **Automática:** cadastre o secret `ANTHROPIC_API_KEY` no repositório
+  (Settings → Secrets and variables → Actions). O importador manda as fotos reduzidas
+  para a API do Claude, que devolve o ambiente e uma legenda curta de cada uma.
+- **Manual:** em `dados/extra/<CODIGO>.json`, informe `"ambientes"` por número da foto
+  (veja `dados/extra/CA0183.json`). Isso tem prioridade sobre a automática.
+
+Sem nenhuma das duas, as fotos aparecem juntas numa única galeria.
 
 Para rodar localmente: `node imovel/importar/importar.mjs CA0183`.
 
@@ -24,7 +40,6 @@ importador de novo. Exemplo:
 
 ```json
 {
-  "corretor": { "nome": "Gabriel Zulian", "cargo": "Corretor e angariador", "telefone": "(43) 99987-7766", "whatsapp": "5543999877766" },
   "valores": { "condominio": 650, "iptuAnual": 2400 },
   "destaques": ["Casa térrea nova", "Piscina e área gourmet"],
   "condominio": { "nome": "Golden Park 2", "sobre": "...", "construtora": "..." }
@@ -48,7 +63,7 @@ Sempre a identidade da Téssera, igual à página de cotações e ao story:
 
 ## Arquivos
 
-- `index.html` estilo e estrutura · `app.js` montagem da página · `planta3d.js` planta 3D e planta baixa
+- `index.html` estilo e estrutura · `app.js` montagem da página
 - `dados/<CODIGO>.json` dados de cada imóvel (`dados/AP0123.json` é o exemplo de layout)
 - `dados/extra/<CODIGO>.json` complementos manuais
 - `fotos/<CODIGO>/` fotos do imóvel

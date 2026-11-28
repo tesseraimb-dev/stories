@@ -80,155 +80,55 @@
   "fotos": [
     {
       "src": "fotos/AP0123/01.svg",
-      "legenda": "Sala de estar"
+      "legenda": "Sala de estar",
+      "ambiente": "Sala"
     },
     {
       "src": "fotos/AP0123/02.svg",
-      "legenda": "Sala de jantar"
+      "legenda": "Sala de jantar",
+      "ambiente": "Sala"
     },
     {
       "src": "fotos/AP0123/03.svg",
-      "legenda": "Varanda gourmet com vista para o lago"
+      "legenda": "Varanda gourmet com vista para o lago",
+      "ambiente": "Varanda"
     },
     {
       "src": "fotos/AP0123/04.svg",
-      "legenda": "Cozinha planejada"
+      "legenda": "Cozinha planejada",
+      "ambiente": "Cozinha"
     },
     {
       "src": "fotos/AP0123/05.svg",
-      "legenda": "Suíte master"
+      "legenda": "Suíte master",
+      "ambiente": "Suítes"
     },
     {
       "src": "fotos/AP0123/06.svg",
-      "legenda": "Banheiro da suíte master"
+      "legenda": "Banheiro da suíte master",
+      "ambiente": "Banheiros"
     },
     {
       "src": "fotos/AP0123/07.svg",
-      "legenda": "Suíte 2"
+      "legenda": "Suíte 2",
+      "ambiente": "Suítes"
     },
     {
       "src": "fotos/AP0123/08.svg",
-      "legenda": "Suíte 3"
+      "legenda": "Suíte 3",
+      "ambiente": "Suítes"
     },
     {
       "src": "fotos/AP0123/09.svg",
-      "legenda": "Fachada do edifício"
+      "legenda": "Fachada do edifício",
+      "ambiente": "Fachada"
     },
     {
       "src": "fotos/AP0123/10.svg",
-      "legenda": "Piscina do condomínio"
+      "legenda": "Piscina do condomínio",
+      "ambiente": "Área comum"
     }
   ],
-  "planta": {
-    "ilustrativa": true,
-    "peDireito": 2.7,
-    "comodos": [
-      {
-        "nome": "Varanda gourmet",
-        "tipo": "externo",
-        "x": 0,
-        "y": 0,
-        "w": 6,
-        "h": 2.4
-      },
-      {
-        "nome": "Estar e jantar",
-        "tipo": "social",
-        "x": 0,
-        "y": 2.4,
-        "w": 6,
-        "h": 4.6
-      },
-      {
-        "nome": "Cozinha",
-        "tipo": "servico",
-        "x": 0,
-        "y": 7,
-        "w": 2.6,
-        "h": 2.2
-      },
-      {
-        "nome": "Lavabo",
-        "tipo": "banho",
-        "x": 2.6,
-        "y": 7,
-        "w": 1.4,
-        "h": 2.2
-      },
-      {
-        "nome": "Lavanderia",
-        "tipo": "servico",
-        "x": 4,
-        "y": 7,
-        "w": 2,
-        "h": 2.2
-      },
-      {
-        "nome": "Suíte master",
-        "tipo": "intimo",
-        "x": 6,
-        "y": 0,
-        "w": 4.4,
-        "h": 4
-      },
-      {
-        "nome": "Banho master",
-        "tipo": "banho",
-        "x": 10.4,
-        "y": 0,
-        "w": 3.6,
-        "h": 2
-      },
-      {
-        "nome": "Closet",
-        "tipo": "intimo",
-        "x": 10.4,
-        "y": 2,
-        "w": 3.6,
-        "h": 2
-      },
-      {
-        "nome": "Circulação",
-        "tipo": "circulacao",
-        "x": 6,
-        "y": 4,
-        "w": 8,
-        "h": 1.2
-      },
-      {
-        "nome": "Suíte 2",
-        "tipo": "intimo",
-        "x": 6,
-        "y": 5.2,
-        "w": 3.2,
-        "h": 4
-      },
-      {
-        "nome": "Banho 2",
-        "tipo": "banho",
-        "x": 9.2,
-        "y": 5.2,
-        "w": 1.8,
-        "h": 2
-      },
-      {
-        "nome": "Banho 3",
-        "tipo": "banho",
-        "x": 9.2,
-        "y": 7.2,
-        "w": 1.8,
-        "h": 2
-      },
-      {
-        "nome": "Suíte 3",
-        "tipo": "intimo",
-        "x": 11,
-        "y": 5.2,
-        "w": 3,
-        "h": 4
-      }
-    ]
-  },
   "condominio": {
     "nome": "Edifício Mirante do Lago",
     "construtora": "Construtora Exemplo",
@@ -342,13 +242,5 @@
     "Sol da manhã nas áreas sociais",
     "2 vagas cobertas e depósito privativo",
     "Desocupado, pronto para morar"
-  ],
-  "plantasOficiais": [
-    {
-      "src": "fotos/AP0123/planta.svg",
-      "titulo": "Planta 128 m²",
-      "area": 128.8,
-      "descricao": "3 suítes, varanda gourmet e lavabo"
-    }
   ]
 }

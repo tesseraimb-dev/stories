@@ -1,7 +1,7 @@
 name: Importar imóvel
 
 # Busca um ou mais imóveis no site da Téssera pelo código, baixa as fotos com marca
-# d'água, monta a planta ilustrativa e a região, salva em imovel/ e republica o site.
+# d'água, separa por ambiente, busca a região, salva em imovel/ e republica o site.
 # Depois de rodar, o imóvel fica em:
 #   https://tesseraimb-dev.github.io/stories/imovel/?codigo=CODIGO
 on:
@@ -32,6 +32,9 @@ jobs:
           node-version: 22
       - run: npm install
       - name: Importar do site da Téssera
+        env:
+          # opcional: com esta chave as fotos são separadas por ambiente automaticamente
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
         run: node imovel/importar/importar.mjs $CODIGOS
       - name: Salvar no repositório
         run: |

@@ -8,7 +8,6 @@ const n1 = v => Number(v).toLocaleString('pt-BR', { maximumFractionDigits: 1 });
 const plural = (n, um, varios) => `${n} ${n === 1 ? um : varios}`;
 const lista = v => (Array.isArray(v) ? v : v ? [v] : []);
 
-const CORES = { social: '#e9dcc4', intimo: '#d6e4da', banho: '#cfe0ea', servico: '#e6e1d8', externo: '#dfe9c9', circulacao: '#eeeeea' };
 const CATS = {
   lazer: { nome: 'Lazer', cor: '#4caf7a' },
   compras: { nome: 'Compras', cor: '#e0a85a' },
@@ -17,6 +16,16 @@ const CATS = {
   servicos: { nome: 'Serviços', cor: '#b58cd9' },
   transporte: { nome: 'Transporte', cor: '#d9c24a' },
 };
+// Contato fixo em todas as páginas de imóvel
+const CORRETOR = {
+  nome: 'Gabriel Zulian', cargo: 'Corretor e angariador', imobiliaria: 'Téssera Negócios Imobiliários',
+  creci: 'CRECI 8380J', telefone: '(43) 99987-7766', whatsapp: '5543999877766',
+};
+// ordem em que os ambientes aparecem na página
+const ORDEM_AMBIENTES = ['Fachada', 'Sala', 'Cozinha', 'Área gourmet', 'Varanda', 'Suítes', 'Quartos', 'Banheiros', 'Escritório',
+  'Área de serviço', 'Área externa', 'Garagem', 'Área comum', 'Vista', 'Outros', 'Fotos'];
+const slug = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-');
+
 const ICONE_ZAP = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>';
 
 /* ---------- código do imóvel ---------- */
@@ -59,7 +68,8 @@ async function carregar() {
 /* ---------- página ---------- */
 function render(d) {
   marcaGravada = !!d.fotosComMarca;
-  const v = d.valores, m = d.medidas, c = d.condominio || {}, end = d.endereco, cor = d.corretor;
+  const v = d.valores, m = d.medidas, c = d.condominio || {}, end = d.endereco, cor = CORRETOR;
+  const grupos = agrupar(d.fotos);
   const fins = [v.venda && 'venda', v.locacao && 'locacao'].filter(Boolean);
   const finInicial = fins.includes(params.get('finalidade')) ? params.get('finalidade') : fins[0];
   const fachada = d.fotos.find(f => /fachada/i.test(f.legenda)) || d.fotos[d.fotos.length > 1 ? 1 : 0];
@@ -80,7 +90,6 @@ function render(d) {
   ].filter(Boolean);
 
   const dados = [
-    [rArea, `${n1(m.areaPrivativa)} m²`, true], [rTotal, m.areaTotal && `${n1(m.areaTotal)} m²`, true],
     ['Quartos', m.quartos], ['Suítes', m.suites], ['Banheiros', m.banheiros], ['Vagas', m.vagas],
     ['Andar', m.andar && `${m.andar}º`], ['Posição solar', m.posicaoSolar], ['Face', m.face], ['Situação', d.situacao],
   ].filter(x => x[1] != null && x[1] !== '');
@@ -113,6 +122,8 @@ function render(d) {
     </aside>
 
     <div class="principal">
+      ${ambientesHTML(grupos, d.codigo)}
+
       <section class="sec desc" id="imovel">
         <div class="cab-sec"><div><h2>O imóvel</h2></div><p>${esc(d.tipo)} · ${esc(end.bairro)}</p></div>
         ${d.descricao.map(p => Array.isArray(p) ? `<ul class="lista lista-desc">${p.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : `<p>${esc(p)}</p>`).join('')}
@@ -120,28 +131,14 @@ function render(d) {
         <div class="dados">${dados.map(([k, x, l]) => `<div><span class="rotulo">${esc(k)}</span><b class="${l ? 'l' : ''}">${esc(x)}</b></div>`).join('')}</div>
       </section>
 
-      <section class="sec" id="plantas">
-        <div class="cab-sec"><div><h2>Plantas</h2></div><p>${n1(m.areaPrivativa)} m² de ${rArea.toLowerCase()}${d.planta ? ` em ${d.planta.comodos.length} ambientes` : ''}</p></div>
-        <div class="plantas">
-          <div>
-            ${lista(d.plantasOficiais).length ? `<div class="cartoes">${d.plantasOficiais.map((p, i) => `
-              <button class="cartao" data-planta="${i}"><span class="t">${esc(p.titulo)}<span>${n1(p.area)} m²</span></span><small>${esc(p.descricao || '')}</small><img src="${esc(p.src)}" alt="${esc(p.titulo)}" loading="lazy"></button>`).join('')}</div>` : ''}
-            ${d.planta ? `<div class="planta">
-              <div class="abas" role="group" aria-label="Visualização da planta">
-                <button aria-pressed="true" data-vista="3d">3D</button>
-                <button aria-pressed="false" data-vista="2d">Planta baixa</button>
-                <span class="dica">Arraste para girar · role para aproximar</span>
-              </div>
-              <div class="palco" id="palco"></div>
-            </div>
-            ${d.planta.ilustrativa ? '<p class="aviso">Modelo 3D montado a partir das medidas e ambientes anunciados. Disposição e medidas aproximadas.</p>' : ''}` : ''}
-          </div>
-          <div>
-            ${lista(d.destaques).length ? `<h3>Destaques</h3><ul class="lista forte">${d.destaques.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
-            ${lista(d.caracteristicas?.['Imóvel']).length ? `<h3 style="margin-top:24px">No imóvel</h3><ul class="lista">${d.caracteristicas['Imóvel'].map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
-          </div>
+      ${metragemHTML(d, rArea, rTotal)}
+
+      ${lista(d.destaques).length || lista(d.caracteristicas?.['Imóvel']).length ? `<section class="sec" id="caracteristicas">
+        <div class="listas">
+          ${lista(d.destaques).length ? `<div><h3>Destaques</h3><ul class="lista forte">${d.destaques.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
+          ${lista(d.caracteristicas?.['Imóvel']).length ? `<div><h3>No imóvel</h3><ul class="lista">${d.caracteristicas['Imóvel'].map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
         </div>
-      </section>
+      </section>` : ''}
 
       ${d.condominio ? `<section class="sec" id="condominio">
         <div class="cab-sec"><div><h2>${esc(c.nome)}</h2></div><p>O condomínio</p></div>
@@ -232,9 +229,81 @@ function render(d) {
 
   const visor = criarVisor(d.codigo);
   document.querySelectorAll('[data-foto]').forEach(b => b.onclick = () => visor(d.fotos, +b.dataset.foto));
-  document.querySelectorAll('[data-planta]').forEach(b => b.onclick = () => visor(d.plantasOficiais.map(p => ({ src: p.src, legenda: p.titulo })), +b.dataset.planta, false));
-  if (d.planta) iniciarPlanta(d.planta);
+  document.querySelectorAll('[data-grupo]').forEach(b => b.onclick = () => visor(grupos[+b.dataset.grupo].fotos, +b.dataset.i));
   if (d.regiao) mapa(d.regiao.proximidades);
+}
+
+function agrupar(fotos) {
+  const mapa = new Map();
+  fotos.forEach(f => { const a = f.ambiente || 'Fotos'; if (!mapa.has(a)) mapa.set(a, []); mapa.get(a).push(f); });
+  const pos = a => { const k = ORDEM_AMBIENTES.indexOf(a); return k < 0 ? 99 : k; };
+  return [...mapa.entries()].sort((x, y) => pos(x[0]) - pos(y[0])).map(([nome, fotos]) => ({ nome, fotos }));
+}
+
+function ambientesHTML(grupos, cod) {
+  if (!grupos.length) return '';
+  const total = grupos.reduce((s, g) => s + g.fotos.length, 0);
+  const so = grupos.length === 1 && grupos[0].nome === 'Fotos';
+  return `<section class="sec" id="ambientes">
+    <div class="cab-sec"><div><h2>${so ? 'Fotos' : 'Fotos por ambiente'}</h2></div><p>${total} fotos</p></div>
+    ${so ? '' : `<nav class="chips" aria-label="Ambientes">${grupos.map(g => `<a href="#amb-${slug(g.nome)}">${esc(g.nome)} <span>${g.fotos.length}</span></a>`).join('')}</nav>`}
+    <div class="ambs">${grupos.map((g, gi) => `<div class="amb n${Math.min(g.fotos.length, 3)}" id="amb-${slug(g.nome)}">
+      ${so ? '' : `<h3>${esc(g.nome)} <span class="sub">· ${plural(g.fotos.length, 'foto', 'fotos')}</span></h3>`}
+      <div class="grade-fotos">${g.fotos.map((f, i) => `<button class="foto ${tamanho(g.fotos.length, i)}" data-grupo="${gi}" data-i="${i}" aria-label="Abrir foto: ${esc(f.legenda)}">
+        <img src="${esc(f.src)}" alt="${esc(f.legenda)}" loading="lazy" draggable="false">${marcaDagua(cod)}
+        <span class="leg">${esc(f.legenda)}</span></button>`).join('')}</div>
+    </div>`).join('')}</div>
+  </section>`;
+}
+
+// destaca fotos para que a grade de 3 colunas feche sem buracos:
+// n múltiplo de 3 (≥6): primeira grande (2×2); resto 2: uma larga; resto 1: duas largas
+function tamanho(n, i) {
+  if (n < 3) return '';
+  if (n % 3 === 0) return n >= 6 && i === 0 ? 'g' : '';
+  if (n % 3 === 2) return i === 0 ? 'w' : '';
+  return i === 0 || i === 2 ? 'w' : '';
+}
+
+function metragemHTML(d, rArea, rTotal) {
+  const m = d.medidas, v = d.valores;
+  const terreno = m.areaTotal && /terreno/i.test(rTotal);
+  const prof = terreno && m.frente ? (m.fundo || m.areaTotal / m.frente) : null;
+  const itens = [
+    [rArea, `${n1(m.areaPrivativa)} m²`, true],
+    m.areaTotal ? [rTotal, `${n1(m.areaTotal)} m²`, true] : null,
+    m.frente ? ['Frente do terreno', `${n1(m.frente)} m`] : null,
+    prof ? [m.fundo ? 'Fundo do terreno' : 'Profundidade (aprox.)', `${m.fundo ? '' : '≈ '}${n1(prof)} m`] : null,
+    v.venda ? [`Valor do m² (${rArea.toLowerCase()})`, brl(v.venda / m.areaPrivativa)] : null,
+    v.venda && terreno ? ['Valor do m² do terreno', brl(v.venda / m.areaTotal)] : null,
+  ].filter(Boolean);
+  const pct = m.areaTotal ? Math.round(m.areaPrivativa / m.areaTotal * 100) : null;
+  // desenho do terreno em escala, quando há frente; senão, barras comparando as áreas
+  let fig = '';
+  if (prof) {
+    const W = 300, k = Math.min(240 / m.frente, 240 / prof), w = m.frente * k, h = prof * k, x = (W - w) / 2, y = 30;
+    fig = `<svg viewBox="0 0 ${W} ${h + 70}" class="lote" role="img" aria-label="Terreno de ${n1(m.frente)} por ${n1(prof)} metros">
+      <rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" class="t"/>
+      <text x="${W / 2}" y="${y + h / 2 - 4}" text-anchor="middle" class="big">${n1(m.areaTotal)} m²</text>
+      <text x="${W / 2}" y="${y + h / 2 + 18}" text-anchor="middle">terreno</text>
+      <line x1="${x}" y1="${y + h + 16}" x2="${x + w}" y2="${y + h + 16}" class="c"/>
+      <text x="${W / 2}" y="${y + h + 36}" text-anchor="middle">frente ${n1(m.frente)} m</text>
+      <line x1="${x - 14}" y1="${y}" x2="${x - 14}" y2="${y + h}" class="c"/>
+      <text transform="translate(${x - 22},${y + h / 2}) rotate(-90)" text-anchor="middle">${m.fundo ? '' : '≈ '}${n1(prof)} m</text>
+      <text x="${W / 2}" y="${y - 10}" text-anchor="middle" class="rua">rua</text>
+    </svg>`;
+  } else if (m.areaTotal) {
+    fig = `<div class="barras">
+      <div><span>${esc(rTotal)}</span><i style="width:100%"></i><b>${n1(m.areaTotal)} m²</b></div>
+      <div><span>${esc(rArea)}</span><i class="a" style="width:${pct}%"></i><b>${n1(m.areaPrivativa)} m²</b></div></div>`;
+  }
+  return `<section class="sec" id="metragem">
+    <div class="cab-sec"><div><h2>Metragem</h2></div><p>${pct && terreno ? `${rArea} equivale a ${pct}% do terreno` : 'Áreas informadas no anúncio'}</p></div>
+    <div class="metragem ${fig ? '' : 'so'}">
+      ${fig ? `<div class="fig-m">${fig}</div>` : ''}
+      <div class="ficha">${itens.map(([k, x, l]) => `<div><span class="rotulo">${esc(k)}</span><b class="num ${l ? 'l' : ''}">${esc(x)}</b></div>`).join('')}</div>
+    </div>
+  </section>`;
 }
 
 const metades = arr => { const k = Math.ceil(arr.length / 2); return [arr.slice(0, k), arr.slice(k)]; };
@@ -335,20 +404,6 @@ function criarVisor(cod) {
     $('#lbTiras').innerHTML = fotos.map((f, k) => `<button data-i="${k}" aria-label="${esc(f.legenda)}"><img src="${esc(f.src)}" alt="" loading="lazy"></button>`).join('');
     lb.hidden = false; document.body.style.overflow = 'hidden'; mostrar(i); $('#lbFechar').focus();
   };
-}
-
-/* ---------- planta 3D / baixa ---------- */
-function iniciarPlanta(p) {
-  const palco = $('#palco');
-  let vista = window.THREE ? '3d' : '2d', parar = null;
-  const abrir = () => {
-    parar?.(); parar = null; palco.innerHTML = '';
-    document.querySelectorAll('[data-vista]').forEach(b => b.setAttribute('aria-pressed', b.dataset.vista === vista));
-    parar = vista === '3d' && window.THREE ? Planta.tresD(palco, p, CORES) : Planta.duasD(palco, p, CORES, n1, esc);
-  };
-  document.querySelectorAll('[data-vista]').forEach(b => b.onclick = () => { vista = b.dataset.vista; abrir(); });
-  if (!window.THREE) $('[data-vista="3d"]').hidden = true;
-  abrir();
 }
 
 carregar();
