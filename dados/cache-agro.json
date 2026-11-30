@@ -33,6 +33,77 @@
     "valor": 386,
     "variacaoPct": 0.5,
     "data": "2026-11-30",
+    "media": true,
+    "uf": "PR",
+    "n": 21,
+    "min": 386,
+    "max": 386,
+    "praca": "média PR (21 praças)"
+  },
+  "soja__estado": {
+    "valor": 143.99689655172418,
+    "variacaoPct": 0.5103448275862067,
+    "data": "2026-11-30",
+    "media": true,
+    "uf": "PR",
+    "n": 29,
+    "min": 140,
+    "max": 170,
+    "praca": "média PR (29 praças)"
+  },
+  "milho__estado": {
+    "valor": 55.5848275862069,
+    "variacaoPct": 1.337931034482758,
+    "data": "2026-11-30",
+    "media": true,
+    "uf": "PR",
+    "n": 29,
+    "min": 48.46,
+    "max": 72,
+    "praca": "média PR (29 praças)"
+  },
+  "trigo__estado": {
+    "valor": 80.0893103448276,
+    "variacaoPct": 1.1137931034482758,
+    "data": "2026-11-30",
+    "media": true,
+    "uf": "PR",
+    "n": 29,
+    "min": 65,
+    "max": 86.9,
+    "praca": "média PR (29 praças)"
+  },
+  "boi__estado": {
+    "valor": 397.5,
+    "variacaoPct": 0.5,
+    "data": "2026-11-30",
+    "media": true,
+    "uf": "PR",
+    "n": 14,
+    "min": 397.5,
+    "max": 397.5,
+    "praca": "média PR (14 praças)"
+  },
+  "vaca__estado": {
+    "valor": 366,
+    "variacaoPct": 0.8,
+    "data": "2026-11-30",
+    "media": true,
+    "uf": "PR",
+    "n": 14,
+    "min": 366,
+    "max": 366,
+    "praca": "média PR (14 praças)"
+  },
+  "novilha__estado": {
+    "valor": 386,
+    "variacaoPct": 0.5,
+    "data": "2026-11-30",
+    "media": true,
+    "uf": "PR",
+    "n": 21,
+    "min": 386,
+    "max": 386,
     "praca": "média PR (21 praças)"
   }
 }
