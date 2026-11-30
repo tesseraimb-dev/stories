@@ -127,7 +127,7 @@ function linhasAgrolink(html) {
       return {
         praca: c[1],
         valor: num(c[2]),
-        variacaoPct: v ? (v[1] === '▼' ? -1 : 1) * num(v[2]) : null,
+        variacaoPct: v ? (v[1] === '▼' ? -1 : 1) * num(v[2]) : /est[áa]vel/i.test(c[3]) ? 0 : null,
         data: `20${aa}-${mm}-${dd}`,
       };
     });
