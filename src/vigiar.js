@@ -35,7 +35,11 @@ async function assinatura() {
 function mudou(antes, agora) {
   const diffs = [];
   for (const grupo of ['fito', 'agrolink']) {
-    for (const [k, v] of Object.entries(agora[grupo])) if (v && antes[grupo]?.[k] && v !== antes[grupo][k]) diffs.push(`${grupo}.${k}: ${antes[grupo][k]} → ${v}`);
+    for (const [k, v] of Object.entries(agora[grupo])) {
+      const a = antes[grupo]?.[k];
+      // só conta como novidade se a data for igual ou mais nova (ignora versões antigas servidas pelo site)
+      if (v && a && v !== a && v.split('@')[1] >= a.split('@')[1]) diffs.push(`${grupo}.${k}: ${a} → ${v}`);
+    }
   }
   // dólar ao vivo oscila o tempo todo: só atualiza a página quando mexe pelo menos R$ 0,01
   if (agora.dolar && antes.dolar && Math.abs(agora.dolar - antes.dolar) >= 0.01) diffs.push(`dólar: ${antes.dolar} → ${agora.dolar}`);
@@ -63,7 +67,7 @@ while (horaSP() < ate) {
         disparar(`${diffs.length} cotação(ões) nova(s)`);
       } else console.log(`  ${horaSP()} sem mudança`);
       // mescla: guarda o que veio nesta rodada sem perder o que falhou
-      for (const g of ['fito', 'agrolink']) for (const [k, v] of Object.entries(sig[g])) if (v) base[g][k] = v;
+      for (const g of ['fito', 'agrolink']) for (const [k, v] of Object.entries(sig[g])) if (v && (!base[g][k] || v.split('@')[1] >= base[g][k].split('@')[1])) base[g][k] = v;
       if (sig.dolar && diffs.some((d) => d.startsWith('dólar'))) base.dolar = sig.dolar; // referência = último valor publicado
     }
   }

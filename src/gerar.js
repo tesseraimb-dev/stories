@@ -30,6 +30,14 @@ async function obterDolar() {
 
 // Cotações, por item: a mais recente entre Fito App e Agrolink (empate: Fito) → valor manual (dados/cotacoes.json).
 // Se uma fonte cair, vale o último valor salvo dela (dados/cache-*.json).
+// Junta o cache com a consulta nova sem nunca trocar uma cotação por outra mais antiga
+// (o Agrolink às vezes serve uma versão antiga da página).
+function maisNovo(cache = {}, novo = {}) {
+  const out = { ...cache };
+  for (const [k, v] of Object.entries(novo || {})) if (!out[k] || !out[k].data || (v.data && v.data >= out[k].data)) out[k] = v;
+  return out;
+}
+
 async function obterCotacoes() {
   const itens = [...cfg.cotacoes.graos.itens, ...cfg.cotacoes.pecuaria.itens];
   const manual = ler(P('dados/cotacoes.json'), { valores: {} });
@@ -40,10 +48,10 @@ async function obterCotacoes() {
     fitoDados.cafe = { nome: 'Café Beneficiado Tipo 6', unidade: 'R$/sc 60kg', valor: 1380, variacaoPct: -0.06, data: '2026-11-27' };
     agroDados = { novilha: { valor: 386, variacaoPct: 0.5, data: '2026-11-27' } };
   } else {
-    fitoDados = { ...ler(P('dados/cache-fito.json')), ...(await fito(cfg.cotacoes.fitoPraca)) };
+    fitoDados = maisNovo(ler(P('dados/cache-fito.json')), await fito(cfg.cotacoes.fitoPraca));
     salvar(P('dados/cache-fito.json'), fitoDados);
     // Consulta o Agrolink para todos os itens: vale a cotação com a data mais recente entre as duas fontes
-    agroDados = { ...ler(P('dados/cache-agro.json')), ...(await agrolink(itens)) };
+    agroDados = maisNovo(ler(P('dados/cache-agro.json')), await agrolink(itens));
     salvar(P('dados/cache-agro.json'), agroDados);
   }
   const valores = {}, variacoes = {}, datas = {}, fontes = new Set();
