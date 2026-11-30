@@ -28,7 +28,7 @@ async function obterDolar() {
   return cache;
 }
 
-// Cotações, por item: Fito App → Agrolink → valor manual (dados/cotacoes.json).
+// Cotações, por item: a mais recente entre Fito App e Agrolink (empate: Fito) → valor manual (dados/cotacoes.json).
 // Se uma fonte cair, vale o último valor salvo dela (dados/cache-*.json).
 async function obterCotacoes() {
   const itens = [...cfg.cotacoes.graos.itens, ...cfg.cotacoes.pecuaria.itens];
@@ -42,14 +42,17 @@ async function obterCotacoes() {
   } else {
     fitoDados = { ...ler(P('dados/cache-fito.json')), ...(await fito(cfg.cotacoes.fitoPraca)) };
     salvar(P('dados/cache-fito.json'), fitoDados);
-    const faltam = itens.filter((i) => i.slug && !(i.fito && fitoDados[i.fito]));
-    agroDados = { ...ler(P('dados/cache-agro.json')), ...(await agrolink(faltam)) };
+    // Consulta o Agrolink para todos os itens: vale a cotação com a data mais recente entre as duas fontes
+    agroDados = { ...ler(P('dados/cache-agro.json')), ...(await agrolink(itens)) };
     salvar(P('dados/cache-agro.json'), agroDados);
   }
   const valores = {}, variacoes = {}, datas = {}, fontes = new Set();
   for (const i of itens) {
-    const f = i.fito && fitoDados[i.fito];
-    const a = !f && i.slug && agroDados[i.chave];
+    const fx = i.fito && fitoDados[i.fito];
+    const ax = i.slug && agroDados[i.chave];
+    // a mais recente vence; empate fica com o Fito
+    const f = fx && (!ax || fx.data >= ax.data) ? fx : null;
+    const a = !f && ax ? ax : null;
     const v = f ? f.valor : a ? a.valor : manual.valores?.[i.chave];
     if (v == null) continue;
     valores[i.chave] = v;
