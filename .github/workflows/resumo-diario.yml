@@ -37,11 +37,18 @@ jobs:
         with:
           path: saida/site
       - name: Salvar histórico das cotações
+        continue-on-error: true   # nunca impede a página de ser publicada
         run: |
           git config user.name "tessera-bot"
           git config user.email "actions@users.noreply.github.com"
           git add dados/cache-*.json dados/historico.json
-          git diff --cached --quiet || (git commit -m "cotações $(date +%F)" && git push)
+          git diff --cached --quiet && exit 0
+          git commit -m "cotações $(date +%F)"
+          for i in 1 2 3; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            sleep 5
+          done
+          exit 1
 
   publicar-pagina:
     needs: gerar
