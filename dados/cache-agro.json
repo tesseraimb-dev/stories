@@ -21,13 +21,13 @@
     "praca": "Londrina (PR)",
     "valor": 393.48,
     "variacaoPct": 2.6,
-    "data": "2026-11-24"
+    "data": "2026-11-30"
   },
   "vaca": {
     "praca": "Londrina (PR)",
     "valor": 354.13,
     "variacaoPct": 2.9,
-    "data": "2026-11-24"
+    "data": "2026-11-30"
   },
   "novilha": {
     "valor": 386,
@@ -131,32 +131,59 @@
     "praca": "média PR (29 praças)"
   },
   "boi__estado": {
-    "valor": 397.5,
-    "variacaoPct": 0.5,
+    "valor": 397.286,
+    "variacaoPct": 1.473333333333333,
     "data": "2026-11-30",
     "media": true,
     "uf": "PR",
-    "n": 14,
-    "min": 397.5,
-    "max": 397.5,
+    "n": 30,
+    "min": 385,
+    "max": 406.25,
     "valores": [
-      397.5
+      385,
+      391.92,
+      393.48,
+      394,
+      394.84,
+      395,
+      396.34,
+      397.5,
+      399,
+      400,
+      400.63,
+      403.8,
+      404.5,
+      406.25
     ],
-    "praca": "média PR (14 praças)"
+    "praca": "média PR (30 praças)"
   },
   "vaca__estado": {
-    "valor": 366,
-    "variacaoPct": 0.8,
+    "valor": 360.1756666666667,
+    "variacaoPct": 1.7333333333333323,
     "data": "2026-11-30",
     "media": true,
     "uf": "PR",
-    "n": 14,
-    "min": 366,
-    "max": 366,
+    "n": 30,
+    "min": 340,
+    "max": 374.22,
     "valores": [
-      366
+      340,
+      343.33,
+      345,
+      345.68,
+      349.21,
+      352.1,
+      352.73,
+      353.1,
+      354.13,
+      355,
+      360,
+      366,
+      370,
+      373.67,
+      374.22
     ],
-    "praca": "média PR (14 praças)"
+    "praca": "média PR (30 praças)"
   },
   "novilha__estado": {
     "valor": 386,
