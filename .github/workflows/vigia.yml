@@ -37,7 +37,7 @@ jobs:
       - name: Vigiar
         run: |
           if [ "${{ github.event.schedule }}" = "47 8 * * *" ]; then
-            node src/vigiar.js --intervalo 2 --de 07:00 --ate 11:40 --postar-de 09:00 --postar-ate 10:00
+            node src/vigiar.js --intervalo 2 --de 07:00 --ate 11:40
           else
-            node src/vigiar.js --intervalo 2 --ate 12:50 --postar-de 09:00 --postar-ate 10:00
+            node src/vigiar.js --intervalo 2 --ate 12:50
           fi
