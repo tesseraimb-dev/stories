@@ -39,8 +39,41 @@ const dataBCB = (d) => {
 // - Durante o dia útil usa o boletim mais recente DE HOJE (Abertura ~10h, Intermediários, Fechamento ~13h)
 //   e compara com o fechamento do dia útil anterior.
 // - Antes da abertura (ou em fim de semana) mostra o último fechamento.
+// Google Finance (comercial, em tempo real). Lê o bloco de dados da página: pontos [[ano,mês,dia,h,min,…],[preço,…]]
+// em UTC; o último é o preço atual e o último de um dia anterior é o fechamento de referência.
+async function dolarGoogle() {
+  const html = await get('https://www.google.com/finance/quote/USD-BRL?hl=pt', { tipo: 'text' });
+  const fim = html.indexOf('"USD / BRL",86400');
+  if (fim < 0) throw new Error('bloco de dados não encontrado (layout do Google mudou?)');
+  const trecho = html.slice(Math.max(0, fim - 30000), fim);
+  const pts = [...trecho.matchAll(/\[\[(\d{4}),(\d{1,2}),(\d{1,2}),(\d{1,2}),(\d{1,2}),null,null,\[\]\],\[([\d.]+),/g)]
+    .map((m) => ({ quando: new Date(Date.UTC(+m[1], +m[2] - 1, +m[3], +m[4], +m[5])), valor: +m[6] }));
+  // fica só com a última sequência crescente (a série do USD/BRL)
+  let i = pts.length - 1;
+  while (i > 0 && pts[i - 1].quando < pts[i].quando) i--;
+  const serie = pts.slice(i);
+  if (serie.length < 2) throw new Error('série do dólar vazia');
+  const diaSP = (d) => d.toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' });
+  const atual = serie.at(-1);
+  const anterior = [...serie].reverse().find((p) => diaSP(p.quando) < diaSP(atual.quando));
+  if (!(atual.valor > 3 && atual.valor < 10)) throw new Error(`valor fora do esperado: ${atual.valor}`);
+  return {
+    compra: atual.valor, venda: atual.valor, maxima: null, minima: null,
+    variacaoPct: anterior ? ((atual.valor - anterior.valor) / anterior.valor) * 100 : null,
+    historico: serie.map((p) => p.valor).slice(-20),
+    atualizadoEm: atual.quando.toISOString(),
+    boletim: null,
+    fonte: 'Google Finance · comercial',
+  };
+}
+
 export const dolar = () =>
-  tentar('Dólar PTAX (BCB)', async () => {
+  tentar('Dólar comercial', async () => {
+    try {
+      return await dolarGoogle();
+    } catch (e) {
+      console.warn(`    (Google Finance indisponível: ${e.message}; usando PTAX do Banco Central)`);
+    }
     const s = await get('https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/20?formato=json');
     const fechamentos = s.map((d) => ({ data: dataBCB(d.data).slice(0, 10), valor: Number(d.valor) })); // BCB usa ponto decimal
     const hojeSP = new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' });

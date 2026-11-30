@@ -1,0 +1,43 @@
+name: Vigia de cotações (a cada 2 min)
+
+# Confere Fito App, Agrolink e dólar (Google Finance) a cada 2 minutos, das 07:00 às 12:50 de Brasília,
+# e dispara "Atualizar cotações Téssera" sempre que alguma cotação muda.
+# O agendador do GitHub atrasa e não roda de 2 em 2 min, por isso o vigia é UMA execução longa:
+# liga às 05:47 e espera dar 07:00. Como um job dura no máximo 6 h, a segunda parte (11:37) entra
+# na fila e assume quando a primeira terminar.
+on:
+  schedule:
+    - cron: "47 8 * * *"    # 05:47 → vigia de 07:00 até 11:40
+    - cron: "37 14 * * *"   # 11:37 → vigia até 12:50
+  workflow_dispatch: {}     # ligar o vigia na hora (ele roda até 12:50)
+  push:                     # liga o vigia quando o próprio vigia é alterado
+    branches: [main]
+    paths: ["src/vigiar.js", ".github/workflows/vigia.yml"]
+
+permissions:
+  contents: read
+  actions: write            # para disparar o workflow de atualização
+
+concurrency:
+  group: vigia
+  cancel-in-progress: false
+
+jobs:
+  vigiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      TZ: America/Sao_Paulo
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Vigiar
+        run: |
+          if [ "${{ github.event.schedule }}" = "47 8 * * *" ]; then
+            node src/vigiar.js --intervalo 2 --de 07:00 --ate 11:40
+          else
+            node src/vigiar.js --intervalo 2 --ate 12:50
+          fi

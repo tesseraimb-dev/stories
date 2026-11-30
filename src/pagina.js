@@ -138,8 +138,8 @@ footer small{display:block;color:#9fb5a9;margin-top:14px;font-size:13px}
     <ul><li><a href="#story">Story do dia</a></li><li><a href="#cotacoes">Cotações</a></li><li><a href="#historico">Histórico</a></li><li><a href="#contato">Contato</a></li></ul></nav>
   <div class="hero">
     <div><h1>Cotações de hoje em Londrina</h1>
-      <p>${esc(hojeTxt[0].toUpperCase() + hojeTxt.slice(1))} · último fechamento: ${esc(new Date(`${dataBoletim}T12:00:00-03:00`).toLocaleDateString('pt-BR', { timeZone: TZ, weekday: 'long' }).replace('-feira', ''))}, ${dia(dataBoletim)} · atualizado todo dia até 06:00</p></div>
-    ${usd ? `<div class="usd"><small>Dólar comercial${usd.fonte.includes('PTAX') ? ` · PTAX ${usd.boletim ? usd.boletim + ' ' : ''}${dia(usd.atualizadoEm)}` : ''}</small>
+      <p>${esc(hojeTxt[0].toUpperCase() + hojeTxt.slice(1))} · agro: último boletim de ${esc(new Date(`${dataBoletim}T12:00:00-03:00`).toLocaleDateString('pt-BR', { timeZone: TZ, weekday: 'long' }).replace('-feira', ''))}, ${dia(dataBoletim)} · atualizado das 07:00 às 12:50, a cada 2 min</p></div>
+    ${usd ? `<div class="usd"><small>Dólar comercial${usd.fonte.includes('Google') ? ` · ${new Date(usd.atualizadoEm).toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }).replace(',', ' ·')}` : usd.fonte.includes('PTAX') ? ` · PTAX ${usd.boletim ? usd.boletim + ' ' : ''}${dia(usd.atualizadoEm)}` : ''}</small>
       <div class="v"><span>R$</span>${brl(usd.venda, 3)}</div>
       <div class="d ${cls(usd.variacaoPct)}">${seta(usd.variacaoPct)} ${pct(usd.variacaoPct)} no dia</div></div>` : ''}
   </div>
@@ -160,7 +160,7 @@ footer small{display:block;color:#9fb5a9;margin-top:14px;font-size:13px}
   <div><h2>Quadro de preços</h2><p class="lead">Mercado físico na praça de Londrina (PR). Grãos em saca de 60 kg; pecuária em arroba.</p>
     ${grupos.filter((g) => g.itens.length).map(tabela).join('')}</div>
   <aside class="grafico"><h3>Dólar nos últimos ${(usd?.historico || []).length} pregões</h3>
-    <p>PTAX de venda, Banco Central</p><div class="fig" id="fig"></div></aside>
+    <p>${esc(usd?.fonte?.includes('Google') ? 'Fechamento diário, Google Finance' : 'PTAX de venda, Banco Central')}</p><div class="fig" id="fig"></div></aside>
 </div></section>
 
 ${extras.length ? `<section class="band" style="padding-top:0"><div class="wrap">
@@ -182,7 +182,7 @@ ${extras.length ? `<section class="band" style="padding-top:0"><div class="wrap"
     <p style="margin:0 0 10px">Agende sua visita com a Téssera.</p>
     <a class="tel" href="https://wa.me/55${esc(m.telefone.replace(/\D/g, ''))}">${esc(m.telefone)}</a>
     <div style="margin-top:6px;font-weight:600">${esc(m.instagram)}</div></div>
-  <div><small>Fontes: Fito App (boletim DERAL-PR/Integrada), Agrolink e Banco Central. Preços de referência do mercado físico; confirme com o comprador antes de negociar.</small>
+  <div><small>Fontes: Fito App (boletim DERAL-PR/Integrada), Agrolink, Google Finance e Banco Central. Preços de referência do mercado físico; confirme com o comprador antes de negociar.</small>
     <small>Téssera Negócios Imobiliários · ${esc(m.creci)} · ${esc(m.cidade)}</small></div>
 </div></footer>
 

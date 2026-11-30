@@ -3,10 +3,10 @@ name: Atualizar cotações Téssera
 # Gera o story e a landing page com as cotações do dia. Não posta nada:
 # a equipe abre o link no celular e salva a imagem manualmente.
 on:
-  # Todo dia, das 07:00 às 12:40 de Brasília, a cada 20 min: consulta Fito App, Agrolink e Banco Central
-  # e atualiza a página assim que sair cotação mais nova (PTAX de abertura sai ~10h).
+  # Quem dispara este workflow durante a manhã é o "Vigia de cotações" (vigia.yml), a cada mudança.
+  # Este horário fixo é só uma garantia, caso o vigia não rode.
   schedule:
-    - cron: "*/20 10-15 * * *"
+    - cron: "23 10 * * *"   # 07:23 em Brasília
   workflow_dispatch: {}    # botão "Run workflow" para atualizar na hora
   push:                    # republica a página quando o código ou o visual mudam
     branches: [main]

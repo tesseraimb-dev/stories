@@ -58,20 +58,20 @@ export function montarResumo(d, cfg, { hoje = new Date(), demo = false } = {}) {
   const ultima = Object.keys(contagem).sort((a, b) => contagem[b] - contagem[a] || b.localeCompare(a))[0];
   const hojeISO = hoje.toLocaleDateString('sv-SE', { timeZone: TZ });
   const nomeDia = ultima ? new Date(`${ultima}T12:00:00-03:00`).toLocaleDateString('pt-BR', { timeZone: TZ, weekday: 'long' }).replace('-feira', '') : '';
-  const legendaBoletim = !ultima ? '' : ultima === hojeISO ? `Cotações de hoje, ${dataCurta(ultima)}`
-    : `Último fechamento: ${nomeDia}, ${dataCurta(ultima)}`;
+  const legendaBoletim = !ultima ? '' : ultima === hojeISO ? `Agro: boletim de hoje, ${dataCurta(ultima)}`
+    : `Agro: último boletim de ${nomeDia}, ${dataCurta(ultima)}`;
 
   const corpo = `${CSS}
     <span class="tag">Resumo do dia</span>
     <h1 class="m">Dólar e agro hoje</h1>
     <div class="sub" style="font-size:30px;margin-top:14px">${legendaBoletim}</div>
     ${usd ? `<div class="painel usd">
-      <div><div class="usd-rot">Dólar comercial${usd.fonte.includes('PTAX') ? ` · PTAX ${usd.boletim ? usd.boletim + ' ' : ''}${dataCurta(usd.atualizadoEm)}` : ''}</div>
+      <div><div class="usd-rot">Dólar comercial${usd.fonte.includes('Google') ? ` · ${new Date(usd.atualizadoEm).toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }).replace(',', ' ·')}` : usd.fonte.includes('PTAX') ? ` · PTAX ${usd.boletim ? usd.boletim + ' ' : ''}${dataCurta(usd.atualizadoEm)}` : ''}</div>
         <div class="usd-var ${classe(usd.variacaoPct)}">${seta(usd.variacaoPct)} ${pct(usd.variacaoPct)} no dia</div></div>
       <div class="usd-num"><small>R$ </small>${brl(usd.venda, 3)}</div></div>` : ''}
     ${grupos.map(grupo).join('')}`;
 
-  const fontes = [usd && usd.fonte.split(' ·')[0].replace('Banco Central', 'BCB'), cotacoes.fonte].filter(Boolean).join(' · ');
+  const fontes = [usd && usd.fonte.split(' ·')[0].replace('Banco Central', 'BCB').replace('Google Finance', 'Google'), cotacoes.fonte].filter(Boolean).join(' · ');
   return pagina({ marca: m, demo, slug: 'resumo', ref: dataRef, marcaDagua: false, corpo,
     rodape: `<span>Fontes: ${fontes}</span><span>${m.instagram}</span>` });
 }

@@ -2,11 +2,13 @@
 
 **Link diário:** https://tesseraimb-dev.github.io/stories/
 
-A página se atualiza sozinha **todo dia, das 07:00 às 12:40, a cada 20 min**. Em cada rodada ela consulta
-o Fito App e o Agrolink, usa para cada produto a cotação com a **data mais recente** e pega a PTAX do Banco Central
-(a de abertura sai por volta das 10h).
+A página se atualiza sozinha **todo dia, das 07:00 às 12:50**. Um "vigia" confere as fontes **a cada 2 minutos**:
+- **Grãos e pecuária:** Fito App e Agrolink. Para cada produto vale a cotação com a data mais recente.
+- **Dólar comercial:** Google Finance, em tempo real (reserva: PTAX do Banco Central).
 
-O story mostra **"Cotações de hoje, dd/mm"** quando o boletim do dia já saiu, ou **"Último fechamento: sexta, dd/mm"** quando ainda não.
+Quando alguma cotação muda, a página é regerada na hora; o dólar conta como mudança quando mexe pelo menos R$ 0,01. Entre a mudança e a página nova no ar passam cerca de 3 minutos.
+
+O story mostra **"Agro: boletim de hoje, dd/mm"** quando o boletim do dia já saiu, ou **"Agro: último boletim de sexta, dd/mm"** quando ainda não. O dólar sempre traz o horário da cotação.
 Ninguém precisa rodar nada.
 
 ## No celular, todo dia
