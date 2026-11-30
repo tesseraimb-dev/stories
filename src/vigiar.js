@@ -2,6 +2,9 @@
 // Vigia: confere Fito App, Agrolink e Banco Central a cada N minutos e, quando alguma cotação muda,
 // dispara o workflow que regera e publica a página.
 // Uso: node src/vigiar.js [--intervalo 2] [--de 07:00] [--ate 12:50] [--comando "gh workflow run resumo-diario.yml"]
+//                         [--postar-de 09:00 --postar-ate 10:00]
+// Postagem: a partir de --postar-de, dispara "Postar story no Instagram" assim que a maioria das cotações do agro
+// for do dia; se até --postar-ate o boletim do dia não sair, posta assim mesmo com o mais recente.
 import fs from 'node:fs';
 import path from 'node:path';
 import { execSync } from 'node:child_process';
@@ -13,6 +16,10 @@ const intervalo = Number(arg('--intervalo', 2)) * 60 * 1000;
 const de = arg('--de', '00:00');
 const ate = arg('--ate', '12:50');
 const comando = arg('--comando', 'gh workflow run resumo-diario.yml --ref main');
+const postarDe = arg('--postar-de', null);
+const postarAte = arg('--postar-ate', postarDe);
+const comandoPostar = arg('--comando-postar', 'gh workflow run postar-story.yml --ref main');
+let postado = false;
 const cfg = JSON.parse(fs.readFileSync(path.join(RAIZ, 'config.json'), 'utf8'));
 const itens = [...cfg.cotacoes.graos.itens, ...cfg.cotacoes.pecuaria.itens];
 
@@ -47,6 +54,28 @@ function mudou(antes, agora) {
   return diffs;
 }
 
+// Quantos itens do agro já têm cotação com a data de hoje (em qualquer fonte)
+function agroDeHoje(sig) {
+  const hoje = new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' });
+  const comFonte = itens.filter((i) => i.fito || i.slug);
+  const datas = comFonte.map((i) => [sig.fito[i.chave], sig.agrolink[i.chave], sig.agrolink[`${i.chave}__estado`]]
+    .filter(Boolean).map((v) => v.split('@')[1]).sort().at(-1));
+  return { deHoje: datas.filter((d) => d === hoje).length, total: comFonte.length };
+}
+
+function talvezPostar(sig) {
+  if (!postarDe || postado || horaSP() < postarDe) return;
+  const { deHoje, total } = agroDeHoje(sig);
+  const pronto = deHoje * 2 > total;
+  if (!pronto && horaSP() < postarAte) {
+    console.log(`  ⏳ ${horaSP()} aguardando boletim do dia para postar (${deHoje}/${total} itens de hoje; limite ${postarAte})`);
+    return;
+  }
+  postado = true;
+  console.log(`📸 ${horaSP()} disparando a postagem no Instagram (${deHoje}/${total} itens do agro com data de hoje)`);
+  try { execSync(comandoPostar, { stdio: 'inherit' }); } catch (e) { console.error(`  falha ao disparar postagem: ${e.message}`); postado = false; }
+}
+
 function disparar(motivo) {
   console.log(`🚀 ${horaSP()} atualizando a página (${motivo})`);
   try { execSync(comando, { stdio: 'inherit' }); } catch (e) { console.error(`  falha ao disparar: ${e.message}`); }
@@ -72,6 +101,7 @@ while (horaSP() < ate) {
       if (sig.dolar && diffs.some((d) => d.startsWith('dólar'))) base.dolar = sig.dolar; // referência = último valor publicado
     }
   }
+  if (sig) talvezPostar(sig);
   await esperar(intervalo);
 }
 console.log(`⏹  ${horaSP()} fim da vigília`);

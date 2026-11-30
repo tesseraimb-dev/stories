@@ -34,3 +34,35 @@ Para atualizar fora do horário, por exemplo quando o boletim sair mais tarde, �
 - Itens, nomes e fontes de cada cotação: `config.json` → `cotacoes`
 - Valores digitados à mão (bezerro e bezerra): `dados/cotacoes.json`
 - Visual do story: `src/layout.js` e `src/resumo.js` · Visual da página: `src/pagina.js`
+
+---
+
+## Postagem automática nos Stories (todo dia, a partir das 09:00)
+
+O vigia dispara **"Postar story no Instagram"** às **09:00**:
+- se a maioria das cotações do agro já for do dia, posta na hora;
+- se o boletim do dia ainda não saiu, espera e posta assim que sair, **no máximo até as 10:00**, com o mais recente.
+
+Há trava de **1 post por dia** (`dados/postado.json`). Às 10:07 roda uma garantia, caso o vigia não tenha rodado.
+A Meta busca a imagem no próprio link do GitHub Pages, então não é preciso outra hospedagem.
+
+### Configurar uma vez
+
+1. **Instagram profissional:** a conta @tesseraimob precisa ser *Empresa* e estar **ligada à Página do Facebook** da Téssera
+   (Instagram → Configurações → Tipo de conta e ferramentas / Central de Contas).
+2. **App da Meta:** em **developers.facebook.com** → *Criar app* → tipo **Empresa** → adicione o produto
+   **Instagram** (API do Instagram com login do Facebook).
+3. **Token permanente:** em **business.facebook.com → Configurações → Usuários → Usuários do sistema**:
+   - crie um usuário do sistema **Administrador**;
+   - em *Atribuir ativos*, dê acesso à **Página**, à **conta do Instagram** e ao **app**;
+   - clique em **Gerar token**, escolha o app, validade **Nunca**, e marque:
+     `instagram_basic`, `instagram_content_publish`, `pages_show_list`, `pages_read_engagement`, `business_management`.
+4. **ID do Instagram:** no Explorador da Graph API (developers.facebook.com/tools/explorer), com o token, consulte
+   `me/accounts?fields=name,instagram_business_account`. O número em `instagram_business_account.id` é o **IG_USER_ID**.
+5. **No GitHub** → *Settings → Secrets and variables → Actions → New repository secret*:
+   - `META_TOKEN` = o token do passo 3
+   - `IG_USER_ID` = o ID do passo 4
+
+### Testar
+
+*Actions → Postar story no Instagram → Run workflow*. Para postar de novo no mesmo dia, marque **forcar**.
