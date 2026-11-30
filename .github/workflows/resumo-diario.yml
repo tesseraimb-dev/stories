@@ -3,9 +3,20 @@ name: Atualizar cotações Téssera
 # Gera o story e a landing page com as cotações do dia. Não posta nada:
 # a equipe abre o link no celular e salva a imagem manualmente.
 on:
+  # O agendador do GitHub atrasa (já chegou a 1h16). Por isso rodamos várias vezes de madrugada:
+  # as fontes publicam o boletim do dia útil anterior até ~00:10, então qualquer execução após 01:00
+  # já pega a cotação mais recente, e a página fica pronta antes das 06:00.
+  # Horários em Brasília: 03:13, 04:43, 05:17, 05:41 e 06:07 (minutos "quebrados" atrasam menos).
   schedule:
-    - cron: "40 8 * * *"   # 05:40 em Brasília, para a página estar pronta antes das 06:00
+    - cron: "13 6 * * *"
+    - cron: "43 7 * * *"
+    - cron: "17 8 * * *"
+    - cron: "41 8 * * *"
+    - cron: "7 9 * * *"
   workflow_dispatch: {}    # botão "Run workflow" para atualizar na hora
+  push:                    # republica a página quando o código ou o visual mudam
+    branches: [main]
+    paths: ["src/**", "config.json", "assets/**", ".github/workflows/**"]
 
 permissions:
   contents: write

@@ -39,7 +39,8 @@ export function montarPagina({ dados, cfg, hoje, historico, arquivos }) {
   }));
   const extras = (c.extras || []).filter((e) => e.valor != null);
   const hojeTxt = hoje.toLocaleDateString('pt-BR', { timeZone: TZ, weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
-  const dataBoletim = Object.values(c.datas || {}).sort().at(-1);
+  const contagem = Object.values(c.datas || {}).reduce((a, d) => ((a[d] = (a[d] || 0) + 1), a), {});
+  const dataBoletim = Object.keys(contagem).sort((a, b) => contagem[b] - contagem[a] || b.localeCompare(a))[0];
 
   // Histórico: últimos 15 dias salvos
   const colunas = [['dolar', 'Dólar'], ...grupos.flatMap((g) => g.itens.map((i) => [i.chave, i.nome]))];
@@ -137,7 +138,7 @@ footer small{display:block;color:#9fb5a9;margin-top:14px;font-size:13px}
     <ul><li><a href="#story">Story do dia</a></li><li><a href="#cotacoes">Cotações</a></li><li><a href="#historico">Histórico</a></li><li><a href="#contato">Contato</a></li></ul></nav>
   <div class="hero">
     <div><h1>Cotações de hoje em Londrina</h1>
-      <p>${esc(hojeTxt[0].toUpperCase() + hojeTxt.slice(1))} · boletim de ${dia(dataBoletim, { day: '2-digit', month: '2-digit', year: 'numeric' })} · atualizado todo dia às 06:00</p></div>
+      <p>${esc(hojeTxt[0].toUpperCase() + hojeTxt.slice(1))} · último fechamento: ${esc(new Date(`${dataBoletim}T12:00:00-03:00`).toLocaleDateString('pt-BR', { timeZone: TZ, weekday: 'long' }).replace('-feira', ''))}, ${dia(dataBoletim)} · atualizado todo dia até 06:00</p></div>
     ${usd ? `<div class="usd"><small>Dólar comercial${usd.fonte.includes('PTAX') ? ` · PTAX ${dia(usd.atualizadoEm)}` : ''}</small>
       <div class="v"><span>R$</span>${brl(usd.venda, 3)}</div>
       <div class="d ${cls(usd.variacaoPct)}">${seta(usd.variacaoPct)} ${pct(usd.variacaoPct)} no dia</div></div>` : ''}

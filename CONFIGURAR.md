@@ -2,7 +2,7 @@
 
 **Link diário:** https://tesseraimb-dev.github.io/stories/
 
-Todo dia, por volta das 06:00, a página é atualizada sozinha com o dólar e as cotações de Londrina.
+A página é atualizada sozinha várias vezes de madrugada e fica pronta antes das 06:00 com o último fechamento do dólar e das cotações de Londrina. Nos fins de semana e às segundas cedo, o último fechamento é o de sexta (o story mostra "Último fechamento: sexta, dd/mm").
 Ninguém precisa rodar nada.
 
 ## No celular, todo dia

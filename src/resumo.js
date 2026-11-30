@@ -32,7 +32,7 @@ const CSS = `<style>
 .lr-dir{display:flex;align-items:baseline;gap:20px}
 .lr-var{font-size:23px;font-weight:600;min-width:140px;text-align:right}
 .lr-num{font-size:40px;font-weight:800;color:var(--creme);letter-spacing:-.02em;min-width:250px;text-align:right}
-.usd{display:flex;justify-content:space-between;align-items:center;padding:26px 44px;margin-top:34px;background:rgba(234,220,194,.10);border-color:rgba(234,220,194,.35)}
+.usd{display:flex;justify-content:space-between;align-items:center;padding:26px 44px;margin-top:30px;background:rgba(234,220,194,.10);border-color:rgba(234,220,194,.35)}
 .usd-rot{font-size:23px;letter-spacing:.12em;text-transform:uppercase;color:var(--t3);font-weight:700}
 .usd-var{font-size:26px;font-weight:700;margin-top:8px}
 .usd-num{font-size:84px;font-weight:800;color:var(--creme);letter-spacing:-.03em}
@@ -52,9 +52,19 @@ export function montarResumo(d, cfg, { hoje = new Date(), demo = false } = {}) {
   });
   const grupos = [cfg.cotacoes.graos, cfg.cotacoes.pecuaria].map(preencher).filter((g) => g.itens.length);
 
+  // Deixa claro de quando é a cotação (fim de semana e madrugada mostram o último fechamento)
+  // data do boletim = a data que a maioria dos itens tem (um item isolado de outra fonte não muda o rótulo)
+  const contagem = Object.values(cotacoes.datas || {}).reduce((a, d) => ((a[d] = (a[d] || 0) + 1), a), {});
+  const ultima = Object.keys(contagem).sort((a, b) => contagem[b] - contagem[a] || b.localeCompare(a))[0];
+  const hojeISO = hoje.toLocaleDateString('sv-SE', { timeZone: TZ });
+  const nomeDia = ultima ? new Date(`${ultima}T12:00:00-03:00`).toLocaleDateString('pt-BR', { timeZone: TZ, weekday: 'long' }).replace('-feira', '') : '';
+  const legendaBoletim = !ultima ? '' : ultima === hojeISO ? `Cotações de hoje, ${dataCurta(ultima)}`
+    : `Último fechamento: ${nomeDia}, ${dataCurta(ultima)}`;
+
   const corpo = `${CSS}
     <span class="tag">Resumo do dia</span>
     <h1 class="m">Dólar e agro hoje</h1>
+    <div class="sub" style="font-size:30px;margin-top:14px">${legendaBoletim}</div>
     ${usd ? `<div class="painel usd">
       <div><div class="usd-rot">Dólar comercial${usd.fonte.includes('PTAX') ? ` · PTAX ${dataCurta(usd.atualizadoEm)}` : ''}</div>
         <div class="usd-var ${classe(usd.variacaoPct)}">${seta(usd.variacaoPct)} ${pct(usd.variacaoPct)} no dia</div></div>
