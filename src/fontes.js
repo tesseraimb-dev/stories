@@ -143,17 +143,23 @@ export async function agrolink(itens) {
       // a tabela vem agrupada por data, da mais recente para a mais antiga: a 1ª ocorrência é a atual
       const porPraca = new Map();
       for (const l of linhas) if (!porPraca.has(l.praca)) porPraca.set(l.praca, l);
-      if (it.praca === 'media') {
-        const ult = [...porPraca.values()].map((l) => l.data).sort().at(-1);
-        const dia = [...porPraca.values()].filter((l) => l.data === ult);
-        const media = (k) => dia.reduce((s, l) => s + (l[k] ?? 0), 0) / dia.length;
-        return { valor: media('valor'), variacaoPct: media('variacaoPct'), data: ult, praca: `média ${(it.uf || 'pr').toUpperCase()} (${dia.length} praças)` };
-      }
+      // Média e faixa (mín–máx) das praças do estado que publicaram no dia mais recente
+      const ult = [...porPraca.values()].map((l) => l.data).sort().at(-1);
+      const dia = [...porPraca.values()].filter((l) => l.data === ult);
+      const media = (k) => { const v = dia.filter((l) => l[k] != null); return v.length ? v.reduce((s, l) => s + l[k], 0) / v.length : null; };
+      const uf = (it.uf || 'pr').toUpperCase();
+      const estado = {
+        valor: media('valor'), variacaoPct: media('variacaoPct'), data: ult, media: true, uf, n: dia.length,
+        min: Math.min(...dia.map((l) => l.valor)), max: Math.max(...dia.map((l) => l.valor)),
+        praca: `média ${uf} (${dia.length} praças)`,
+      };
+      if (it.praca === 'media') return { principal: estado, estado };
       const alvo = porPraca.get(it.praca || 'Londrina (PR)');
-      if (!alvo) throw new Error(`praça ${it.praca || 'Londrina (PR)'} não encontrada`);
-      return alvo;
+      if (!alvo) return { principal: null, estado }; // sem a praça: fica só a média do estado
+      return { principal: alvo, estado };
     });
-    if (r) out[it.chave] = r;
+    if (r?.principal) out[it.chave] = r.principal;
+    if (r?.estado) out[`${it.chave}__estado`] = r.estado;
     await new Promise((ok) => setTimeout(ok, 800)); // educado com o site
   }
   return out;

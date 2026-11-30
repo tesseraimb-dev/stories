@@ -14,10 +14,12 @@ const dia = (iso, o = { day: '2-digit', month: '2-digit' }) =>
 
 function linha(i) {
   const casas = i.valor >= 1000 ? 0 : 2;
+  const f = i.faixa;
+  const un = f ? `${i.unidade.replace(/\s*·\s*média\s+\w+$/i, '')} · média ${f.uf} (${f.n} praças)` : i.unidade;
   return `<tr>
-    <td><b>${esc(i.nome)}</b><span class="un">${esc(i.unidade)}</span></td>
+    <td><b>${esc(i.nome)}</b><span class="un">${esc(un)}</span></td>
     <td class="num ${cls(i.variacaoPct)}">${i.variacaoPct != null ? `${seta(i.variacaoPct)} ${pct(i.variacaoPct)}` : '—'}</td>
-    <td class="num preco">R$ ${brl(i.valor, casas)}</td>
+    <td class="num preco">R$ ${brl(i.valor, casas)}${f ? `<span class="faixa">${f.min < f.max ? `faixa ${brl(f.min, casas)} – ${brl(f.max, casas)}` : `igual nas ${f.n} praças`}</span>` : ''}</td>
     <td class="num data">${dia(i.data)}</td></tr>`;
 }
 
@@ -35,8 +37,10 @@ export function montarPagina({ dados, cfg, hoje, historico, arquivos }) {
   const grupos = [cfg.cotacoes.graos, cfg.cotacoes.pecuaria].map((g) => ({
     titulo: g.titulo,
     itens: g.itens.filter((i) => c.valores[i.chave] != null)
-      .map((i) => ({ ...i, valor: c.valores[i.chave], variacaoPct: c.variacoes?.[i.chave], data: c.datas?.[i.chave] })),
+      .map((i) => ({ ...i, valor: c.valores[i.chave], variacaoPct: c.variacoes?.[i.chave], data: c.datas?.[i.chave], faixa: c.faixas?.[i.chave] })),
   }));
+  // Se todas as linhas do grupo são média do estado, o título diz "Paraná" em vez de "Londrina"
+  for (const g of grupos) if (g.itens.length && g.itens.every((i) => i.faixa)) g.titulo = g.titulo.replace('Londrina', 'Paraná');
   const extras = (c.extras || []).filter((e) => e.valor != null);
   const hojeTxt = hoje.toLocaleDateString('pt-BR', { timeZone: TZ, weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
   const hojeISO = hoje.toLocaleDateString('sv-SE', { timeZone: TZ });
@@ -110,6 +114,7 @@ tbody tr:last-child td{border-bottom:0}
 .un{display:block;color:var(--sub);font-size:13px}
 .preco{font-weight:800;font-size:20px;color:var(--preco)}
 .data{color:var(--sub);font-size:14px}
+.faixa{display:block;font-size:13px;font-weight:600;color:var(--sub)}
 .up{color:var(--up)}.down{color:var(--down)}.flat{color:var(--sub)}
 .grafico{background:var(--card);border-radius:18px;padding:20px 20px 14px;position:sticky;top:16px}
 .grafico h3{margin:0;font-size:18px}.grafico p{margin:2px 0 8px;color:var(--sub);font-size:14px}

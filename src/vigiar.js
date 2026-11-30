@@ -25,7 +25,8 @@ async function assinatura() {
   if (!f && !a && !d) return null; // tudo fora do ar: não decide nada nesta rodada
   const sig = {
     fito: Object.fromEntries(itens.filter((i) => i.fito).map((i) => [i.chave, f?.[i.fito] ? `${f[i.fito].valor}@${f[i.fito].data}` : null])),
-    agrolink: Object.fromEntries(itens.filter((i) => i.slug).map((i) => [i.chave, a?.[i.chave] ? `${a[i.chave].valor}@${a[i.chave].data}` : null])),
+    agrolink: Object.fromEntries(itens.filter((i) => i.slug).flatMap((i) => [i.chave, `${i.chave}__estado`])
+      .map((k) => [k, a?.[k] ? `${a[k].valor}@${a[k].data}` : null])),
     dolar: d ? d.venda : null,
   };
   return sig;

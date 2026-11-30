@@ -46,7 +46,7 @@ async function obterCotacoes() {
     const ex = { soja: 140, milho: 55, trigo: 80, 'boi-gordo': 400, 'vaca-corte': 360 };
     fitoDados = Object.fromEntries(Object.entries(ex).map(([k, v]) => [k, { valor: v, variacaoPct: 0.5, data: '2026-11-27', fonte: 'Fito App' }]));
     fitoDados.cafe = { nome: 'Café Beneficiado Tipo 6', unidade: 'R$/sc 60kg', valor: 1380, variacaoPct: -0.06, data: '2026-11-27' };
-    agroDados = { novilha: { valor: 386, variacaoPct: 0.5, data: '2026-11-27' } };
+    agroDados = { novilha: { valor: 386, variacaoPct: 0.5, data: '2026-11-27', media: true, min: 375, max: 395, n: 21, uf: 'PR' } };
   } else {
     fitoDados = maisNovo(ler(P('dados/cache-fito.json')), await fito(cfg.cotacoes.fitoPraca));
     salvar(P('dados/cache-fito.json'), fitoDados);
@@ -54,13 +54,20 @@ async function obterCotacoes() {
     agroDados = maisNovo(ler(P('dados/cache-agro.json')), await agrolink(itens));
     salvar(P('dados/cache-agro.json'), agroDados);
   }
-  const valores = {}, variacoes = {}, datas = {}, fontes = new Set();
+  const valores = {}, variacoes = {}, datas = {}, faixas = {}, fontes = new Set();
   for (const i of itens) {
     const fx = i.fito && fitoDados[i.fito];
-    const ax = i.slug && agroDados[i.chave];
+    let ax = i.slug && agroDados[i.chave];
+    // Sem cotação nova de Londrina: se as praças do estado já publicaram uma data mais recente,
+    // usa a MÉDIA delas e mostra a faixa (mín–máx)
+    const est = i.slug && agroDados[`${i.chave}__estado`];
+    const melhorLondrina = [fx, ax].filter(Boolean).map((x) => x.data).sort().at(-1);
+    if (est && (!melhorLondrina || est.data > melhorLondrina)) ax = est;
+    if (ax?.media) faixas[i.chave] = { min: ax.min, max: ax.max, n: ax.n, uf: ax.uf };
     // a mais recente vence; empate fica com o Fito
     const f = fx && (!ax || fx.data >= ax.data) ? fx : null;
     const a = !f && ax ? ax : null;
+    if (f) delete faixas[i.chave];
     const v = f ? f.valor : a ? a.valor : manual.valores?.[i.chave];
     if (v == null) continue;
     valores[i.chave] = v;
@@ -71,7 +78,7 @@ async function obterCotacoes() {
   // Demais produtos que o Fito publica para a praça (café, diesel…) — usados na landing page
   const usados = new Set(itens.map((i) => i.fito).filter(Boolean));
   const extras = Object.entries(fitoDados).filter(([k]) => !usados.has(k)).map(([k, v]) => ({ chave: k, ...v }));
-  return { valores, variacoes, datas, fonte: [...fontes].join(' · '), extras };
+  return { valores, variacoes, datas, faixas, fonte: [...fontes].join(' · '), extras };
 }
 
 async function main() {

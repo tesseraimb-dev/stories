@@ -6,6 +6,8 @@ A página se atualiza sozinha **todo dia, das 07:00 às 12:50**. Um "vigia" conf
 - **Grãos e pecuária:** Fito App e Agrolink. Para cada produto vale a cotação com a data mais recente.
 - **Dólar comercial:** Google Finance, em tempo real (reserva: PTAX do Banco Central).
 
+**Sem cotação do dia para Londrina:** se o boi gordo, por exemplo, ainda não tiver preço de hoje em Londrina, mas as outras praças do Paraná já publicaram, o story mostra a **média do Paraná** (indicando quantas praças) e, embaixo do preço, a **faixa** (menor – maior valor). Quando todas as praças têm o mesmo preço, aparece "igual nas N praças". Se o bloco inteiro for média, o título muda de "Londrina" para "Paraná".
+
 Quando alguma cotação muda, a página é regerada na hora; o dólar conta como mudança quando mexe pelo menos R$ 0,01. Entre a mudança e a página nova no ar passam cerca de 3 minutos.
 
 O story mostra **"Agro: boletim de hoje, dd/mm"** quando o boletim do dia já saiu, ou **"Agro: último boletim de sexta, dd/mm"** quando ainda não. O dólar sempre traz o horário da cotação.
