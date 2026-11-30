@@ -12,14 +12,22 @@ const cls = (v) => (v > 0 ? 'up' : v < 0 ? 'down' : 'flat');
 const dia = (iso, o = { day: '2-digit', month: '2-digit' }) =>
   iso ? new Date(iso.length === 10 ? `${iso}T12:00:00-03:00` : iso).toLocaleDateString('pt-BR', { timeZone: TZ, ...o }) : '';
 
+// Texto com os valores que formaram a média: até 4 valores distintos, senão a faixa mín–máx
+const baseMedia = (f, casas) => {
+  const v = f.valores?.length ? f.valores : [f.min, f.max];
+  const fmt = (x) => x.toLocaleString('pt-BR', { minimumFractionDigits: casas, maximumFractionDigits: casas });
+  if (v.length <= 4) return `base: R$ ${v.map(fmt).join(' · ')}`;
+  return `base: R$ ${fmt(v[0])} a ${fmt(v.at(-1))}`;
+};
+
 function linha(i) {
   const casas = i.valor >= 1000 ? 0 : 2;
   const f = i.faixa;
-  const un = f ? `${i.unidade.replace(/\s*·\s*média\s+\w+$/i, '')} · média ${f.uf} (${f.n} praças)` : i.unidade;
+  const un = f ? `${i.unidade.replace(/\s*·\s*média\s+\w+$/i, '')} · média ${f.uf}` : i.unidade;
   return `<tr>
     <td><b>${esc(i.nome)}</b><span class="un">${esc(un)}</span></td>
     <td class="num ${cls(i.variacaoPct)}">${i.variacaoPct != null ? `${seta(i.variacaoPct)} ${pct(i.variacaoPct)}` : '—'}</td>
-    <td class="num preco">R$ ${brl(i.valor, casas)}${f ? `<span class="faixa">${f.min < f.max ? `faixa ${brl(f.min, casas)} – ${brl(f.max, casas)}` : `igual nas ${f.n} praças`}</span>` : ''}</td>
+    <td class="num preco">R$ ${brl(i.valor, casas)}${f ? `<span class="faixa">${esc(baseMedia(f, casas))}</span>` : ''}</td>
     <td class="num data">${dia(i.data)}</td></tr>`;
 }
 

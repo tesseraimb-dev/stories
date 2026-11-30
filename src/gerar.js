@@ -46,7 +46,7 @@ async function obterCotacoes() {
     const ex = { soja: 140, milho: 55, trigo: 80, 'boi-gordo': 400, 'vaca-corte': 360 };
     fitoDados = Object.fromEntries(Object.entries(ex).map(([k, v]) => [k, { valor: v, variacaoPct: 0.5, data: '2026-11-27', fonte: 'Fito App' }]));
     fitoDados.cafe = { nome: 'Café Beneficiado Tipo 6', unidade: 'R$/sc 60kg', valor: 1380, variacaoPct: -0.06, data: '2026-11-27' };
-    agroDados = { novilha: { valor: 386, variacaoPct: 0.5, data: '2026-11-27', media: true, min: 375, max: 395, n: 21, uf: 'PR' } };
+    agroDados = { novilha: { valor: 386, variacaoPct: 0.5, data: '2026-11-27', media: true, min: 375, max: 395, n: 21, uf: 'PR', valores: [375, 385, 390, 395] } };
   } else {
     fitoDados = maisNovo(ler(P('dados/cache-fito.json')), await fito(cfg.cotacoes.fitoPraca));
     salvar(P('dados/cache-fito.json'), fitoDados);
@@ -63,7 +63,7 @@ async function obterCotacoes() {
     const est = i.slug && agroDados[`${i.chave}__estado`];
     const melhorLondrina = [fx, ax].filter(Boolean).map((x) => x.data).sort().at(-1);
     if (est && (!melhorLondrina || est.data > melhorLondrina)) ax = est;
-    if (ax?.media) faixas[i.chave] = { min: ax.min, max: ax.max, n: ax.n, uf: ax.uf };
+    if (ax?.media) faixas[i.chave] = { min: ax.min, max: ax.max, n: ax.n, uf: ax.uf, valores: ax.valores || [ax.min, ax.max] };
     // a mais recente vence; empate fica com o Fito
     const f = fx && (!ax || fx.data >= ax.data) ? fx : null;
     const a = !f && ax ? ax : null;

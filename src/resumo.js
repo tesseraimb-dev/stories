@@ -10,15 +10,23 @@ const dataCurta = (iso) => (iso ? new Date(iso.length === 10 ? `${iso}T12:00:00-
 // Unidade sem o "· média PR" fixo do config: quando é média, a linha diz isso sozinha
 const unidadeBase = (u) => u.replace(/\s*·\s*média\s+\w+$/i, '');
 
+// Texto com os valores que formaram a média: até 4 valores distintos, senão a faixa mín–máx
+const baseMedia = (f, casas) => {
+  const v = f.valores?.length ? f.valores : [f.min, f.max];
+  const fmt = (x) => x.toLocaleString('pt-BR', { minimumFractionDigits: casas, maximumFractionDigits: casas });
+  if (v.length <= 4) return `base: R$ ${v.map(fmt).join(' · ')}`;
+  return `base: R$ ${fmt(v[0])} a ${fmt(v.at(-1))}`;
+};
+
 const linha = (i) => {
   const casas = i.valor >= 1000 ? 0 : 2;
   const f = i.faixa;
-  const un = f ? `${unidadeBase(i.unidade)} · média ${f.uf} (${f.n} praças)` : i.unidade;
-  return `<div class="lr">
+  const un = f ? `${unidadeBase(i.unidade)} · média ${f.uf}` : i.unidade;
+  return `<div class="lr${f ? ' base' : ''}">
     <div><div class="lr-nome">${i.nome}</div><div class="lr-un">${un}${i.data ? ` · ${dataCurta(i.data)}` : ''}</div></div>
     <div class="lr-dir">
       <span class="lr-var ${classe(i.variacaoPct)}">${i.variacaoPct != null ? `${seta(i.variacaoPct)} ${pct(i.variacaoPct)}` : ''}</span>
-      <span class="lr-num">R$ ${brl(i.valor, casas)}${f ? `<span class="lr-faixa">${f.min < f.max ? `faixa R$ ${brl(f.min, casas)} – ${brl(f.max, casas)}` : `igual nas ${f.n} praças`}</span>` : ''}</span>
+      <span class="lr-num">R$ ${brl(i.valor, casas)}${f ? `<span class="lr-faixa">${baseMedia(f, casas)}</span>` : ''}</span>
     </div></div>`;
 };
 
@@ -36,8 +44,9 @@ const CSS = `<style>
 .lr-un{font-size:21px;color:var(--t3);margin-top:3px;font-weight:500}
 .lr-dir{display:flex;align-items:baseline;gap:20px}
 .lr-var{font-size:23px;font-weight:600;min-width:140px;text-align:right}
-.lr-faixa{display:block;font-size:20px;font-weight:600;color:var(--t3);letter-spacing:0;margin-top:2px}
-.lr-num{font-size:40px;font-weight:800;color:var(--creme);letter-spacing:-.02em;min-width:250px;text-align:right}
+.lr-faixa{position:absolute;right:0;top:100%;white-space:nowrap;font-size:20px;font-weight:600;color:var(--t3);letter-spacing:0;margin-top:2px}
+.lr.base{padding-bottom:40px}
+.lr-num{position:relative;font-size:40px;font-weight:800;color:var(--creme);letter-spacing:-.02em;min-width:250px;text-align:right}
 .usd{display:flex;justify-content:space-between;align-items:center;padding:26px 44px;margin-top:30px;background:rgba(234,220,194,.10);border-color:rgba(234,220,194,.35)}
 .usd-rot{font-size:23px;letter-spacing:.12em;text-transform:uppercase;color:var(--t3);font-weight:700}
 .usd-var{font-size:26px;font-weight:700;margin-top:8px}

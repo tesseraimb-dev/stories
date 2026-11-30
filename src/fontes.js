@@ -151,6 +151,7 @@ export async function agrolink(itens) {
       const estado = {
         valor: media('valor'), variacaoPct: media('variacaoPct'), data: ult, media: true, uf, n: dia.length,
         min: Math.min(...dia.map((l) => l.valor)), max: Math.max(...dia.map((l) => l.valor)),
+        valores: [...new Set(dia.map((l) => l.valor))].sort((a, b) => a - b), // valores usados na média
         praca: `média ${uf} (${dia.length} praças)`,
       };
       if (it.praca === 'media') return { principal: estado, estado };
