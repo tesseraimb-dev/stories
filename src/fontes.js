@@ -35,35 +35,48 @@ const dataBCB = (d) => {
 };
 
 // ---------- Dólar comercial (AwesomeAPI, com PTAX/BCB como reserva) ----------
+// Dólar: PTAX do Banco Central.
+// - Durante o dia útil usa o boletim mais recente DE HOJE (Abertura ~10h, Intermediários, Fechamento ~13h)
+//   e compara com o fechamento do dia útil anterior.
+// - Antes da abertura (ou em fim de semana) mostra o último fechamento.
 export const dolar = () =>
-  tentar('Dólar comercial', async () => {
+  tentar('Dólar PTAX (BCB)', async () => {
+    const s = await get('https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/20?formato=json');
+    const fechamentos = s.map((d) => ({ data: dataBCB(d.data).slice(0, 10), valor: Number(d.valor) })); // BCB usa ponto decimal
+    const hojeSP = new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' });
+    const mdY = (iso) => { const [y, m, d] = iso.split('-'); return `${m}-${d}-${y}`; };
+    let boletins = [];
     try {
-      const serie = await get('https://economia.awesomeapi.com.br/json/daily/USD-BRL/30');
-      const hoje = serie[0];
+      const ini = new Date(Date.now() - 7 * 864e5).toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' });
+      const u = `https://olinda.bcb.gov.br/olinda/servico/PTAX/versao/v1/odata/CotacaoMoedaPeriodo(moeda=@moeda,dataInicial=@dataInicial,dataFinalCotacao=@dataFinalCotacao)?@moeda='USD'&@dataInicial='${mdY(ini)}'&@dataFinalCotacao='${mdY(hojeSP)}'&$format=json`;
+      boletins = (await get(u)).value.filter((b) => b.dataHoraCotacao.startsWith(hojeSP));
+    } catch (e) {
+      console.warn(`    (boletins intradiários indisponíveis: ${e.message})`);
+    }
+    const anteriores = fechamentos.filter((f) => f.data < hojeSP);
+    const base = anteriores.at(-1)?.valor;
+    if (boletins.length) {
+      const b = boletins.at(-1);
+      const tipo = b.tipoBoletim === 'Fechamento' ? 'fechamento' : b.tipoBoletim === 'Abertura' ? 'abertura' : 'intermediário';
       return {
-        compra: +hoje.bid,
-        venda: +hoje.ask,
-        maxima: +hoje.high,
-        minima: +hoje.low,
-        variacaoPct: +hoje.pctChange,
-        historico: serie.map((d) => +d.bid).reverse(),
-        atualizadoEm: new Date(+hoje.timestamp * 1000).toISOString(),
-        fonte: 'AwesomeAPI · cotação comercial',
-      };
-    } catch {
-      const s = await get('https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/20?formato=json');
-      const hist = s.map((d) => Number(d.valor)); // BCB usa ponto decimal
-      const [a, b] = hist.slice(-2);
-      return {
-        compra: b, venda: b, maxima: null, minima: null,
-        variacaoPct: ((b - a) / a) * 100,
-        historico: hist,
-        atualizadoEm: dataBCB(s.at(-1).data),
-        fonte: 'Banco Central · PTAX venda',
+        compra: b.cotacaoCompra, venda: b.cotacaoVenda, maxima: null, minima: null,
+        variacaoPct: base ? ((b.cotacaoVenda - base) / base) * 100 : null,
+        historico: [...anteriores.map((f) => f.valor), b.cotacaoVenda].slice(-20),
+        atualizadoEm: `${b.dataHoraCotacao.slice(0, 19).replace(' ', 'T')}-03:00`,
+        boletim: tipo,
+        fonte: `Banco Central · PTAX ${tipo}`,
       };
     }
+    const ult = fechamentos.at(-1), ant = fechamentos.at(-2);
+    return {
+      compra: ult.valor, venda: ult.valor, maxima: null, minima: null,
+      variacaoPct: ((ult.valor - ant.valor) / ant.valor) * 100,
+      historico: fechamentos.map((f) => f.valor),
+      atualizadoEm: `${ult.data}T13:00:00-03:00`,
+      boletim: 'fechamento',
+      fonte: 'Banco Central · PTAX fechamento',
+    };
   });
-
 
 // ---------- Agrolink (praças do Paraná) ----------
 // Lê a tabela de https://www.agrolink.com.br/cotacoes/<slug>/<uf> e pega a linha da praça desejada.

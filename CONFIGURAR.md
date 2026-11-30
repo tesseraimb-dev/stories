@@ -2,7 +2,11 @@
 
 **Link diário:** https://tesseraimb-dev.github.io/stories/
 
-A página é atualizada sozinha várias vezes de madrugada e fica pronta antes das 06:00 com o último fechamento do dólar e das cotações de Londrina. Nos fins de semana e às segundas cedo, o último fechamento é o de sexta (o story mostra "Último fechamento: sexta, dd/mm").
+A página se atualiza sozinha:
+- **de madrugada, todo dia:** com o último fechamento disponível;
+- **dias úteis, das 06:00 às 12:40, a cada 20 min:** assim que sai a cotação do dia. O dólar usa a PTAX de abertura do Banco Central (~10h), e o boletim de Londrina entra quando é publicado.
+
+O story mostra **"Cotações de hoje, dd/mm"** quando o boletim do dia já saiu, ou **"Último fechamento: sexta, dd/mm"** quando ainda não.
 Ninguém precisa rodar nada.
 
 ## No celular, todo dia

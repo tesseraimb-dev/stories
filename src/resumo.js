@@ -66,7 +66,7 @@ export function montarResumo(d, cfg, { hoje = new Date(), demo = false } = {}) {
     <h1 class="m">Dólar e agro hoje</h1>
     <div class="sub" style="font-size:30px;margin-top:14px">${legendaBoletim}</div>
     ${usd ? `<div class="painel usd">
-      <div><div class="usd-rot">Dólar comercial${usd.fonte.includes('PTAX') ? ` · PTAX ${dataCurta(usd.atualizadoEm)}` : ''}</div>
+      <div><div class="usd-rot">Dólar comercial${usd.fonte.includes('PTAX') ? ` · PTAX ${usd.boletim ? usd.boletim + ' ' : ''}${dataCurta(usd.atualizadoEm)}` : ''}</div>
         <div class="usd-var ${classe(usd.variacaoPct)}">${seta(usd.variacaoPct)} ${pct(usd.variacaoPct)} no dia</div></div>
       <div class="usd-num"><small>R$ </small>${brl(usd.venda, 3)}</div></div>` : ''}
     ${grupos.map(grupo).join('')}`;

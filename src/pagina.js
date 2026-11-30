@@ -139,7 +139,7 @@ footer small{display:block;color:#9fb5a9;margin-top:14px;font-size:13px}
   <div class="hero">
     <div><h1>Cotações de hoje em Londrina</h1>
       <p>${esc(hojeTxt[0].toUpperCase() + hojeTxt.slice(1))} · último fechamento: ${esc(new Date(`${dataBoletim}T12:00:00-03:00`).toLocaleDateString('pt-BR', { timeZone: TZ, weekday: 'long' }).replace('-feira', ''))}, ${dia(dataBoletim)} · atualizado todo dia até 06:00</p></div>
-    ${usd ? `<div class="usd"><small>Dólar comercial${usd.fonte.includes('PTAX') ? ` · PTAX ${dia(usd.atualizadoEm)}` : ''}</small>
+    ${usd ? `<div class="usd"><small>Dólar comercial${usd.fonte.includes('PTAX') ? ` · PTAX ${usd.boletim ? usd.boletim + ' ' : ''}${dia(usd.atualizadoEm)}` : ''}</small>
       <div class="v"><span>R$</span>${brl(usd.venda, 3)}</div>
       <div class="d ${cls(usd.variacaoPct)}">${seta(usd.variacaoPct)} ${pct(usd.variacaoPct)} no dia</div></div>` : ''}
   </div>
