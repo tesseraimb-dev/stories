@@ -10,12 +10,10 @@ const dataCurta = (iso) => (iso ? new Date(iso.length === 10 ? `${iso}T12:00:00-
 // Unidade sem o "· média PR" fixo do config: quando é média, a linha diz isso sozinha
 const unidadeBase = (u) => u.replace(/\s*·\s*média\s+\w+$/i, '');
 
-// Texto com os valores que formaram a média: até 4 valores distintos, senão a faixa mín–máx
+// Referência dos itens calculados pela média: menor e maior valor encontrados
 const baseMedia = (f, casas) => {
-  const v = f.valores?.length ? f.valores : [f.min, f.max];
   const fmt = (x) => x.toLocaleString('pt-BR', { minimumFractionDigits: casas, maximumFractionDigits: casas });
-  if (v.length <= 4) return `base: R$ ${v.map(fmt).join(' · ')}`;
-  return `base: R$ ${fmt(v[0])} a ${fmt(v.at(-1))}`;
+  return `mín R$ ${fmt(f.min)} · máx R$ ${fmt(f.max)}`;
 };
 
 const linha = (i) => {

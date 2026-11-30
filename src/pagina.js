@@ -12,12 +12,10 @@ const cls = (v) => (v > 0 ? 'up' : v < 0 ? 'down' : 'flat');
 const dia = (iso, o = { day: '2-digit', month: '2-digit' }) =>
   iso ? new Date(iso.length === 10 ? `${iso}T12:00:00-03:00` : iso).toLocaleDateString('pt-BR', { timeZone: TZ, ...o }) : '';
 
-// Texto com os valores que formaram a média: até 4 valores distintos, senão a faixa mín–máx
+// Referência dos itens calculados pela média: menor e maior valor encontrados
 const baseMedia = (f, casas) => {
-  const v = f.valores?.length ? f.valores : [f.min, f.max];
   const fmt = (x) => x.toLocaleString('pt-BR', { minimumFractionDigits: casas, maximumFractionDigits: casas });
-  if (v.length <= 4) return `base: R$ ${v.map(fmt).join(' · ')}`;
-  return `base: R$ ${fmt(v[0])} a ${fmt(v.at(-1))}`;
+  return `mín R$ ${fmt(f.min)} · máx R$ ${fmt(f.max)}`;
 };
 
 function linha(i) {
