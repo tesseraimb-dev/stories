@@ -1,10 +1,11 @@
 {
-  "compra": 5.6958,
-  "venda": 5.6958,
+  "compra": 5.66,
+  "venda": 5.66,
   "maxima": null,
   "minima": null,
-  "variacaoPct": 0.6325088339222624,
+  "variacaoPct": 1.2576703579798643,
   "historico": [
+    5.5034,
     5.5086,
     5.5827,
     5.5821,
@@ -23,10 +24,9 @@
     5.5674,
     5.5907,
     5.5897,
-    5.66,
-    5.6958
+    5.66
   ],
-  "atualizadoEm": "2026-12-04T13:52:00.000Z",
+  "atualizadoEm": "2026-12-03T23:58:00.000Z",
   "boletim": null,
   "fonte": "Google Finance · comercial"
 }
