@@ -30,29 +30,30 @@
     "data": "2026-11-30"
   },
   "novilha": {
-    "valor": 386,
+    "valor": 388,
     "variacaoPct": 0.5,
-    "data": "2026-12-03",
+    "data": "2026-12-04",
     "media": true,
     "uf": "PR",
     "n": 21,
-    "min": 386,
-    "max": 386,
+    "min": 388,
+    "max": 388,
     "valores": [
-      386
+      388
     ],
     "praca": "média PR (21 praças)"
   },
   "soja__estado": {
-    "valor": 143.84615384615384,
-    "variacaoPct": 0.5076923076923078,
-    "data": "2026-12-03",
+    "valor": 143.76923076923077,
+    "variacaoPct": 0.4000000000000001,
+    "data": "2026-12-04",
     "media": true,
     "uf": "PR",
     "n": 13,
-    "min": 141,
+    "min": 140,
     "max": 167,
     "valores": [
+      140,
       141,
       152,
       167
@@ -60,9 +61,9 @@
     "praca": "média PR (13 praças)"
   },
   "milho__estado": {
-    "valor": 55.23076923076923,
-    "variacaoPct": -2.56923076923077,
-    "data": "2026-12-03",
+    "valor": 55.15384615384615,
+    "variacaoPct": -2.815384615384616,
+    "data": "2026-12-04",
     "media": true,
     "uf": "PR",
     "n": 13,
@@ -70,7 +71,7 @@
     "max": 72,
     "valores": [
       53,
-      63,
+      62,
       72
     ],
     "praca": "média PR (13 praças)"
@@ -78,7 +79,7 @@
   "trigo__estado": {
     "valor": 81.46153846153847,
     "variacaoPct": 1.2538461538461538,
-    "data": "2026-12-03",
+    "data": "2026-12-04",
     "media": true,
     "uf": "PR",
     "n": 13,
@@ -93,7 +94,7 @@
   "boi__estado": {
     "valor": 397.5,
     "variacaoPct": 0.5,
-    "data": "2026-12-03",
+    "data": "2026-12-04",
     "media": true,
     "uf": "PR",
     "n": 14,
@@ -107,7 +108,7 @@
   "vaca__estado": {
     "valor": 366,
     "variacaoPct": 0.8,
-    "data": "2026-12-03",
+    "data": "2026-12-04",
     "media": true,
     "uf": "PR",
     "n": 14,
@@ -119,16 +120,16 @@
     "praca": "média PR (14 praças)"
   },
   "novilha__estado": {
-    "valor": 386,
+    "valor": 388,
     "variacaoPct": 0.5,
-    "data": "2026-12-03",
+    "data": "2026-12-04",
     "media": true,
     "uf": "PR",
     "n": 21,
-    "min": 386,
-    "max": 386,
+    "min": 388,
+    "max": 388,
     "valores": [
-      386
+      388
     ],
     "praca": "média PR (21 praças)"
   }

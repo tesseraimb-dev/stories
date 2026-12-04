@@ -3,56 +3,56 @@
     "nome": "Soja Industrial",
     "unidade": "R$/sc 60kg",
     "valor": 142,
-    "variacaoPct": 0.98,
-    "data": "2026-12-02",
+    "variacaoPct": 0.25,
+    "data": "2026-12-03",
     "fonte": "Fito App"
   },
   "milho": {
     "nome": "Milho Amarelo",
     "unidade": "R$/sc 60kg",
     "valor": 54,
-    "variacaoPct": -0.33,
-    "data": "2026-12-02",
+    "variacaoPct": -0.07,
+    "data": "2026-12-03",
     "fonte": "Fito App"
   },
   "trigo": {
     "nome": "Trigo Pão PH 78",
     "unidade": "R$/sc 60kg",
     "valor": 80,
-    "variacaoPct": -0.02,
-    "data": "2026-12-02",
+    "variacaoPct": 0.01,
+    "data": "2026-12-03",
     "fonte": "Fito App"
   },
   "boi-gordo": {
     "nome": "Boi Gordo em Pé",
     "unidade": "R$/@",
     "valor": 400,
-    "variacaoPct": 0,
-    "data": "2026-12-02",
+    "variacaoPct": 0.04,
+    "data": "2026-12-03",
     "fonte": "Fito App"
   },
   "vaca-corte": {
     "nome": "Vaca de Corte",
     "unidade": "R$/@",
-    "valor": 360,
-    "variacaoPct": 0.55,
-    "data": "2026-12-02",
+    "valor": 365,
+    "variacaoPct": 0.17,
+    "data": "2026-12-03",
     "fonte": "Fito App"
   },
   "cafe": {
     "nome": "Café Beneficiado Tipo 6",
     "unidade": "R$/sc 60kg",
-    "valor": 1360,
-    "variacaoPct": -0.43,
-    "data": "2026-12-02",
+    "valor": 1330,
+    "variacaoPct": -0.21,
+    "data": "2026-12-03",
     "fonte": "Fito App"
   },
   "cafe-em-coco": {
     "nome": "Café em Coco",
     "unidade": "R$/kg renda",
-    "valor": 22.17,
-    "variacaoPct": -0.36,
-    "data": "2026-12-02",
+    "valor": 21.67,
+    "variacaoPct": -0.22,
+    "data": "2026-12-03",
     "fonte": "Fito App"
   },
   "diesel-s10": {
@@ -60,7 +60,7 @@
     "unidade": "R$/L",
     "valor": 7.51,
     "variacaoPct": -1.44,
-    "data": "2026-12-02",
+    "data": "2026-12-03",
     "fonte": "Fito App"
   },
   "diesel-s500": {
@@ -68,7 +68,7 @@
     "unidade": "R$/L",
     "valor": 6.85,
     "variacaoPct": 0.44,
-    "data": "2026-12-02",
+    "data": "2026-12-03",
     "fonte": "Fito App"
   }
 }
