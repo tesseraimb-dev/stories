@@ -1,33 +1,33 @@
 {
   "soja": {
     "praca": "Londrina (PR)",
-    "valor": 141.65,
-    "variacaoPct": 2.9,
-    "data": "2026-11-30"
+    "valor": 138.7,
+    "variacaoPct": -2.1,
+    "data": "2026-12-04"
   },
   "milho": {
     "praca": "Londrina (PR)",
-    "valor": 54.43,
-    "variacaoPct": 1.8,
-    "data": "2026-11-30"
+    "valor": 54.35,
+    "variacaoPct": -0.1,
+    "data": "2026-12-04"
   },
   "trigo": {
     "praca": "Londrina (PR)",
-    "valor": 79.03,
-    "variacaoPct": 0,
-    "data": "2026-11-30"
+    "valor": 78.95,
+    "variacaoPct": -0.1,
+    "data": "2026-12-04"
   },
   "boi": {
     "praca": "Londrina (PR)",
     "valor": 393.48,
     "variacaoPct": 2.6,
-    "data": "2026-11-30"
+    "data": "2026-12-04"
   },
   "vaca": {
     "praca": "Londrina (PR)",
-    "valor": 354.13,
-    "variacaoPct": 2.9,
-    "data": "2026-11-30"
+    "valor": 359.05,
+    "variacaoPct": 1.4,
+    "data": "2026-12-04"
   },
   "novilha": {
     "valor": 388,
@@ -44,80 +44,149 @@
     "praca": "média PR (21 praças)"
   },
   "soja__estado": {
-    "valor": 142.23076923076923,
-    "variacaoPct": -1.2153846153846155,
+    "valor": 141.62137931034485,
+    "variacaoPct": -1.6034482758620685,
     "data": "2026-12-04",
     "media": true,
     "uf": "PR",
-    "n": 13,
-    "min": 139,
-    "max": 167,
+    "n": 29,
+    "min": 136.27,
+    "max": 166,
     "valores": [
+      136.27,
+      138.39,
+      138.7,
+      138.81,
       139,
+      139.05,
+      139.13,
       140,
-      152,
-      167
+      140.32,
+      142,
+      142.28,
+      143.1,
+      143.7,
+      144.1,
+      144.5,
+      146.67,
+      153,
+      166
     ],
-    "praca": "média PR (13 praças)"
+    "praca": "média PR (29 praças)"
   },
   "milho__estado": {
-    "valor": 55.15384615384615,
-    "variacaoPct": -2.815384615384616,
+    "valor": 54.65827586206897,
+    "variacaoPct": -1.210344827586207,
     "data": "2026-12-04",
     "media": true,
     "uf": "PR",
-    "n": 13,
-    "min": 53,
+    "n": 29,
+    "min": 52.12,
     "max": 72,
     "valores": [
+      52.12,
+      52.21,
+      52.49,
+      52.83,
+      52.91,
       53,
+      54,
+      54.35,
+      54.5,
+      54.9,
+      54.92,
+      55,
+      56.28,
+      56.7,
+      57.88,
       62,
       72
     ],
-    "praca": "média PR (13 praças)"
+    "praca": "média PR (29 praças)"
   },
   "trigo__estado": {
-    "valor": 81.46153846153847,
-    "variacaoPct": 1.2538461538461538,
+    "valor": 79.90724137931035,
+    "variacaoPct": 0.1965517241379311,
     "data": "2026-12-04",
     "media": true,
     "uf": "PR",
-    "n": 13,
-    "min": 81,
-    "max": 82,
+    "n": 29,
+    "min": 65,
+    "max": 88.72,
     "valores": [
+      65,
+      70.4,
+      72.9,
+      78.38,
+      78.51,
+      78.95,
+      79.47,
+      80,
+      80.65,
       81,
-      82
+      81.1,
+      81.4,
+      81.83,
+      82,
+      88.72
     ],
-    "praca": "média PR (13 praças)"
+    "praca": "média PR (29 praças)"
   },
   "boi__estado": {
-    "valor": 397.5,
-    "variacaoPct": 0.5,
+    "valor": 397.41966666666667,
+    "variacaoPct": 1.3699999999999999,
     "data": "2026-12-04",
     "media": true,
     "uf": "PR",
-    "n": 14,
-    "min": 397.5,
-    "max": 397.5,
+    "n": 30,
+    "min": 385,
+    "max": 414.2,
     "valores": [
-      397.5
+      385,
+      386.92,
+      391.92,
+      393,
+      393.48,
+      394,
+      395,
+      396.61,
+      397.5,
+      399,
+      400,
+      400.63,
+      401.33,
+      407.5,
+      414.2
     ],
-    "praca": "média PR (14 praças)"
+    "praca": "média PR (30 praças)"
   },
   "vaca__estado": {
-    "valor": 366,
-    "variacaoPct": 0.8,
+    "valor": 361.85233333333326,
+    "variacaoPct": 1.176666666666666,
     "data": "2026-12-04",
     "media": true,
     "uf": "PR",
-    "n": 14,
-    "min": 366,
-    "max": 366,
+    "n": 30,
+    "min": 346.67,
+    "max": 379.23,
     "valores": [
-      366
+      346.67,
+      348.5,
+      349.22,
+      350,
+      352.73,
+      357.4,
+      357.5,
+      359,
+      359.05,
+      360,
+      363.6,
+      365,
+      366,
+      373.67,
+      379.23
     ],
-    "praca": "média PR (14 praças)"
+    "praca": "média PR (30 praças)"
   },
   "novilha__estado": {
     "valor": 388,
