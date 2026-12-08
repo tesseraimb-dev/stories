@@ -3,56 +3,56 @@
     "nome": "Soja Industrial",
     "unidade": "R$/sc 60kg",
     "valor": 140,
-    "variacaoPct": -0.94,
-    "data": "2026-12-04",
+    "variacaoPct": -0.3,
+    "data": "2026-12-07",
     "fonte": "Fito App"
   },
   "milho": {
     "nome": "Milho Amarelo",
     "unidade": "R$/sc 60kg",
     "valor": 54,
-    "variacaoPct": 0.24,
-    "data": "2026-12-04",
+    "variacaoPct": -0.28,
+    "data": "2026-12-07",
     "fonte": "Fito App"
   },
   "trigo": {
     "nome": "Trigo Pão PH 78",
     "unidade": "R$/sc 60kg",
     "valor": 80,
-    "variacaoPct": -0.01,
-    "data": "2026-12-04",
+    "variacaoPct": 0.17,
+    "data": "2026-12-07",
     "fonte": "Fito App"
   },
   "boi-gordo": {
     "nome": "Boi Gordo em Pé",
     "unidade": "R$/@",
     "valor": 400,
-    "variacaoPct": -0.2,
-    "data": "2026-12-04",
+    "variacaoPct": 0.16,
+    "data": "2026-12-07",
     "fonte": "Fito App"
   },
   "vaca-corte": {
     "nome": "Vaca de Corte",
     "unidade": "R$/@",
     "valor": 365,
-    "variacaoPct": -0.22,
-    "data": "2026-12-04",
+    "variacaoPct": 0.05,
+    "data": "2026-12-07",
     "fonte": "Fito App"
   },
   "cafe": {
     "nome": "Café Beneficiado Tipo 6",
     "unidade": "R$/sc 60kg",
     "valor": 1330,
-    "variacaoPct": -0.17,
-    "data": "2026-12-04",
+    "variacaoPct": -0.72,
+    "data": "2026-12-07",
     "fonte": "Fito App"
   },
   "cafe-em-coco": {
     "nome": "Café em Coco",
     "unidade": "R$/kg renda",
     "valor": 21.67,
-    "variacaoPct": -0.49,
-    "data": "2026-12-04",
+    "variacaoPct": -0.09,
+    "data": "2026-12-07",
     "fonte": "Fito App"
   },
   "diesel-s10": {
@@ -60,7 +60,7 @@
     "unidade": "R$/L",
     "valor": 7.49,
     "variacaoPct": -0.27,
-    "data": "2026-12-04",
+    "data": "2026-12-07",
     "fonte": "Fito App"
   },
   "diesel-s500": {
@@ -68,7 +68,7 @@
     "unidade": "R$/L",
     "valor": 6.89,
     "variacaoPct": 0.58,
-    "data": "2026-12-04",
+    "data": "2026-12-07",
     "fonte": "Fito App"
   }
 }
