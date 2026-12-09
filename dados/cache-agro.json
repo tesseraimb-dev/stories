@@ -30,16 +30,16 @@
     "data": "2026-12-04"
   },
   "novilha": {
-    "valor": 388,
+    "valor": 390,
     "variacaoPct": 0.5,
     "data": "2026-12-09",
     "media": true,
     "uf": "PR",
     "n": 21,
-    "min": 388,
-    "max": 388,
+    "min": 390,
+    "max": 390,
     "valores": [
-      388
+      390
     ],
     "praca": "média PR (21 praças)"
   },
@@ -119,16 +119,16 @@
     "praca": "média PR (14 praças)"
   },
   "novilha__estado": {
-    "valor": 388,
+    "valor": 390,
     "variacaoPct": 0.5,
     "data": "2026-12-09",
     "media": true,
     "uf": "PR",
     "n": 21,
-    "min": 388,
-    "max": 388,
+    "min": 390,
+    "max": 390,
     "valores": [
-      388
+      390
     ],
     "praca": "média PR (21 praças)"
   }
