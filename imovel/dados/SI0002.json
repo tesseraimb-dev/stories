@@ -1,0 +1,93 @@
+{
+  "codigo": "SI0002",
+  "origem": "https://www.tessera.imb.br/imovel/sitio-ibipora-4-alqueires-paulista/SI0002-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Sítio",
+  "titulo": "Sítio de 4 alqueires em Ibiporã",
+  "tituloSite": "Sítio à venda, 4 alqueires por R$ 1.600.000  Ibiporã/PR",
+  "endereco": {
+    "bairro": "Zona Rural",
+    "cidade": "Ibiporã",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2023-10-02",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 1600000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 4,
+    "unidade": "alqueire",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Sitio de 4 alqueires a venda",
+    "Próximo a cidade de Ibiporã,",
+    "Benfeitorias: represas de pesca, energia elétrica com relógio próprio, casa, salão de festa, e barracão, com pista de corrida",
+    "Recurso Hídrico: 1 mina",
+    "Topografia: declínio"
+  ],
+  "avisoDescricao": null,
+  "caracteristicas": {
+    "Imóvel": [
+      "Water",
+      "Electric energy",
+      "Aceita pet"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0tCyt9x9CoHtPAZdZ6zmnKZ-qKL2e2ElEu0pqn5sYri58zOf8iOxpIt9avZSUz1jaw1b9EkMGJ+ftldeiXRT4q8DH9zvWXQo2D2Tutcaktu-CRozC8V3WnlfqGKr1Qr9B3-Et73rimsTaXpJ3BgTbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2E83f9XwAgbme46W77gnQzW1dq6osmrqUGU0svJje7Lz8zPc+bDlowB9qDPLHmWl-VVeoM6K2pnbvJHFTHkVKCfP3ZwrDWcrFjrUbF2RV0N0y8vkyV1mEKgeqebwH4Shzm8LtTYmgq+Yaf2AV9tKLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2h5+fVx1xpjrehGYri7riqN0Z6p7MuYi0a65aTEv4jkhNrxBc3k1L0h2JTdKlr3tbZaaPg4b1JmYfNmVCawZ56CI1VpoQGIoxv2HqJjXEd-2iI3wDt93Vq1Abvz6F8r8AL0N6ndpTa7SYzWWlZDQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0dW4IJ2x09gu5UoBbS4uzSt0dmqoouQpVqvvbeT5+rW3-3ne-uCxpEOw6XqK2KJn7NVWfM8CU9lfth+TDiwUt6nJ2kNkj2C+0LjT4VFb0lq2zg4mUhsyWDocJOl9AMb2xmJFN-yuDSvTLD0Ggd1QPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2Ro+uo-xBE9j-YpDZmnphvY1ZSwwoe8-BSk6p78nqGEjsLha-bc0rw+1oH3MHO2rKlqQ84dHnhgS7BTdADXQJqjH0IPgx22-HnhH5VjeEAOhy45sisN5HuaUr-09lUH3wK+L9qGsg3Wa5u9G3dTQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 5",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1da1cJe6A0lifJGArWBriOq9aG79-WggUKK9M-o5enL7fPlR9b30qst4+vYQl2ri-ZeH4AgPm5XOdRKbh-VWtyRDVxNpDW9hlnpY78eEjRNwhwXgihy-wGmGJa91HBp9zD4KMLU8xSJFZzjPUACKutHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 6",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

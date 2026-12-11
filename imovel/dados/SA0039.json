@@ -1,0 +1,294 @@
+{
+  "codigo": "SA0039",
+  "origem": "https://www.tessera.imb.br/imovel/sala-londrina-80-m/SA0039-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Sala comercial",
+  "titulo": "Sala comercial de 80 m² no Edifício Comercial Telmar",
+  "tituloSite": "Sala à venda, 80 m² por R$ 280.000,00 - Centro - Londrina/PR",
+  "endereco": {
+    "bairro": "Centro",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-03-03",
+  "fontes": {
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
+  },
+  "valores": {
+    "venda": 280000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 80,
+    "areaTotal": null,
+    "unidade": "m²",
+    "rotuloArea": "Área útil",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 1,
+    "vagas": 1
+  },
+  "descricao": [
+    "Sala para Alugar no Edifício Comercial Telmar em Londrina-PR",
+    "Localização Privilegiada:",
+    [
+      "O Edifício Comercial Telmar está estrategicamente localizado próximo ao calcadão da Av. Paraná, oferecendo fácil acesso e visibilidade excepcional para negócios."
+    ],
+    "Estrutura e Comodidades:",
+    [
+      "Recepcionista comercial disponível até as 21h.",
+      "2 elevadores modernos, proporcionando acesso rápido e eficiente a todos os andares."
+    ],
+    "Acessibilidade:",
+    [
+      "Beneficia-se de excelentes vias de acesso, incluindo Av. Hugo Cabral, Av. Paraná e Av. Higienópolis."
+    ],
+    "Detalhes da Construção:",
+    [
+      "Concluído em 1992, o Edifício Telmar destaca-se como uma referência de qualidade e tradição na região.",
+      "Composta por uma única torre com 17 pavimentos no total, oferecendo uma vista privilegiada da cidade."
+    ],
+    "Distribuição das Salas:",
+    [
+      "Cada andar do edifício conta com 2 salas comerciais, sendo possível dividir cada uma delas em 2 unidades independentes."
+    ]
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia. Para mais informações, entre em contato. Entre em contato conosco para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2ZMiNtU+RAcq-oSWJzhvDmlht+dyNzCm36NosjZp4TG5P3jQdza0Z458P7hSWmxmqxBZIUDY0RLXu9IXB33X7yxFyBx+2We40HHXpcfHXRMwQ03mRBfzWKrQYmp-gY35CudKt-RhBbTYqPfDQ1XCrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu25bi9JBz08wivcEfb2jpBa58qqfvY6IkkeO94rfm6mFzu3wVfXFyrId-Kv5GEaItfFYVPwHaFp6Ys5gYwPYA7fYHXlYmAmnhnyIFuFCbjR801A+iChNzl24Z4WMwEQP6n2aDs-08A6mdaz2WAxeTbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu39n+dBz9iwvqNUoYoCdlRif3KbO4eeUrUaw-NbTr5SCyZOvYunwyJJv25+tFl61t4tSY4U7bG9TXLhkXVmwWL-eZkFyjAWJpGbGVJlAfGhR+Do1qDth+V7gBajy3U8-8jiLIOyIhw+cSqPrGW57E9RHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3Va+4tL1AUJmOYafePkpATX4Yiq+oq-gFuoyZ-Jm43d9sXhYMLzw6sTzqjfLnOQ7vZgG+YuGH5IX+Y-fCfsdaCjZj1aoCSSpEXUVJhdSXRq4S0irhMV6muCXIbwy08T-j66MNHdl3CHR-G5OlZEHrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3xm-tRvwAw5rf0dDLSSiyzZ7KqF94m2oGWV8578763cx5n8Q5b+7ZEh6KvEAAKyurRpHtYBMW9Jaax1TCHPBqmlZGEOuiatvX-fQrBscU94hwAukBYNwnmwfsDw8nMo-3C0FPCdunPVarG3HWB2PLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 5",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2Zs6dVS7xs4g9YZdaKEmzSj0aG72MyWtUSKoYznlYzZ1cXaWOff4bEQlKHuDkebipZOd9oOGhBcONB8Zw66barbDEdz+j+KhHnzUId-bFMLwhkrjy9x-QG2dKiu1k8+xjimEe7gliqxY7C4HHhjLLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 6",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuwJ3iuN1wTclidJAYbiEt3mehKOdzcmA80Sm9ansr4jH6+2iAv3pkdgG-PTpEHS8iIheWYc2aQV0buUmS0HHDqu+N09UojfVlhjfdYdmXE5n-iMxlC1A+H+0dsb86UQv1hi4B-f-8gLcfI33KFUHJLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 7",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2l7+9ti-CYkuNYiBI+uuneI4KWVu-6IlEiOoqT2m73D3-3aeOPcx5E7zI3BO3GKkohCYOAgP1x5f+UiTz22VaTRI0h-riWWpWbWY4J2XFNk0wsFgjRPnnmQf8C3-HAL5XGcCfnalAeQXarpBA1lQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 8",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtux447c1B6xQJo842B7+Xthjf09-JuYeLogGZ9ML47pfC8MbDB5nUytEW94SpTGGlgZwgR-soEkdUPPJYaz+3e4XRMUFxghuOph-jZKdcBkxk+AsJpxl720a0V5yl+3sz-QqeNded+zOHfYXKRHhzIuBHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 9",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu21nzd5M1h0Cn488eqPhmRCs-77J38aGp0i9+6vS56nyyvvFa87RyIFkwLOoHXuii5FXGoMmHl0hSPBEdybVR9utZyNtnGm890j2YeRqdEAM8S8TyQh9wHa5XZ6y+k4q9T+SLeuDhHCHEKPlHWIMGbtHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 10",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2BpiNtxo0o1stYZbZSFmjuc5cCX-PG4hWTM+6vtjoHGzO-IUsng45oTy4WqPg6UrZF1RfAHA35DTdkkfxi6Ta2SJVltgWDJq3LDdbFmYEl31g8xnU5UxmK+UJ-3sn0p3yWBBtnAjyfccqz2H3dZRbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 11",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuwJB0Oh25QUZouQSZrSQmg+c4JmouNGpiRy91snokryAicr9QNf-9rcc9579EGayl61-dMAddhBJfPd9RQbpfpe4eVhRhmiCgxvfRetlWVAJwhBrujd-lHXkQ7SxplMswxOhOd6JkD+RTYS7UEIMKLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 12",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0piiohCwys4q8EURJTujXTbx6LI5-HFgxST5pzJrpb09d-4U+CGw51i4Lb4HVWWi-ZoeYJ-MlxePLM-HyfzUqKmYVZzgxKTlBXiE4NHXVAIxS4dmUdOwmrlA7H3xQczwDufVvnnkiydZ6PqWURcTbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 13",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2Jm69hTty0FlNAkUIG3nw+txtrJuonF8mqOoM79m5fL6JveAOLcl706irHUMEX8rrV+ZOYWa0FmZ8hoHQSwQamYPiVfiimuiXvCS5BmGjRnhyEKkDJ3x2qodqOF9n4XgDCsKqqBsBLJa-zGMHprCdpHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 14",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0dp-eUy7U0CpdISUa+ui3Xajpi9xoyzkGWn5IGP57H1xd3YZvnT95Ec1aPeQlv2kp9rT+QBGmNnW+1aWyXVT4a7eUAOg2Wev0SdUrh9HE9FzQMurEla-h6zRrr12ABs2BugLMrHrxOpEorREXxQJLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 15",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2pelcJK+zY7s9JcGYSJjAbahtmE6fCblU2ko4j7vYHZ5fPVbcHYlKYjjqfSD2fz64A9TOsmbllgUOBoShrUerm7I11biGGm+B36Y7VUbnZqwV8MrC9rxX2GYKjp9QAB4jn4VsnJ8gHQUZ-qRH5TQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 16",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1U759B-wRkZrdMeApm8pyic0ZSMxNyQm16E+JXKj7me28-EDPzC1NwQ0PCjNVv9ubxbGYZ-C04kTNV8QSPXQIG+JV9IvWmDuG-GQOQDSUVb1i4Vm1Jh+3mGfoqT+AAJxTyqD9DXpSuicpDgG3l1QPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 17",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2RJ6MppyDg1nZFGVuKZ+QLa09ut7c24-E2RxbHKkZLC1tj+dsGE5ZIUz-PEEkGzkIxnXuB-F0RlbupBQyPLZbuBGVRvmR7Vq3vdEKMdaWx24Bo1tAdd7XWjcIObz3dp+wKXDaj7uAHcSf68JgVwFrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 18",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": {
+    "nome": "Edifício Comercial Telmar"
+  },
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Centro, em Londrina/PR. Num raio de 1,5 km há 16 escolas, 22 farmácias e clínicas, 17 mercados e padarias e 27 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.31387,
+      "lng": -51.16208,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Sesc Londrina",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": -1.97
+      },
+      {
+        "nome": "Senac",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": 1.32
+      },
+      {
+        "nome": "UNIFIL - Centro Universitário Filadélfia",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": 2.61
+      },
+      {
+        "nome": "Panvel",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": 2.41
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": 3.1
+      },
+      {
+        "nome": "Vale Verde",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": -1.9
+      },
+      {
+        "nome": "Pão Puro",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 2.4
+      },
+      {
+        "nome": "Empório Santo Pão",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 1.01
+      },
+      {
+        "nome": "Pátio San Miguel",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.5,
+        "ang": 2.45
+      },
+      {
+        "nome": "Body by Brazil",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": 1.9
+      },
+      {
+        "nome": "Bar",
+        "categoria": "Café",
+        "tipo": "lazer",
+        "km": 0.2,
+        "ang": -2.85
+      },
+      {
+        "nome": "Charcoal Steakhouse",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 3
+      },
+      {
+        "nome": "Shell",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.1,
+        "ang": -0.76
+      },
+      {
+        "nome": "China Construction Bank",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": 3.01
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": -1.89
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.5,
+        "ang": -0.42
+      }
+    ]
+  }
+}

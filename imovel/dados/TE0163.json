@@ -1,0 +1,73 @@
+{
+  "codigo": "TE0163",
+  "origem": "https://www.tessera.imb.br/imovel/terreno-londrina-7-950-m/TE0163-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Terreno",
+  "titulo": "Terreno de 7.950 m² no Indústrias Leves",
+  "tituloSite": "Terreno de 7.950 m² Indústrias Leves - Londrina, à venda por R$ 700.000",
+  "endereco": {
+    "bairro": "Indústrias Leves",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-09-24",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 700000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 7950,
+    "unidade": "m²",
+    "rotuloArea": "Área do terreno",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Terreno à venda, 7950 m² por R$ 700.000 - Indústrias Leves - Londrina/PR",
+    "Destaques do imóvel:",
+    [
+      "Área total de 7.950 m²;",
+      "Excelente potencial para projetos industriais e comerciais;",
+      "Localizado na região das Indústrias Leves;",
+      "Fácil acesso às principais rodovias e vias da cidade;",
+      "Região em constante desenvolvimento e valorização."
+    ]
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1p+7I1H0SwfpdYFTK2ulR6w+dWZ1-SftG+-pbrzoJ3KzePYc+Xi5otl7qjNTH70nKVOZ+MgOhx8OcpfeTjKf5a4ZHFtjGSNpWPyVYJ6ckh70RMuvxxO+0LjfZPp02Uvgy+qEuj7qgGFe6nHX0BYTbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu11W8clc4C0HsuMgTo+ioAya7NuQue2fkU-Hwczbvq+G2JLZYfnQ7r4G64vMFFn0j-B8QccVE2NkPu9ZfhnyZp6jIElcjmenmXfEFqpqem5E5g8wsz0JmgOEZ5eU6EwWhwTgU+3p+wPTTuXYBGRWLLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

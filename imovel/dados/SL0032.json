@@ -1,0 +1,86 @@
+{
+  "codigo": "SL0032",
+  "origem": "https://www.tessera.imb.br/imovel/salao-londrina-262-m/SL0032-TFZA",
+  "finalidade": [
+    "Locação"
+  ],
+  "tipo": "Salão comercial",
+  "titulo": "Salão comercial de 262 m² no Kennedy",
+  "tituloSite": "Salão para alugar, 262 m² por R$ 10.500,00/mês - Kennedy - Londrina/PR",
+  "endereco": {
+    "bairro": "Kennedy",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-11-06",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": null,
+    "locacao": 10500,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 262,
+    "unidade": "m²",
+    "rotuloArea": "Área útil",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 2,
+    "vagas": 0
+  },
+  "descricao": [
+    "Excelente barracão para locação em Londrina-PR",
+    "Imóvel conta com:",
+    [
+      "Área 262m",
+      "Pé direito alto",
+      "Ambiente Amplo",
+      "2 Banheiros, sendo 01 PCD"
+    ],
+    "Valor:",
+    [
+      "Locação R$ 10.500,00"
+    ]
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2tIzPlLyBoYitA5QIGHjQKX0LSM3-ia81mb4L-7gIyB+Z3FWMnm0qocyfeuIl62sJI4Y9caEFhwTOZ8TzC3YYeDBmp2sQWlr1vxUeIDRjNo5TEuiC0KmkKZAbiC8UYiigSoAqvluwGmbJ3FEXNnNLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1pIzvx8ux4SysgkQpTuvDuLwInIwN6lkHWn+7jI4JHAis-1UcWPk4ov6oj1L3CerqJ0HOYIHHtbNuJAHT7OfZqnPEdghB22iV7SUYRmWi8J8xgOlyV85Hq5epuU51Mv-Xq6Dd7phAKRcfvnXg1lQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2pJz89X4x4wqvgzeKHlvTOG5bWY+t67oFnN9LXsgpXs5fzbDfD76JslzZHdOFmb47BSS8ZiOGVrd+V4fCDxb47aM3JXj2ilnUHsE7RPEmZb4AEJiB1o80PnTJeH7HkN1yerNt6Ii3+mXqrAWQEEErMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1pFydRK3w05gvpEYYWVkDi4gKXNzYqYsEekps2NkJWA5ZLyBNzD1acNw7fWDVqwrpRjf8AAFXp1Z-dFTwHneJWAOVRM-XyN+UzfaLJpb21W8F8xuhFUz2WAGIWS+GAx6x6qTqrXky2gTp6jRHcFHrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

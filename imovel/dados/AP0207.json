@@ -1,0 +1,184 @@
+{
+  "codigo": "AP0207",
+  "origem": "https://www.tessera.imb.br/imovel/apartamento-londrina-2-quartos-46-m/AP0207-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Apartamento",
+  "titulo": "Apartamento com 2 quartos na Gleba Fazenda Palhano",
+  "tituloSite": "Apartamento com 2 dormitórios à venda, 46 m² por R$ 320.000,00 - Gleba Fazenda Palhano - Londrina/PR",
+  "endereco": {
+    "bairro": "Gleba Fazenda Palhano",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-09-11",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 320000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null,
+    "aceitaPermuta": true
+  },
+  "medidas": {
+    "areaPrivativa": 46,
+    "unidade": "m²",
+    "rotuloArea": "Área privativa",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 2,
+    "suites": 0,
+    "banheiros": 1,
+    "vagas": 1
+  },
+  "descricao": [
+    "Apartamento à venda no Spazio Leopoldina em Londrina-Pr",
+    "Excelente apartamento com condomínio completo para receber você e sua família!",
+    "O imóvel conta com:",
+    [
+      "2 quartos",
+      "1 vaga de garagem",
+      "Cozinha planejada",
+      "Ar condicionado",
+      "Cooktop",
+      "Forno elétrico",
+      "Armários planejados",
+      "Máquina lava e seca",
+      "Forno elétrico",
+      "Geladeira",
+      "Sofá",
+      "Ventiladores de teto",
+      "Painel e rack retrô"
+    ],
+    "Valor de: R$ 320.000,00",
+    "Obs. Estuda permuta de imóvel de maior valor."
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Accept financing",
+      "Churrasqueira",
+      "Alarme",
+      "Ar-condicionado",
+      "Interphone",
+      "Piscina",
+      "Electric gate",
+      "Laundry room br",
+      "Cabinet home theater",
+      "Cabinet bedroom",
+      "Cabinet living room",
+      "Cabinet bathroom",
+      "Cabinet kitchen",
+      "Cabinet laundry room",
+      "Porcelanato",
+      "Floor ceramic tiles",
+      "Aceita pet"
+    ],
+    "Condomínio": [
+      "Elevador",
+      "Quadra poliesportiva"
+    ]
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu20898t84ygBiOkeQ7milSuw36y2x-ia9mus9svvpIjqze7VYJ7-lIAt0PD2E1qjrIc1W+48E25hTvlgHDfPRpfcNkljiguA9nvofetbYUB0hCEcjisN6VK+e8KJ1w4Q8QSkNtjqlhm0SID8KkZBPLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxxp0O8yyBgAr9EHY7OjsRmp2YuX3vyurF20qLrstLLm-t6meOuP0LsBlPLJIlS+so99YMB8BB5YW9RmZRrOXYSbO0Jy+CurgX-rbJprEmVe5TMAzAZowmugW5G27hsP9BGZDsnTtwKpbvjPLHhsSbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu01ZyftoxQoyncQkReKgki+505uf7vOJm3mL26nHh43j+sDTDcyB940jiaKoN0KgqPd4VM0oHHp0NuhmHBzAU53fNSJYoDKIoF7fReprHEdQ-V8Szi5S+wO7erSG9EQO+T+7M-aBkR+NHIC5JGF1QPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3xA6N5CvSo3r+8wV7Kd7BLdwbWk-eaynmuT5anGmIH4j+TNbJnc8JkF7KToDWex4vZmTN8-LEtORNAkVSbVdK2aJGhOqR+vh37WSap8EnsK1EQW1Qdu9Ha1Yqe320we9TP-Ls-gj3KxdK-YBFxlQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu11j3vtfzAomrvo3WICAl2ys4Kem98u7ghSp5L7Yoq3d1tnWUvXBwd8G9amvMmaTl4FZVvgYan5aUOoifxuyeqbRYSdyoRqo92ndZeVDaltP-joJlhxX4wWndMTz6EE56i-4IcT6jA2dHPnXLllBHrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 5",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "planta": {
+    "ilustrativa": true,
+    "gerada": true,
+    "peDireito": 2.7,
+    "comodos": [
+      {
+        "nome": "Estar e jantar",
+        "tipo": "social",
+        "x": 0,
+        "y": 0,
+        "w": 5.3,
+        "h": 3.2
+      },
+      {
+        "nome": "Cozinha",
+        "tipo": "servico",
+        "x": 0,
+        "y": 3.2,
+        "w": 5.3,
+        "h": 1.3
+      },
+      {
+        "nome": "Área de serviço",
+        "tipo": "servico",
+        "x": 0,
+        "y": 4.5,
+        "w": 2.9,
+        "h": 1.1
+      },
+      {
+        "nome": "Banho social",
+        "tipo": "banho",
+        "x": 2.9,
+        "y": 4.5,
+        "w": 2.3,
+        "h": 1.1
+      },
+      {
+        "nome": "Circulação",
+        "tipo": "circulacao",
+        "x": 5.3,
+        "y": 0,
+        "w": 0.9,
+        "h": 5.6
+      },
+      {
+        "nome": "Quarto 1",
+        "tipo": "intimo",
+        "x": 6.2,
+        "y": 0,
+        "w": 2.3,
+        "h": 2.8
+      },
+      {
+        "nome": "Quarto 2",
+        "tipo": "intimo",
+        "x": 6.2,
+        "y": 2.8,
+        "w": 2.3,
+        "h": 2.8
+      }
+    ]
+  },
+  "fotosRemotas": true
+}

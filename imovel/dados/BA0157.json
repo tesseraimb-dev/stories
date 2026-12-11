@@ -1,0 +1,91 @@
+{
+  "codigo": "BA0157",
+  "origem": "https://www.tessera.imb.br/imovel/barracao-londrina-700-m/BA0157-TFZA",
+  "finalidade": [
+    "Venda",
+    "Locação"
+  ],
+  "tipo": "Barracão",
+  "titulo": "Barracão de 700 m² na Vila Ipiranga",
+  "tituloSite": "Barracão, 700 m² - venda por R$ 4.900.000 ou aluguel por R$ 26.000/mês - Vila Ipiranga - Londrina/PR",
+  "endereco": {
+    "bairro": "Vila Ipiranga",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-10-13",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 4900000,
+    "locacao": 26000,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 700,
+    "areaTotal": 800,
+    "unidade": "m²",
+    "rotuloArea": "Área útil",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 8,
+    "vagas": 12
+  },
+  "descricao": [
+    "BARRACÃO NOVO DE 700m2 DISPONÍVEL PARA VENDA OU LOCAÇÃO, PRÓXIMO ÀS AV. BANDEIRANTES E DUQUE DE CAXIAS",
+    [
+      "Pé direito alto",
+      "Mezanino",
+      "8 banheiros",
+      "2 copas",
+      "12 vagas de estacionamento",
+      "Portão eletrônico"
+    ],
+    "Há a possibilidade de divisão ao meio, oferecendo 2 salões com 350m2 cada por R$14.000,00!!"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income",
+      "Electric gate",
+      "Mezzanine",
+      "Breakfast nook"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2d30Yw-6igMw-RIRYGOnxTeg77E14i+82CH3IOTo+PX6t2iAPve57om+pyuOHOGtaRuadk6b1xyacZ0SAbbTYmGEHdDvDTQ-mryXZxCbHF0-jYLsUxpz2q+V52L-GIX1CX1V-zG9SmddK-6WFZlQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu05Q8sNyzDk-qckEcLu9jAm379ifufGfm1ys-YPftJjpy5P8Au3blaU114-vEW+UvJ5VdPojNVAkVsVbXSbkdKPcOkkBjmCG-xz6F4dmQ1Zq9QQsjxBV42Geb6WI-mAB2h-1O-KJhyiqQb39GWt1QPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2BL2dtl9Bwzn+ElTuODhA2-846wyNKLlxmw3Ijykpr86vuhTfzDx95m-Jz0Q1-wj5J3cYYdHVsgZaxiRC7QA4WaMWMJjiOD+ESUQKl8SVtJ9lECtjJ++mnmQam12lIS4wO5IPyEsA+wVqXHLkBOGrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuwJO3fg-6DM1s+EWVbH7nnWOgYuoy9qHvB6b-cPvtL7i3P3xRsrzwZgawLfQSQCwvPFjeuA2Y1xLTtdhdT-jVqmnJFtpoh6zmGv1a4ZPWlRn0iEWsgh2wkL8b8eorVUr3320Ba2GiHO9XfjdAgUZOLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

@@ -1,0 +1,187 @@
+{
+  "codigo": "AP0150",
+  "origem": "https://www.tessera.imb.br/imovel/apartamento-londrina-2-quartos-45-m/AP0150-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Apartamento",
+  "titulo": "Apartamento com 2 quartos no Condomínio Lagoa Dourada",
+  "tituloSite": "Apartamento à Venda | Condomínio Lagoa Dourada – Londrina/PR",
+  "endereco": {
+    "bairro": "Cidade Industrial II",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-07-01",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 275000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 45,
+    "areaTotal": null,
+    "unidade": "m²",
+    "rotuloArea": "Área privativa",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 2,
+    "suites": 0,
+    "banheiros": 1,
+    "vagas": 1
+  },
+  "descricao": [
+    "Apartamento à Venda | Condomínio Lagoa Dourada Londrina/PR",
+    "Destaques do imóvel:",
+    [
+      "Area total: 45m²",
+      "Móveis planejados em todos os ambientes",
+      "Guarda-roupas com espelhos do piso ao teto",
+      "Sanca de gesso",
+      "Bancadas em mármore São Gabriel",
+      "Banheiro com box de vidro e espelho instalado",
+      "Piso laminado",
+      "Ventiladores já instalados",
+      "Chuveiro instalado",
+      "Mesa de jantar com 4 cadeiras inclusa",
+      "Vista privilegiada para a piscina do condomínio e para a Academia Draco"
+    ],
+    "Localização estratégica:",
+    "Apenas 5 minutos do Centro de Londrina",
+    "Em frente à UTFPR",
+    "Fácil acesso às principais avenidas da cidade",
+    "Valor: R$ 275.000,00"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3dO3tswxjEMrc1FZZnnh3KhgJmmxe2W80Wh9r-ZloHZ3tL4a9vb9J8-867qHkecsJE6aocID2YiSOkrYRfpAYenOVtKphe9h2vPH5hqRG5+-xMXpxdbn2WbUKGcpw45g3GiIvmDkj7VCYe9IwV4FdtHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2k31Ys-1ws3qpMDduHgrDKdz4u25dq+q02O-oHM+q7l1fvhDeLk-5gczPL8H3KonYggSIMWFlx-Sdl+VAHOBJyOP1J2uBu2uxXnTKB5QGBE1CYbrBsB6niYerqS1HM2yQqFJ-CFtX+DTozXG0FnMLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2k7ifE2xiw1jf1Fa5a7vAKJ7omJooez6Uqr38jkufbK7u3BRuKAkLc02vbITmyqrq5vWe0eNkklPNFFeUyvY6mKB3VKqiieqE7OELREWUhx3QETwBVMnHKFYrT81E8hxgucMteFmzamULm7GV9BMLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2JVyOA2oy5iqfQacb+RsBan-52WzNzD9VSv+57rro7BypL6XZ6H7Y4xyL62CkWvuPV9R9IBbU1YN-ZQaC3JRbelMEJ6sWG7h3-UZKAaWTFK6AIcsE1x6ASjd4epqVIZwXy5FPX68C2wTYf+WARDQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxk5iPR+wDkFkMgjc4Tk5SrZhIu0osm89V7Lybb-u+Ph+JyveMzU2qol2IjaImmKspZYSN4BEBhEVdFRQkGwA97bBXVXmGS0+x+dcapFe1oO4T8qlj1Iyl+WQLiJ3lk52DGUUvDihwzdfY7UE3MHSbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 5",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtux1m4vheozcvmfoXfYHumjaF4ZmIotCEtkez2YPkuOr534bZYvjwxL4G9rTiDnSjhKR+ceInOkJyZ8JLWwf4U5yYGHVjvxSCgHvnfptMcjQNwx9qki5M-UCbeaez1kQLwTv7NdL0l3PSHJHiXGRyFNxHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 6",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0tf6t5-xCcflOgZDI+cnwaWzIvRvduU9wGNyb3VmemHiJzIApbc2LIGz-PPPwGh74h5bfALaWd-OfRoZAS7RaKnGXFUhguWh2fBVp9KQUQKhTZtvwt36nyed6H92mltxzihVc7ngzK+dJndGFlXKLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 7",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0E96oh1-yAvsuAeV76AhRvdwrK2zP3I6W2p3KyPn63jzvLvQvby1Nsk3ZOqLwKRso5oZswsPB0pfNNqah-YY4OfJ1RovROD+B72SqdcWmVKggEzuyZt6QCzUKS1618AxRCXAq73lSSeSJnPEXVXC8tHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 8",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2x29YNUwxk1ldsffpGUsSyg2brIxt646VWt57fLhJb1hc2hZe3M+KQf7+vfDn-zqaV1GecgBGZ3VuB7VSTVWpWnbWJSrzi7hUPMTpZ9fGwJ2FkOjU1TnWagR6qWqX4zhieUJujdujSFEZnXDHBHPLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 9",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": {
+    "nome": "Condomínio Lagoa Dourada"
+  },
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "planta": {
+    "ilustrativa": true,
+    "gerada": true,
+    "peDireito": 2.7,
+    "comodos": [
+      {
+        "nome": "Estar e jantar",
+        "tipo": "social",
+        "x": 0,
+        "y": 0,
+        "w": 5.2,
+        "h": 3.1
+      },
+      {
+        "nome": "Cozinha",
+        "tipo": "servico",
+        "x": 0,
+        "y": 3.1,
+        "w": 5.2,
+        "h": 1.3
+      },
+      {
+        "nome": "Área de serviço",
+        "tipo": "servico",
+        "x": 0,
+        "y": 4.5,
+        "w": 2.9,
+        "h": 1.1
+      },
+      {
+        "nome": "Banho social",
+        "tipo": "banho",
+        "x": 2.9,
+        "y": 4.5,
+        "w": 2.3,
+        "h": 1.1
+      },
+      {
+        "nome": "Circulação",
+        "tipo": "circulacao",
+        "x": 5.2,
+        "y": 0,
+        "w": 0.9,
+        "h": 5.6
+      },
+      {
+        "nome": "Quarto 1",
+        "tipo": "intimo",
+        "x": 6.2,
+        "y": 0,
+        "w": 2.3,
+        "h": 2.8
+      },
+      {
+        "nome": "Quarto 2",
+        "tipo": "intimo",
+        "x": 6.2,
+        "y": 2.8,
+        "w": 2.3,
+        "h": 2.8
+      }
+    ]
+  },
+  "fotosRemotas": true
+}

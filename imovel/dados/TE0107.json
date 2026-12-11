@@ -1,0 +1,93 @@
+{
+  "codigo": "TE0107",
+  "origem": "https://www.tessera.imb.br/imovel/terreno-londrina-5-000-m/TE0107-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Terreno",
+  "titulo": "Terreno de 5.000 m² no Nova",
+  "tituloSite": "Terreno de 5.000 m² Nova - Londrina, à venda por R$ 4.200.000",
+  "endereco": {
+    "bairro": "Nova",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-08-17",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 4200000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 5000,
+    "unidade": "m²",
+    "rotuloArea": "Área do terreno",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "TERRENO COMERCIAL À VENDA LOCALIZAÇÃO ESTRATÉGICA PRÓXIMO A AVENIDA BRASÍLIA",
+    "Excelente oportunidade para investidores e empresas que buscam visibilidade e alto potencial de valorização.",
+    "Localização privilegiada terreno situado próximo a Avenida Brasília, importante via que liga Londrina a outras cidades da região, com fácil acesso e grande fluxo diário de veículos.",
+    [
+      "Área total: 5.000 m²",
+      "Ótima visibilidade comercial ideal para empreendimentos que necessitam de destaque e forte exposição.",
+      "Perfil comercial perfeito para instalação de galpões, centros logísticos, concessionárias, atacadistas, indústrias leves, entre outros."
+    ],
+    "Imóvel estratégico para quem busca posicionamento consolidado, praticidade logística e excelente potencial de retorno."
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1Y789Ri-kcTzcMyWZ+jtTWZ9KyO+oymoEOZ6bDOmZHp4t+lDeXiyd0EioriGwallqJYYNoaKkl6fe9iSD-nBIiyP1p+gyDShFrtcqRCbV0K0B07glJ9lHaAQZ6sql9s1j2vIeqBuzKeRrD6JWUGNOtHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3pu-d5v6Eswr+1cZJO85TeF-Iq6ytubqm+75bT2npTXxd3jV-D+05gHzP-jKFqnufQ1ZswGGWp-TudfeEO3At7aEHsUmGC7nWD8eOF6e1dexDNjyS967lSiGK+Wx1M-5SyJDc-ds2uUSLjCHnd1QPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu19+2dA++k8jnMoJeYfvuRWg5pmQ-JLEsVvLx5fOpa+Az-jTeZj3xIEe7InIDmOV77NAFsMWGFh6aLUnXyvLW5mDFnR7uhmg9njfdoF+RTZW2D9quS1x4F2jRIiFwEcOw36bAcPesBetVZ-ZWURTQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuwJo1Y9K9D4fqugad+Hhgwmp8Y+P7PG9pxqnx5+HsY7A2fvPcJzm85A+0Kr5C1yts4FIeNx6M0UpfbUjFTPBXoqxBXVphzq+iGrJSJZHTjpk9QIjsTlBmmXnZ6Wd6m4VwnyHBq3Hmwm0dKPXXUQBFrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3d6yot02REOr5c2AZqlnQCczoGeyue2rk6k9sjc5bGA+5P4Rp3Twtwu+ordNWGOhJdOQIAbNHhdXsJ+aUXtBoq6GGpAnTOHgXvsaKIaajt11AI7oDJz7WvkfaWnpmMg4R7+KdT-8wWBfoy3IVx1CrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 5",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0F564515kZviMQVYISemnfZwrXOu-iE8WbMpqzR4u-K2fTcAevxl6Ex3fGrPWWV7Ih-S9UBPXFHOLJGaj74daO6LnsBsjaDtl7nc55tUnFf9Rkuvk9M5mCeVp+IyUUQ3TGhAsPWhmuUav7qPH9HJLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 6",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

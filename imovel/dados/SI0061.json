@@ -1,0 +1,74 @@
+{
+  "codigo": "SI0061",
+  "origem": "https://www.tessera.imb.br/imovel/sitio-ibipora-33-hectares/SI0061-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Sítio",
+  "titulo": "Sítio de 32,9 m² no Bairro Rural",
+  "tituloSite": "ÁREA RURAL À VENDA – IBIPORÃ/PR",
+  "endereco": {
+    "bairro": "Bairro Rural",
+    "cidade": "Ibiporã",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-07-31",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 7000000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 32.9,
+    "unidade": "m²",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "ÁREA RURAL À VENDA IBIPORÃ/PR",
+    "Excelente oportunidade de investimento em uma área estratégica no município de Ibiporã/PR.",
+    "Destaques do imóvel:",
+    "Área total de 329.089,40 m² (32,90 hectares);",
+    "Localização na Gleba Engenho de Ferro;",
+    "Município de Ibiporã/PR;",
+    "Excelente potencial de valorização e investimento;",
+    "Ideal para projetos rurais, empresariais ou futuros empreendimentos, conforme a legislação vigente."
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2VZidtTxiYAjfUceqC54wmXhoC6-MWEq3nMoI-c5pGD6sjEDZrG95kBz5nsDEOJ7-Z1Ru43E0tYQbh6bDfPf4OjED13hBuQtEqIFrdMcjt-jjYwiy9sgXDgdK+nyxsJxXmZD+qBq2vTfJzdKkFQD+xHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2hf8c5cvU0-kZUGboHjpBa+0JXExf2Bk2LN8omPlrnJzuzDd97l078N2q+pV06LmLxeV-E-A2F0ZPMjThXjQIOwZkR9iAuKhkDAQL90TDRJ41E4s0lBwmmrTMeL+HppxzqEOtPErnC8FvDFNlhBRbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

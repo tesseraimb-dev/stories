@@ -1,0 +1,486 @@
+{
+ "Centro|Ibiporã|PR": {
+  "sobre": "Centro, em Ibiporã/PR. Num raio de 1,5 km há 9 escolas, 29 farmácias e clínicas, 17 mercados e padarias e 21 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.26916,
+   "lng": -51.04788,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "CEEBJA Engenheiro Francisco Gutierrez Beltrão",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.2,
+    "ang": -0.65
+   },
+   {
+    "nome": "Centro Tecnológico do Trabalhador",
+    "categoria": "Faculdade",
+    "tipo": "educacao",
+    "km": 0.2,
+    "ang": 1.1
+   },
+   {
+    "nome": "Colégio Estadual Olavo Bilac",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.6,
+    "ang": -3.08
+   },
+   {
+    "nome": "Farmacias DrogaMais",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.1,
+    "ang": -2.45
+   },
+   {
+    "nome": "Farmácia Popular",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.1,
+    "ang": 2.32
+   },
+   {
+    "nome": "Drgarias - Ultra Popular",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.1,
+    "ang": 2.67
+   },
+   {
+    "nome": "Shopping Terra Bonita",
+    "categoria": "Shopping",
+    "tipo": "compras",
+    "km": 0.1,
+    "ang": 2.77
+   },
+   {
+    "nome": "In Natura Produtos Naturais",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.2,
+    "ang": -1.42
+   },
+   {
+    "nome": "Bakoffe Padaria e Cafeteria",
+    "categoria": "Padaria",
+    "tipo": "compras",
+    "km": 0.3,
+    "ang": -2.76
+   },
+   {
+    "nome": "Praça Pio XII",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.1,
+    "ang": -1.24
+   },
+   {
+    "nome": "Praça Diogo Moya Garcia",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.2,
+    "ang": 2.53
+   },
+   {
+    "nome": "Rafa's Pastelaria e Restaurante",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 0.3,
+    "ang": -0.1
+   },
+   {
+    "nome": "Caixa Econômica Federal",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.1,
+    "ang": 2.29
+   },
+   {
+    "nome": "Itaú",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.2,
+    "ang": -0.04
+   },
+   {
+    "nome": "Sicredi",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.2,
+    "ang": 2.63
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 0.1,
+    "ang": 0.03
+   }
+  ]
+ },
+ "Centro|Londrina|PR": {
+  "sobre": "Centro, em Londrina/PR. Num raio de 1,5 km há 16 escolas, 22 farmácias e clínicas, 17 mercados e padarias e 27 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.31387,
+   "lng": -51.16208,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "Sesc Londrina",
+    "categoria": "Universidade",
+    "tipo": "educacao",
+    "km": 0.8,
+    "ang": -1.97
+   },
+   {
+    "nome": "Senac",
+    "categoria": "Faculdade",
+    "tipo": "educacao",
+    "km": 0.8,
+    "ang": 1.32
+   },
+   {
+    "nome": "UNIFIL - Centro Universitário Filadélfia",
+    "categoria": "Universidade",
+    "tipo": "educacao",
+    "km": 0.9,
+    "ang": 2.61
+   },
+   {
+    "nome": "Panvel",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.4,
+    "ang": 2.41
+   },
+   {
+    "nome": "Droga Raia",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.4,
+    "ang": 3.1
+   },
+   {
+    "nome": "Vale Verde",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.4,
+    "ang": -1.9
+   },
+   {
+    "nome": "Pão Puro",
+    "categoria": "Padaria",
+    "tipo": "compras",
+    "km": 0.3,
+    "ang": 2.4
+   },
+   {
+    "nome": "Empório Santo Pão",
+    "categoria": "Padaria",
+    "tipo": "compras",
+    "km": 0.3,
+    "ang": 1.01
+   },
+   {
+    "nome": "Pátio San Miguel",
+    "categoria": "Padaria",
+    "tipo": "compras",
+    "km": 0.5,
+    "ang": 2.45
+   },
+   {
+    "nome": "Body by Brazil",
+    "categoria": "Centro esportivo",
+    "tipo": "lazer",
+    "km": 0.1,
+    "ang": 1.9
+   },
+   {
+    "nome": "Bar",
+    "categoria": "Café",
+    "tipo": "lazer",
+    "km": 0.2,
+    "ang": -2.85
+   },
+   {
+    "nome": "Charcoal Steakhouse",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 0.3,
+    "ang": 3
+   },
+   {
+    "nome": "Shell",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 0.1,
+    "ang": -0.76
+   },
+   {
+    "nome": "China Construction Bank",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.4,
+    "ang": 3.01
+   },
+   {
+    "nome": "Caixa Econômica Federal",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.4,
+    "ang": -1.89
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 0.5,
+    "ang": -0.42
+   }
+  ]
+ },
+ "Jardim Cinquentenário|Ibiporã|PR": {
+  "sobre": "Jardim Cinquentenário, em Ibiporã/PR. Num raio de 1,5 km há 5 escolas, 6 farmácias e clínicas, 6 mercados e padarias e 6 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.25372,
+   "lng": -51.05314,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "Colégio Estadual Teothônio Brandão Vilela",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.5,
+    "ang": 0.83
+   },
+   {
+    "nome": "Escola Municipal Professora Maria Inês Rodrigues de Mello",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.5,
+    "ang": 0.94
+   },
+   {
+    "nome": "Complexo Educacional Municipal Professora Vera Lúcia Pansardi Casagrande",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.8,
+    "ang": 2.54
+   },
+   {
+    "nome": "Unidade Basica de Saúde Doutor Antonio Carlos Gomes",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 0.8,
+    "ang": 2.55
+   },
+   {
+    "nome": "UPA 24 horas",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 1.1,
+    "ang": 2.01
+   },
+   {
+    "nome": "Farmácia Drogamais",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 1.2,
+    "ang": 1.38
+   },
+   {
+    "nome": "Chaves Atacarejo",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.4,
+    "ang": 0.91
+   },
+   {
+    "nome": "Panificadora Suprema",
+    "categoria": "Padaria",
+    "tipo": "compras",
+    "km": 0.4,
+    "ang": 0.86
+   },
+   {
+    "nome": "Almeida Supermercados",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 1.1,
+    "ang": 1.38
+   },
+   {
+    "nome": "Praça Jardim Cinquentenário",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.1,
+    "ang": -1.78
+   },
+   {
+    "nome": "Praça Jardim Canaã",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.3,
+    "ang": -0.68
+   },
+   {
+    "nome": "Ginásio Municipal Gnnan",
+    "categoria": "Centro esportivo",
+    "tipo": "lazer",
+    "km": 0.5,
+    "ang": 0.9
+   },
+   {
+    "nome": "Auto Posto San Domingo",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 1.2,
+    "ang": 1.35
+   },
+   {
+    "nome": "Auto Posto Souza Naves",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 1.4,
+    "ang": 1.68
+   },
+   {
+    "nome": "Sicredi",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 1.8,
+    "ang": 1.37
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 0.3,
+    "ang": 0.46
+   }
+  ]
+ },
+ "Leonor|Londrina|PR": {
+  "sobre": "Leonor, em Londrina/PR. Num raio de 1,5 km há 11 escolas, 7 farmácias e clínicas, 6 mercados e padarias e 8 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.28733,
+   "lng": -51.19776,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "Escola Municipal Leonor Maestri de HELD",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.2,
+    "ang": 2.52
+   },
+   {
+    "nome": "Escola Municipal Professora Mari Carrera Bueno",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.4,
+    "ang": -0.51
+   },
+   {
+    "nome": "Colégio Estadual Cívico-Militar Tsuru Oguido",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.4,
+    "ang": -2.66
+   },
+   {
+    "nome": "Pronto Atendimento Leonor",
+    "categoria": "Hospital",
+    "tipo": "saude",
+    "km": 0.4,
+    "ang": 1.91
+   },
+   {
+    "nome": "Unidade Básica de Saúde Doutor Edgard Bezerra Valente",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 0.5,
+    "ang": -1.1
+   },
+   {
+    "nome": "Unidade Básica de Saúde Municipal Herbert de Souza - Betinho",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 0.6,
+    "ang": 2.83
+   },
+   {
+    "nome": "Supermercado Santarém",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.3,
+    "ang": 2.74
+   },
+   {
+    "nome": "Supermercado Super Golff",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.3,
+    "ang": -1.6
+   },
+   {
+    "nome": "Tonhão Max Supermercados",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.5,
+    "ang": -2.19
+   },
+   {
+    "nome": "Praça Ulisses Xavier da Silva",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.6,
+    "ang": 0
+   },
+   {
+    "nome": "Praça do CÈU",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.6,
+    "ang": 2.76
+   },
+   {
+    "nome": "KINO Restaurante",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 0.8,
+    "ang": -0.63
+   },
+   {
+    "nome": "Petrofive",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 0.8,
+    "ang": 1.81
+   },
+   {
+    "nome": "Posto Herrera",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 1.1,
+    "ang": 1.7
+   },
+   {
+    "nome": "Auto Posto Santiago",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 1.1,
+    "ang": -0.44
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 1.6,
+    "ang": -1.08
+   }
+  ]
+ }
+}

@@ -4,7 +4,25 @@ Página única que mostra um imóvel pelo código:
 `https://tesseraimb-dev.github.io/stories/imovel/?codigo=CA0183`
 (e `&finalidade=locacao` para abrir direto na aba de locação).
 
-## Publicar um imóvel novo
+## Todos os imóveis do site, automático
+
+A ação **Sincronizar imóveis** roda todo dia às 04:30 (antes da publicação das 05:40) e
+copia todos os imóveis publicados no site da Téssera para `dados/`. Assim, **qualquer código
+do site funciona na página**, sem passo manual. Também pode ser rodada à mão
+(Actions → Sincronizar imóveis → Run workflow), e aí republica o site em seguida.
+
+- As fotos são exibidas direto do site da Téssera (já têm o emblema no centro; a página
+  acrescenta o código no canto).
+- A região é calculada por bairro e guardada em `importar/cache-regiao.json`; bairros novos
+  entram aos poucos (até 100 por dia).
+- Imóvel que sai do site some da página no dia seguinte.
+- Imóveis importados um a um (abaixo) não são sobrescritos: só valores e disponibilidade são atualizados.
+
+Script: `importar/sincronizar.mjs`.
+
+## Caprichar um imóvel (importação completa)
+
+Para fotos baixadas com a marca gravada no arquivo e separadas por ambiente:
 
 1. No GitHub, aba **Actions** → **Importar imóvel** → **Run workflow**.
 2. Digite o código (ou vários, separados por espaço) e confirme.

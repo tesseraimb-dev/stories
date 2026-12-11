@@ -69,6 +69,7 @@ async function carregar() {
 /* ---------- página ---------- */
 function render(d) {
   marcaGravada = !!d.fotosComMarca;
+  fotosDoSite = !!d.fotosRemotas;
   const v = d.valores, m = d.medidas, c = d.condominio || {}, end = d.endereco, cor = CORRETOR;
   const grupos = agrupar(d.fotos);
   const fins = [v.venda && 'venda', v.locacao && 'locacao'].filter(Boolean);
@@ -99,6 +100,7 @@ function render(d) {
 
   $('#app').innerHTML = `
   ${d.exemplo ? '<div class="exemplo">Dados e fotos de exemplo, para aprovação do layout</div>' : ''}
+  ${d.indisponivel ? '<div class="exemplo">Este imóvel saiu do site da Téssera e pode não estar mais disponível. Fale com o corretor.</div>' : ''}
   <section class="capa">
     <div class="capa-txt">
       <span class="sobre">${fins.length ? fins.map(f => f === 'venda' ? 'Venda' : 'Locação').join(' · ') : 'Sob consulta'}</span>
@@ -346,13 +348,15 @@ function metragemHTML(d, rArea, rTotal) {
 
 const metades = arr => { const k = Math.ceil(arr.length / 2); return [arr.slice(0, k), arr.slice(k)]; };
 
-let marcaGravada = false;
+let marcaGravada = false, fotosDoSite = false;
 function fotoBtn(f, i, cod, mais = 0) {
   return `<button class="foto" data-foto="${i}" aria-label="Abrir foto: ${esc(f.legenda)}">
     <img src="${esc(f.src)}" alt="${esc(f.legenda)}" loading="${i < 3 ? 'eager' : 'lazy'}" draggable="false">
-    ${marcaDagua(cod)}${mais ? `<span class="mais">+${mais} fotos</span>` : ''}</button>`;
+    ${marcaDagua(cod)}${mais ? `<span class="mais">+${plural(mais, 'foto', 'fotos')}</span>` : ''}</button>`;
 }
-const marcaDagua = cod => marcaGravada ? '' : `<span class="marca"><img src="assets/marca-branca.png" alt=""><span>Téssera · Cód. ${esc(cod)}</span></span>`;
+// fotos do site já têm o emblema da Téssera no centro: só acrescenta o código no canto
+const marcaDagua = cod => marcaGravada ? '' : fotosDoSite ? `<span class="marca"><span>Téssera · Cód. ${esc(cod)}</span></span>`
+  : `<span class="marca"><img src="assets/marca-branca.png" alt=""><span>Téssera · Cód. ${esc(cod)}</span></span>`;
 const tempo = km => km <= 1.5 ? `${Math.max(1, Math.round(km / 5 * 60))} min a pé` : `${Math.max(2, Math.round(km / 30 * 60))} min de carro`;
 
 /* ---------- região ---------- */
@@ -457,6 +461,11 @@ function iniciarPlanta(p) {
   if (!window.THREE) $('[data-vista="3d"]').hidden = true;
   abrir();
 }
+
+document.addEventListener('error', e => {
+  const img = e.target;
+  if (img.tagName === 'IMG' && img.closest('.foto')) img.closest('.foto').hidden = true;
+}, true);
 
 carregar();
 }

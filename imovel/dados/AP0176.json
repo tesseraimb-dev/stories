@@ -1,0 +1,265 @@
+{
+  "codigo": "AP0176",
+  "origem": "https://www.tessera.imb.br/imovel/apartamento-londrina-3-quartos-134-m/AP0176-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Apartamento",
+  "titulo": "Apartamento com 3 suítes no Palhano 1",
+  "tituloSite": "Apartamento de 134 m² Palhano 1 - Londrina, à venda por R$ 1.750.000",
+  "endereco": {
+    "bairro": "Palhano 1",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-09-14",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 1750000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 134,
+    "areaTotal": 231,
+    "unidade": "m²",
+    "rotuloArea": "Área privativa",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 3,
+    "suites": 3,
+    "banheiros": 4,
+    "vagas": 0
+  },
+  "descricao": [
+    "Como um poema que se constrói em camadas, o Haikai, pré-lançamento da Plaenge, se revela na harmonia silenciosa entre diferentes assinaturas.",
+    "Localizados na Gleba Palhano, o empreendimento reúne o paisagismo por Alex Hanazaki, arquitetura do Studio Ronaldo Rezende, iluminação do LD Studio e interiores da LW Design, que juntos assinam um projeto cheio de nuances.",
+    "Ao entrar no Haikai, o clima muda.",
+    "A luz é mais baixa e a sombra aparece.",
+    "O Haikai contará com apartamentos de 133 e 147 metros quadrados e não te impressiona pelos excessos, pelo contrário: ele te surpreende no refinamento!"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1pu1NRCowgFlu0gXYO3onmnhb7FvYi8vnys38jojfbe4pLGdtmD2tED7PbxOWGjtK5CRNIqEX52YbJ-b0DVc46xB1x4-mSQ-332fb0feFAF+ycUzBoB+n2aQ6mh7wUh0nu4F+-VsgqlT7ncRAEBS-5HR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxxf2f5s7xQGzZQFYKe0gwXe6aa0-ca29kWZ3JP2oa7f2e6mYd-Ey90S8q-NA3-8jaI9SNZ6NUJcePAgbAfXUbanJyNeoj+tix3qUbJdTmVTgBwXvhUP1VaVQZOcrV1h3Bb5McPc9n+TfaG-JE5CErMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1dJzsBDySsszsoLYaDjvBeA7LrP2deSrGWq6pz8sIHmxe32Rpb+wZA13ayqS0engaJFfeB9OWdIZ+14fx37ftfZOyRAsSbdl2zjbb1DQHN-hhAzuUkBnFKOT6Gdz0IHyXmDCNTfkRK9cLHlCGVDQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0lj1dN3wQcMnOk7RLqVsxSY4dqLze3csU6HwJL1uKH795KkZteD9toEiLTYDW6tl5dfe4A3FhFZVtlVXzPxAaGjLCR-+RLRomzSFLxGRjoJ1i0gixJzlUWyf8CRp1RuwQajEcLUlA6gQZ66J3NbSfdHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu209yNsx+R4Pr+EHbea0l3Ca472yyeaG-UeRvZbLnr3V2ejPWsLPx9An6InzCgGPt4JOXuQ9KBFba9hzQxKwY7mHLWkNpTK1vEXKbqMcc2Be-CMTmRtKm1KlRJvw7VU02iz+B-Loqg2McPu4C05gOLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 5",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3pEju901DsEv8Yla6GGjA6Y15zNwP2okgG3+J7Ro4zK19ylRuTS76Atj-f1TEf9mos+GMYXCn94XeBdWDXvYIGDAkZhujmnpx3JVLdIUntR2gwXzh1K7kujeKex5QRo4XH4COHTuzzQEqq9J3NsDrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 6",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu25+-Ilo4Boz18c1bbGepRa2xpq669rEvVqGpcjVlbH418rYAtiFjdwOzITdPnjzibded4QFF1wjO9d0TkOwW9+wPSZeuzTTv0nATrRIGE98wSUZmwoI9GqyebiC-HwKhjCJGaj5hXS1YZzLP2NAPLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 7",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2ZV9slOyRInie1IU4+DrBm38YTLuNbIkEOy04nkh4+e8OzTc5fV0q9j17bUFAK0npl3duJiEGdFRNt1WxXuZ9m3PilL+B-VrGvOfbAWWkVi0wsQjBtvwUXjfpGF3QFtnh2XCu-ZoHejaK-fIW1nNLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 8",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxs26f1lxA4Bzo8FU+aAiyWh97W57trHt32H3JnSs+jgjtn+ZcqP9oM5+4v9I173t4RCTfYXHmJCbchLZSbqUratECFquj2IggD0ReUbBnhUglo+skYNx3zgXriC3X1ggHH1KsvFiWuQEP26IA13LLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 9",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1d-8fx82SoSy-Eidb2DgROp9aqPt965oEu98ZXosZn3-P-nBu3h69AP0qrDNFmKn55cTPUWPl9+W-dISjfgYKeBYT11pz+s-VnOUIJffXB+jzgCnVJg1EboZ6aD0Gc6ggK5V93UkimybqO+EXxlQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 10",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxpu78pCuCYjo8o4WeW6jHPe0L626JKSsWGqxMOHkpDcz+nnUvWH46AZ8o-XAmS8jIlqRs52OHxwQrZGfSzyb9udI0EU+D29o378QOpYYzd3z1ovr0xB30WYfIaPy3Ie+wO+VuzlqBGTT7DRO3x6DrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 11",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu009-Pll2E0ereUaR4ezhgSC24OG6NShj36SvcjVnLPd5NH-ZdWE6II2yfXITgHxkvJvHvYdC3wjS-YhQhXPTp+sYiNWhDqWpVzNQOBeWzBx5w5qkD5T63+LfZW97nAA4QKuNMnJuBmsXa3nHEFhKLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 12",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuwI-wPwr6TEEicwhfKaM7SS30LqMzNCr9RnG37TOmKj1zNGiBJn95aYn8KTWEXuIl6RoXOB7IXl5S9MlZQTJbpumMHNDjzTcoW-MTIVLamkNjjwAtxN02mCgYrWw8l0B9SGIGeqH8HSlHPHHLwF1QPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 13",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu188ztEzzQcvvvBIZr6xpHGc352+wd2egkmY1LDwv5SFzMTGXOvg+Itg8+vJTEeImINiGdU2A19WReQrV0b2T966O2EO+R69rW-ifpYfH3hTwEQ5tT5zyHuCWbzy3mwv9R+vNOvllgGVS-neCGtgRbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 14",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2c77NVu1jYHidtHDL+3rgLXhqDM3timj1Sfx6z7prDG8sbWdZrYy7AhzYrTL3iimaxHTdoOE2pdZ9RWVDDnY4KSF3t1hWKPkWzLErVCE0NP3R13siZ1yX+lQ6+L8XgZ2nusLaj0r3TRdL+9KHB-ErMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 15",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0lJ1M426wU0lcwTduO6ujuG5Jes3u7EtBnM94PzmJ2L+ue6fN347YEOz7TsQ3L2uJNeTfgnakxWQ+dKZ0K2DoylMSZp-SWHoxnLYJAZWTp40yAWlRFKz1bgGJmL+n065Xu-UuPTjC6HXfvmEGJMPLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 16",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2Rb7shy+QocgvgrfqOVuAiigqzN+I2rsU2J37SKoYKF9cLAf9eH2N168PTQMl+mgZNYTd17MV4lV-FdWg3uYKWNFVpupBDX41vKc7dNW2YP5Q84mzd1w2K3e5mO3gUO3QK8FeLWlzCOF-HLEQB2RbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 17",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxtOyolQ-Ekgk+ozZuDunHPZwKK3xOeb92SYpJzE4pSB-vLOR9jS968cz4ThKlONsoxgXPkhbwVSa9RwTyDOYoufDmZmrRvdqGD6aKIYZkZf0VsjrT5t-kq8WJ2IqlcB0AWaPOuEoTKpFfvZPQFQHrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 18",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0Vk1olIzzUcvcomWoS9kwzfg56Wwd7CtX+UyZfKpq7q1P3VfcGF9rkm84XfPFGcsKFhYPwVKEInbMhcRRO1Z9qYPmVT-A6crED9TZVKaVQLzSU9rxhnz3HoW7+Xr38M1324M8uAlyueaaW7P2ZsGrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 19",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3lbipdT-T0JossJQZ+njTO75Iyl-c6CpxmupqTr5ZzhiczTdeT7yp5ky5fTHAWdlIBFHNl-KWA8X89IejzDDpbcJSR6mwuViFX6TeNXXG5f0iEOry4KzkCbXIGRrQ4u6gCdAK7juwypcYb6AmZFTMdHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 20",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0Vcld92xjAPregyQ7L7vzS1houezYeV-UuSysnp4YT8x+jAUeOD8Ic5jPXDDXz3mrBnQuYcF3lBOPl9bgCwUIG+LnFQnxquiG7wUKp2bHVQxS0yiE1cnQSGZ6OT9G8V3BypIqPJmhayapDMPlJrCrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 21",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuwJV8vFi3DkBmdUHbZOA5B6s3562w9WQi3-T4K2HhIOex+X7evrAlYo+5pKoI0aln4NGa9skCHp2PtUnfiXYUZWNFkVXpjWQiBTWE4VJHF1F4jMorkh61nKYUaiP8EUA4wuUNu+ChTCcabrZNlpTQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 22",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "planta": {
+    "ilustrativa": true,
+    "gerada": true,
+    "peDireito": 2.7,
+    "comodos": [
+      {
+        "nome": "Estar e jantar",
+        "tipo": "social",
+        "x": 0,
+        "y": 0,
+        "w": 5.9,
+        "h": 5.6
+      },
+      {
+        "nome": "Cozinha",
+        "tipo": "servico",
+        "x": 0,
+        "y": 5.6,
+        "w": 5.9,
+        "h": 2.4
+      },
+      {
+        "nome": "Área de serviço",
+        "tipo": "servico",
+        "x": 0,
+        "y": 8,
+        "w": 3.9,
+        "h": 1.6
+      },
+      {
+        "nome": "Lavabo",
+        "tipo": "banho",
+        "x": 3.9,
+        "y": 8,
+        "w": 2,
+        "h": 1.6
+      },
+      {
+        "nome": "Circulação",
+        "tipo": "circulacao",
+        "x": 5.9,
+        "y": 0,
+        "w": 0.8,
+        "h": 9.6
+      },
+      {
+        "nome": "Suíte master",
+        "tipo": "intimo",
+        "x": 6.7,
+        "y": 0,
+        "w": 5.2,
+        "h": 3.9
+      },
+      {
+        "nome": "Banho master",
+        "tipo": "banho",
+        "x": 11.9,
+        "y": 0,
+        "w": 1.8,
+        "h": 3.9
+      },
+      {
+        "nome": "Suíte 2",
+        "tipo": "intimo",
+        "x": 6.7,
+        "y": 3.9,
+        "w": 5.3,
+        "h": 2.9
+      },
+      {
+        "nome": "Banho 2",
+        "tipo": "banho",
+        "x": 12,
+        "y": 3.9,
+        "w": 1.8,
+        "h": 2.9
+      },
+      {
+        "nome": "Suíte 3",
+        "tipo": "intimo",
+        "x": 6.7,
+        "y": 6.7,
+        "w": 5.3,
+        "h": 2.9
+      },
+      {
+        "nome": "Banho 3",
+        "tipo": "banho",
+        "x": 12,
+        "y": 6.7,
+        "w": 1.8,
+        "h": 2.9
+      }
+    ]
+  },
+  "fotosRemotas": true
+}

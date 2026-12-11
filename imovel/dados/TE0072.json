@@ -1,0 +1,79 @@
+{
+  "codigo": "TE0072",
+  "origem": "https://www.tessera.imb.br/imovel/terreno-faxinal-3-hectares/TE0072-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Terreno",
+  "titulo": "Terreno de 2,97 m² no Bairro Rural",
+  "tituloSite": "Terreno à venda, 2,97 hectares por R$ 1.500.000 - Rural - Faxinal/PR",
+  "endereco": {
+    "bairro": "Bairro Rural",
+    "cidade": "Faxinal",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2024-07-12",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 1500000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 2.97,
+    "unidade": "m²",
+    "rotuloArea": "Área do terreno",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Oportunidade de Ouro no Coração de Faxinal, PR!*",
+    "Está buscando um local estratégico para investir? Apresentamos a solução perfeita para você. Descubra uma área rural dentro da cidade de Faxinal, classificada como zona industrial pelo plano diretor municipal.",
+    "Uma oportunidade rara para investidores visionários que desejam construir barracões industriais, loteamentos residenciais, supermercados, silos, hotel ou lojas.",
+    "### Por Que Investir em Faxinal?",
+    "Faxinal, uma charmosa cidade paranaense com cerca de 16 mil habitantes, é conhecida por suas mais de 100 cachoeiras e belas espécimes de fauna e flora, tornando-a ideal para esporte e lazer. Esta propriedade oferece o melhor de dois mundos: a tranquilidade rural e a conveniência urbana.",
+    [
+      "Localização Privilegiada*: Situada dentro da cidade, com acesso direto à principal rodovia, garantindo fácil escoamento de produtos e acesso a fornecedores."
+    ],
+    "Rede de energia e telecomunicações prontas para uso, facilitando o desenvolvimento de empreendimentos.",
+    "Potencial de crescimento e valorização garantidos, assegurando um retorno sólido sobre seu investimento.",
+    "Ambiente Ideal para Negócios, combinando a tranquilidade da vida rural com as vantagens de estar dentro da cidade.",
+    "Oportunidades de Expansão**: Espaço perfeito para diversos tipos de empreendimentos, desde industriais até comerciais e residenciais.",
+    "### Não Perca Tempo!"
+  ],
+  "avisoDescricao": "Entre em contato conosco hoje mesmo para mais informações e para agendar uma visita. Aproveite esta chance de ouro para investir em um local que combina natureza exuberante com oportunidades de crescimento empresarial.",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0o8z-k0zCAxnMoSZ76FkCKh9a6wwNW5nGut2rT-75ba6+Dufc7m4p8ljJCjM3mlmIFESOcbLUMjN7EkZ0P0TaO6EV19jwCSmGTcbqB+GWRNhDBsgSdu-Hu+apu2yAIS9XuCLtf7hAWiRorXHgZDQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0RJ1v1Sw0gQjfQ2TbynrAKMh5+0woiUr3+7wZXHpL6L6Z3ReeTDkr9l0b6rCHK8t-Y8X9N+CGVEV+1kWhDGXJ+fBF5AnCCm-HfRbbVxZ2VW3ioWlU12znyzeLOF20EfxAOIFevFmA2BZf7pEABTQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

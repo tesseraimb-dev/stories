@@ -1,0 +1,103 @@
+{
+  "codigo": "BA0076",
+  "origem": "https://www.tessera.imb.br/imovel/barracao-londrina-240-m/BA0076-TFZA",
+  "finalidade": [
+    "Locação"
+  ],
+  "tipo": "Barracão",
+  "titulo": "Barracão de 240 m² no Nossa Senhora de Lourdes",
+  "tituloSite": "Barracão para alugar, 240 m² por R$ 3.800,00/mês - Nossa Senhora de Lourdes - Londrina/PR",
+  "endereco": {
+    "bairro": "Nossa Senhora de Lourdes",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2024-10-03",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": null,
+    "locacao": 3800,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 240,
+    "areaTotal": 260,
+    "unidade": "m²",
+    "rotuloArea": "Área útil",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 2,
+    "vagas": 2
+  },
+  "descricao": [
+    "Imóvel Comercial para Locação em Londrina-PR",
+    "Características do imóvel:",
+    [
+      "Área construída: 240 m²",
+      "Área do terreno: 260 m²",
+      "Salão amplo com 220 m²",
+      "Banheiro e cozinha/copa",
+      "2 vagas de garagem em frente ao estabelecimento, garantindo conveniência para clientes e funcionários",
+      "Local com excelente potencial para diversos ramos de atuação, com boa visibilidade e fácil acesso as principais vias da região",
+      "Já utilizado como salão de festas infantis, escola de artes marciais, mercado e distribuidora de ração."
+    ]
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Sewer",
+      "Water",
+      "Electric energy",
+      "Breakfast nook",
+      "Cozinha",
+      "Halfbath"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtux1s+4pn7S4jguxEe-qR5jTf+t2zv-eUiGXH-qrusZbnyOj1evnU8NFii4D1E1uSvpBnZNYQI1B9WqxjWAfhU5mqMSZxhT2LuHvnX6BMUnhn1FtqoRl3nWe9QrGn0GZv4Q2rWt7VrBTVdoTlHlpxO9tHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1hQ8ohDyz0bnOgnZ6+MsQ2uhpSZ-PeuoRSc4Yz4+oj32ZPuZdrcmaFh7r+2FUeDqa9KGoMsaBhrVbNQXyX3Zbe-Ylh4mGWIvxXrVZhFaTte9g4vkjZezVK0eaSS23858A6aVNH8pzGJF-H2BnVXHrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxl80Y5+vSU6k8gdXeSFkQnWxqqsotO1lX6V5Kvnlb3h4vzlV570zbA215-ILQf27IxGY9piLUdIN7JQXy3xW4TYGCdLjz+en2nBdJ5dHm58wQ4SgjNcyWW5T8X2pwUx8QunVv2DjXadT52jAl4MOLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2I3ivRv-RZio5tEd+S7pDeVhYCNwvG2rl+9ybr8uOiCy8DCQsuHkaQf8J75KneyjalqW8d8DxtcPt5neUDyVNugYVJ68hmznEXsEJVeREtH2AQCpyl2nn+yT6Gx10AAxGTgLP+EiCmNQvrnGwFrLudHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtux8i0tRV9Dshu9cQXrKumWyEgrm7v+mSrVuJ8bjwporn1MPYWuHMxJFm3YrRN2CDlKV1TdUYFEJQd+tFGSfqZ6bFPmcUjyisoUHdYYwaE2BPzV0RkDtrmXLoQb68rG48wAWDNdWIkSOnTLjiKmJlQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 5",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2g40tQ31Eskm+0wZqS0kBOf5aq-uN2FoV6qwIjTnpjgiPjBWOfnzN8S4J-YTF6gqrJLbeZiDnsoTs5YQEX1ZKGiLVR1pAfJqUjAfpkWbFd6gj8UnQ9e2WWBB7ShwGU21yW1UNL6tAiQQrHdGFtDQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 6",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

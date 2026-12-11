@@ -1,0 +1,158 @@
+{
+  "codigo": "CA0250",
+  "origem": "https://www.tessera.imb.br/imovel/casa-ibipora-3-quartos-98-m/CA0250-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Casa",
+  "titulo": "Casa com 3 quartos no Jardim Beltrão",
+  "tituloSite": "Casa à Venda no Centro, Ibiporã -PR",
+  "endereco": {
+    "bairro": "Jardim Beltrão",
+    "cidade": "Ibiporã",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-08-10",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 590000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 98,
+    "areaTotal": 543,
+    "unidade": "m²",
+    "rotuloArea": "Área construída",
+    "rotuloAreaTotal": "Área do terreno",
+    "quartos": 3,
+    "suites": 0,
+    "banheiros": 1,
+    "vagas": 0
+  },
+  "descricao": [
+    "Casa á Venda no Centro, Ibiporã -PR",
+    [
+      "Terreno: 543m2",
+      "Construído: 98m2",
+      "3 Quartos",
+      "1 Banheiros",
+      "2 Salas",
+      "Cozinha",
+      "Despensa",
+      "Garagem"
+    ],
+    "Obs: Terreno ao lado junto;",
+    "Valor R$ 590.000,00",
+    "Excelente oportunidade para investimento em localização estratégica."
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Sewer",
+      "Water",
+      "Electric energy",
+      "Despensa"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3tK0PJfthEzpfo1f7C+jXiW2bmp5ufDqXaR-ovvu6P2ze7BX-DP14cx0KioV2D2o4lpRe0GN3BJP8ZgGgDTYtbQI0FgiDictFzLaKMaGklI+kQSzC9VxVGQWqeU+GUU9i25Lq7Jjw+UbIPnRFtzOLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "planta": {
+    "ilustrativa": true,
+    "gerada": true,
+    "peDireito": 2.8,
+    "comodos": [
+      {
+        "nome": "Estar e jantar",
+        "tipo": "social",
+        "x": 0,
+        "y": 0,
+        "w": 7.2,
+        "h": 4.9
+      },
+      {
+        "nome": "Cozinha",
+        "tipo": "servico",
+        "x": 0,
+        "y": 4.9,
+        "w": 7.2,
+        "h": 1.6
+      },
+      {
+        "nome": "Área de serviço",
+        "tipo": "servico",
+        "x": 0,
+        "y": 6.5,
+        "w": 3,
+        "h": 1.7
+      },
+      {
+        "nome": "Despensa",
+        "tipo": "servico",
+        "x": 3,
+        "y": 6.5,
+        "w": 1.8,
+        "h": 1.7
+      },
+      {
+        "nome": "Banho social",
+        "tipo": "banho",
+        "x": 4.8,
+        "y": 6.5,
+        "w": 2.4,
+        "h": 1.7
+      },
+      {
+        "nome": "Circulação",
+        "tipo": "circulacao",
+        "x": 7.2,
+        "y": 0,
+        "w": 0.8,
+        "h": 8.2
+      },
+      {
+        "nome": "Quarto 1",
+        "tipo": "intimo",
+        "x": 8.1,
+        "y": 0,
+        "w": 3.8,
+        "h": 2.7
+      },
+      {
+        "nome": "Quarto 2",
+        "tipo": "intimo",
+        "x": 8.1,
+        "y": 2.7,
+        "w": 3.8,
+        "h": 2.7
+      },
+      {
+        "nome": "Quarto 3",
+        "tipo": "intimo",
+        "x": 8.1,
+        "y": 5.5,
+        "w": 3.8,
+        "h": 2.7
+      }
+    ]
+  },
+  "fotosRemotas": true
+}

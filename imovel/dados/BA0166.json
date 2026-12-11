@@ -1,0 +1,88 @@
+{
+  "codigo": "BA0166",
+  "origem": "https://www.tessera.imb.br/imovel/barracao-londrina-823-m/BA0166-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Barracão",
+  "titulo": "Barracão de 823 m² no Jardim Agari",
+  "tituloSite": "Barracão à venda no Jardim Agari - Londrina/PR",
+  "endereco": {
+    "bairro": "Jardim Agari",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-11-06",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 2200000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 823,
+    "areaTotal": 900,
+    "unidade": "m²",
+    "rotuloArea": "Área útil",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 2,
+    "vagas": 0
+  },
+  "descricao": [
+    "Excelente barracão para locação em Londrina-PR",
+    "Imóvel conta com:",
+    [
+      "Terreno de 900m",
+      "2 salas de escritório",
+      "2 banheiros",
+      "Mezanino",
+      "Acesso para caminhões"
+    ],
+    "OBS: Atualmente encontra-se locado para o mesmo inquilino desde 2015 (rendimento de R$10.000,00 (mês))",
+    "Valor:",
+    [
+      "Locação R$ 7.000,00"
+    ]
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income",
+      "Mezzanine",
+      "Escritório"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2Ju1Ihl3CsCuOUBTKKzlhGE1N201Y2jtGGu1MPhvJb3hZzhBdzB65Aj3vPRI3yl6PFueOQuGExTRupQQyLrYJilbGlqpBuolmvWRb9jcXUN6CVjvwhS+naOcMb9xkFswA6HIK-pjnCIR6K8DgJgLMVHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2VA3tZH3hBmve0gAa6-mnGagaeb3fG1tnidyqTh44OGz-jIQ-j-975h65mtAG7y44JvWMcmaGcoYPNQRUDadarfBCcJsxfd+GvfEaFvamYM0zFroC8BlFGGcZ2j11cA2yW+F+HD8g6SYa3ELARHK-1HR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0Zi6utL5RAOpcYfBLOFhBGN-6Wr54eEgWrTwc2ThKLr1PHgDMXhzYMI-aDfPViNqYxbYMwENEl8YvVxRyfxc5iEBlx7mieHnlvEd+RMfG9M8wIyjyUVlUmcDca100Q1hxC3D+PUtSKwQZ3fPlxfM8xHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

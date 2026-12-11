@@ -1,0 +1,74 @@
+{
+  "codigo": "TE0196",
+  "origem": "https://www.tessera.imb.br/imovel/terreno-ibipora-300-m/TE0196-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Terreno",
+  "titulo": "Terreno de 300 m² no Brasilia",
+  "tituloSite": "TERRENO A VENDA COND ROYAL BOULEVARD EM IBIPORÃ",
+  "endereco": {
+    "bairro": "Brasilia",
+    "cidade": "Ibiporã",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-10-19",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 375000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 300,
+    "unidade": "m²",
+    "rotuloArea": "Área do terreno",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "TERRENO A VENDA COND ROYAL BOULEVARD EM IBIPORÃ",
+    [
+      "Terreno: 300,26m²"
+    ],
+    "O condomínio oferece infraestrutura completa de lazer e segurança, proporcionando conforto e tranquilidade para toda a família. Conta com portaria e segurança 24 horas, piscinas adulto e aquecida coberta, academia equipada, quadras esportivas, campo de futebol, salão de festas, espaço gourmet, playground, salão de jogos, trilhas e amplas áreas verdes preservadas.",
+    "Valor: R$375.000,00"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Condomínio fechado",
+      "Electric gate",
+      "Paving"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3hi9Pte0SxlnpA7ZrKxtXSe8KTFyvLH9kqc2a2NsozXi8ehcv38yN8R96XJFQeJlpdYGIQWCEBcZudRbzLpB92jZn9tmAGug3WSY75gelJMwi4RmghP4gWlWKmw-ml1ynz5NazXqTDSbaG3PHcCCrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3pH8Jd04CcYk84hcaCCoi6m2ZeszfCEt2-K8ZTs5u--98rEZ+Xvy6M47I2pPmf09vd3ecIuaxF8YtN6ZgLDBLnZDnRWmSuy-mTfT4p7clZ0hkQUgg4OnAa+cJSKwEM3+yOqAt7BkxzUUL3tGE5ECvhHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

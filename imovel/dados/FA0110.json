@@ -1,0 +1,101 @@
+{
+  "codigo": "FA0110",
+  "origem": "https://www.tessera.imb.br/imovel/fazenda-baianopolis-9-031-hectares/FA0110-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Fazenda",
+  "titulo": "Fazenda de 9.031 m² no Centro de Baianópolis",
+  "tituloSite": "Fazenda à venda, 9031 hectares por R$ 63.000.000 - Baianópolis/BA",
+  "endereco": {
+    "bairro": "Centro",
+    "cidade": "Baianópolis",
+    "uf": "BA"
+  },
+  "atualizadoEm": "2025-07-28",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 63000000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 9031,
+    "unidade": "m²",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "FAZENDA A VENDA EM BAIANÓPOLIS/BA",
+    "Área total: 9031 hectares.",
+    "Área agricultável: 2.000 hectares",
+    "Área de abertura: 5.000,00 hectares que podem ser incorporados no processo produtivo, para produção de soja, milho, feijão, algodão, pecuária e agricultura irrigada.",
+    "Pastagem ja formadas",
+    "Recurso hídrico: 5 poços artesianos. Ja foi requerido mais 13 poços de vazão profunda para irrigação via pivô central, cada um com vazão máxima de 500m3/hora.",
+    "Fazenda esta toda cercada",
+    "Benfeitorias Currais, casas de funcionário, sede, pastos com várias divisões",
+    "Distâncias: 15 km da cidade de Canápolis; 19 km do Povoado Lagoa Clara, 73 Km de Baianópolis; 133 Km de Barreiras.",
+    "Toda a chapada possui 800 metros altitude",
+    "Pista de pouso de 900 metros",
+    "Documentação OK",
+    "Preço: 7 mil por hectares"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income",
+      "Water",
+      "Electric energy",
+      "Grains",
+      "Pasture",
+      "Livestock",
+      "Main house",
+      "Settler house",
+      "Fence",
+      "Internal road",
+      "Shed",
+      "Landing strip",
+      "Local reservation"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2hbwdll2zQ4jvE+fKOwsXDd3YCP6-2b8l6Lx83Enb-Lj9-0QOqF648y3ZfVCAK+iIVPR+N7HnhHZPdaVwexYdffIUZzhQfRt1iVcKFvTGFt7jYWixYA5GCHeMXxxmwp3SaSEtLdqgCxfqHUMG5CNLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2R84dde-zNhzsQTcuCBvSSX46Or6Oyg8Fuh2s7QrqzW2JPVetbM06QjgPbUTUa2r5BBGd0ZFHhwWe9wADvWU7jQJ096+jvJq2eTXZ9mE0xMgh1oyg9743uLVr+d630e6RC9JNPvhSSQR4y9G1tsEfhHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2lezP111BoEjulBXe+u+XWpm9SG7NPGlWq5-8vbpZrg9cL-BvvGzL0H8vL4HQ-2o5Q6HNErKGl8StF4aRbDGpyxBk9QowOmmnfdYrEYQkBV2gs5zDZL6wTidoWzqkAP5TqlKevFq2ujUY-CPAZdK-pHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0ld2sltzSosq+5CYpPju3SK25esvNO79HrL8ajuupXqy-rcRJ3PzL05iL7MCmytgpdAR+saAllbPeUnZELYWanfZ1xTsh6hj3LWQeNWBmxNzgcZzjhQyFrlZZKV1FwJiwC7JteE8xSibZ78GgJlQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

@@ -104,13 +104,38 @@ function separarDescricao(txt) {
 }
 
 // "Excelente casa em condomínio fechado!! - Golden Park 2 - LONDRINA/PR" → "Golden Park 2"
-function nomeCondominio(txt, cidade) {
+// Nome de condomínio/empreendimento: só aceita o que parece mesmo um nome (e não cidade, UF,
+// bairro, rua ou frase de anúncio). Devolve o nome limpo ou null.
+const PALAVRA_EMPREEND = /^(condom[ií]nio|cond\.|residencial|edif[ií]cio|ed\.|galeria|torre|conjunto|loteamento|villag[ei]o|vila\s+\S+\s+(residence|park))\b/i;
+const MINUSCULAS = new Set(['de', 'da', 'do', 'das', 'dos', 'e', 'em', 'na', 'no']);
+function capitalizar(t) {
+  if (t !== t.toUpperCase()) return t;
+  return t.toLowerCase().split(' ').map((w, i) => i && MINUSCULAS.has(w) ? w : w.split('-').map(p => p.charAt(0).toUpperCase() + p.slice(1)).join('-')).join(' ');
+}
+export function limparNomeCondominio(n, { bairro, cidade } = {}) {
+  if (!n) return null;
+  let t = String(n).split(/[\r\n|]/)[0].split(/\s+(?:em|EM|-|–)\s+/)[0].replace(/[.,;:!]+$/, '').replace(/\s+/g, ' ').trim();
+  const norm = x => (x || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
+  const T = norm(t);
+  if (t.length < 4 || t.length > 45) return null;
+  if (/R\$|\d+\s*m²|\b(venda|vende|aluguel|alugar|loca[cç][aã]o|oportunidade|excelente|investidor|imperd[ií]vel|alto padr[aã]o|im[oó]vel|dormit[oó]rios?|quartos?|su[ií]tes?)\b/i.test(t)) return null;
+  if (/^(rua|r\.\s|av\.?\s|avenida|rodovia|estrada|travessa|alameda)\b/i.test(t + ' ')) return null;
+  if (/^(condom[ií]nio|residencial|edif[ií]cio|cond\.|ed\.|galeria|conjunto)$/i.test(t)) return null;
+  if (/\b(alqueires?|hectares?|munic[ií]pio|estado|mato grosso|s[aã]o paulo|santa catarina|incluso|inclu[ií]do|terras)\b|^\d/i.test(t)) return null;
+  if (/[a-zà-ú]\d|\d[a-zà-ú]/i.test(t.replace(/\s\d+$/, ''))) return null; // erros de digitação ("Barreirã0")
+  if (/^(bairro|gleba|jardim|jd\.?|vila|parque|zona|regi[aã]o)\b/i.test(t) && !PALAVRA_EMPREEND.test(t)) return null;
+  if (/\b(PR|SP|SC|MS|paran[aá])\b$|^(pr|paran[aá])$|-pr$|,\s*pr$/i.test(t)) return null;
+  if (/^condom[ií]nio\s+(fechado|horizontal|vertical|clube|\S{1,2})$/i.test(t)) return null;
+  if ([bairro, cidade, 'centro', 'zona rural'].some(x => x && (T === norm(x) || T === norm(`jardim ${x}`)))) return null;
+  if (cidade && T.includes(norm(cidade)) && !PALAVRA_EMPREEND.test(t)) return null;
+  return capitalizar(t);
+}
+
+function nomeCondominio(txt, onde) {
   const linha = txt.split(/\r?\n/)[0] || '';
-  const partes = linha.split(/\s+-\s+/).map(s => s.trim()).slice(1);
-  const nome = partes.find(p => p && !new RegExp(cidade, 'i').test(p) && !/\/[A-Z]{2}$/.test(p) && p.length < 50);
-  if (nome) return nome;
-  const m = txt.match(/(?:Condom[ií]nio|Residencial|Edif[ií]cio)\s+((?:[A-ZÀ-Ú0-9][\wÀ-ú'.]*\s?){1,5})/);
-  return m ? m[0].trim() : null;
+  for (const p of linha.split(/\s+-\s+/).slice(1)) { const n = limparNomeCondominio(p, onde); if (n && PALAVRA_EMPREEND.test(n)) return n; }
+  const m = txt.match(/(?:Condom[ií]nio|Residencial|Edif[ií]cio|Cond\.|Ed\.)[ \t]+(?:[A-ZÀ-Ú0-9][\wÀ-ú'.]*[ \t]?){1,5}/);
+  return m ? limparNomeCondominio(m[0], onde) : null;
 }
 
 function valorNoTexto(txt, rotulo) {
@@ -133,12 +158,12 @@ function tituloLimpo({ tipo, quartos, suites, condominio, bairro, cidade, area, 
 // valor no título do anúncio ("... por R$ 1.350.000,00 ..."), para quando o campo de preço vem zerado
 // nome do empreendimento em títulos personalizados ("Apartamento à Venda – R.F. Home - Complexo ...");
 // títulos automáticos do site ("... por R$ ... - Bairro - Cidade/UF") são ignorados
-function empreendimentoNoTitulo(t, evitar = []) {
-  if (!t || /R\$|\/[A-Z]{2}\b/.test(t)) return null;
+function empreendimentoNoTitulo(t, onde) {
+  if (!t || /R\$/.test(t)) return null;
   const partes = t.split(/\s+[–—-]\s+/).map(x => x.trim()).filter(Boolean);
   if (partes.length < 2 || !/venda|aluguel|loca[çc][ãa]o|alugar/i.test(partes[0])) return null;
-  const nome = partes[1];
-  return nome && nome.length <= 40 && !evitar.some(e => e && e.toLowerCase() === nome.toLowerCase()) ? nome : null;
+  for (const p of partes.slice(1)) { const n = limparNomeCondominio(p, onde); if (n) return n; }
+  return null;
 }
 
 function precoNoTitulo(t) {
@@ -174,15 +199,21 @@ async function marcaDagua(buf, codigo) {
     .jpeg({ quality: 86, mozjpeg: true }).toBuffer();
 }
 
-export async function importar(codigo) {
-  codigo = codigo.toUpperCase().trim();
-  console.log(`\n▶ ${codigo}`);
+// Lê o anúncio no site da Téssera e devolve o objeto do Kenlo
+export async function lerAnuncio(codigo) {
   const r = await baixar(`${SITE}/imovel/${encodeURIComponent(codigo)}`);
-  const urlFinal = r.url;
-  const html = await r.text();
-  const o = extrairObjeto(html, codigo);
-  if (!o) throw new Error(`Imóvel ${codigo} não encontrado no site (${urlFinal})`);
+  const o = extrairObjeto(await r.text(), codigo);
+  if (!o) throw new Error(`Imóvel ${codigo} não encontrado no site (${r.url})`);
+  return { o, urlFinal: r.url };
+}
 
+const mesclar = (a, b) => {
+  for (const [k, v] of Object.entries(b)) a[k] = v && typeof v === 'object' && !Array.isArray(v) && a[k] && typeof a[k] === 'object' ? mesclar(a[k], v) : v;
+  return a;
+};
+
+// Monta os dados da página a partir do anúncio. `fotos` já vem pronta (baixadas ou remotas).
+export function montarDados(o, codigo, urlFinal, fotos, extra = {}) {
   const desc = o.listing_description || '';
   const { blocos, aviso } = separarDescricao(desc);
   const fins = o.property_purposes || [];
@@ -198,8 +229,9 @@ export async function importar(codigo) {
   const unidade = UNIDADES[o.property_metreage] || 'm²';
   const vagasTexto = desc.match(/(\d+)\s*(?:vagas?|carros)/i);
   const amen = (o.amenities || []).filter(a => !/^(PICTURES|TAG_)/.test(a));
-  const condNome = (/condom[ií]nio|residencial|edif[ií]cio/i.test(desc) ? nomeCondominio(desc, o.city || '') : null)
-    || empreendimentoNoTitulo(o.title, [o.neighborhood, o.city]);
+  const onde = { bairro: o.neighborhood_display || o.neighborhood, cidade: o.city };
+  const condNome = (/condom[ií]nio|residencial|edif[ií]cio/i.test(desc) ? nomeCondominio(desc, onde) : null)
+    || empreendimentoNoTitulo(o.title, onde);
   const entrega = desc.match(/entrega\s+(?:prevista)?\s*(?:para|em|:)?\s*:?\s*((?:janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)?\s*(?:de\s*)?\d{4})/i);
 
   const medidas = {
@@ -221,6 +253,60 @@ export async function importar(codigo) {
   if (frente) medidas.frente = Number(frente[1].replace(',', '.'));
   const fundo = desc.match(/(\d+(?:[.,]\d+)?)\s*m(?:etros|ts)?\.?\s*de\s*fundos?/i);
   if (fundo) medidas.fundo = Number(fundo[1].replace(',', '.'));
+
+  const dados = {
+    codigo,
+    origem: urlFinal,
+    finalidade: [venda && 'Venda', locacao && 'Locação'].filter(Boolean),
+    tipo,
+    titulo: tituloLimpo({ tipo, quartos: residencial ? num(o.bedrooms) : 0, suites: residencial ? num(o.suites) : 0, condominio: condNome,
+      bairro: o.neighborhood_display || o.neighborhood, cidade: o.city, area: num(o.area) || num(o.gross_floor_area), unidade }),
+    tituloSite: o.title || o.website_title,
+    endereco: { bairro: o.neighborhood_display || o.neighborhood, cidade: o.city, uf: o.state },
+    atualizadoEm: (o.updated_at || new Date().toISOString()).slice(0, 10),
+    fontes: { imovel: 'Site Téssera' },
+    valores: {
+      venda, locacao,
+      condominio: valorNoTexto(desc, 'condom[ií]nio'),
+      iptuAnual: (v => v && (o.property_tax_payment === 'MONTHLY' && v < 2000 ? v * 12 : v))(valorNoTexto(desc, 'IPTU')),
+      aceitaPermuta: /permuta/i.test(desc) && !/n[ãa]o aceita permuta/i.test(desc) || undefined,
+    },
+    medidas,
+    descricao: blocos,
+    avisoDescricao: aviso.join(' ').trim() || null,
+    caracteristicas: {
+      'Imóvel': amen.filter(a => !DO_CONDOMINIO.has(a)).map(a => COMODIDADES[a] || titulo(a)),
+      'Condomínio': amen.filter(a => DO_CONDOMINIO.has(a)).map(a => COMODIDADES[a] || titulo(a)),
+    },
+    fotos,
+    condominio: condNome ? { nome: condNome } : null,
+    situacao: entrega ? `Entrega prevista: ${entrega[1].replace(/\s+/g, ' ').trim()}` : /pronto para morar/i.test(desc) ? 'Pronto para morar' : undefined,
+    corretor: CORRETOR,
+  };
+
+  // complementos manuais (condomínio, valores, destaques, coordenadas...)
+  delete extra.corretor; // o contato é sempre o mesmo
+  delete extra.ambientes;
+  mesclar(dados, extra);
+
+  // planta ilustrativa a partir de área, cômodos e ambientes citados no anúncio
+  // (só para imóveis residenciais com quartos; terrenos, rurais e comerciais não têm cômodos no anúncio)
+  if (!dados.planta && residencial && dados.medidas.quartos > 0 && dados.medidas.unidade === 'm²')
+    dados.planta = gerarPlanta({ ...dados.medidas, casa, amenities: amen, descricao: desc });
+  return { dados, rural };
+}
+
+// Fotos direto do site (sem baixar): usadas pela sincronização diária de todos os imóveis
+export function fotosRemotas(o) {
+  return (o.photos || []).filter(p => (p.media_type || 'PHOTO') === 'PHOTO' && p.picture_full)
+    .map((p, i) => ({ src: p.picture_full, legenda: p.picture_title || p.picture_description || `Foto ${i + 1}`, ambiente: 'Fotos' }));
+}
+
+// Importação completa: fotos baixadas com marca d'água gravada, separadas por ambiente
+export async function importar(codigo) {
+  codigo = codigo.toUpperCase().trim();
+  console.log(`\n▶ ${codigo}`);
+  const { o, urlFinal } = await lerAnuncio(codigo);
 
   // fotos
   const pastaFotos = path.join(RAIZ, 'fotos', codigo);
@@ -254,51 +340,10 @@ export async function importar(codigo) {
     f.ambiente = r?.ambiente && AMBIENTES.includes(r.ambiente) ? r.ambiente : (r?.ambiente || 'Fotos');
     if (r?.legenda) f.legenda = r.legenda;
   });
-  delete extra.ambientes;
 
-  const dados = {
-    codigo,
-    origem: urlFinal,
-    finalidade: [venda && 'Venda', locacao && 'Locação'].filter(Boolean),
-    tipo,
-    titulo: tituloLimpo({ tipo, quartos: residencial ? num(o.bedrooms) : 0, suites: residencial ? num(o.suites) : 0, condominio: condNome,
-      bairro: o.neighborhood_display || o.neighborhood, cidade: o.city, area: num(o.area) || num(o.gross_floor_area), unidade }),
-    tituloSite: o.title || o.website_title,
-    endereco: { bairro: o.neighborhood_display || o.neighborhood, cidade: o.city, uf: o.state },
-    atualizadoEm: (o.updated_at || new Date().toISOString()).slice(0, 10),
-    fontes: { imovel: 'Site Téssera' },
-    fotosComMarca: true,
-    valores: {
-      venda, locacao,
-      condominio: valorNoTexto(desc, 'condom[ií]nio'),
-      iptuAnual: (v => v && (o.property_tax_payment === 'MONTHLY' && v < 2000 ? v * 12 : v))(valorNoTexto(desc, 'IPTU')),
-      aceitaPermuta: /permuta/i.test(desc) && !/n[ãa]o aceita permuta/i.test(desc) || undefined,
-    },
-    medidas,
-    descricao: blocos,
-    avisoDescricao: aviso.join(' ').trim() || null,
-    caracteristicas: {
-      'Imóvel': amen.filter(a => !DO_CONDOMINIO.has(a)).map(a => COMODIDADES[a] || titulo(a)),
-      'Condomínio': amen.filter(a => DO_CONDOMINIO.has(a)).map(a => COMODIDADES[a] || titulo(a)),
-    },
-    fotos,
-    condominio: condNome ? { nome: condNome } : null,
-    situacao: entrega ? `Entrega prevista: ${entrega[1].replace(/\s+/g, ' ').trim()}` : /pronto para morar/i.test(desc) ? 'Pronto para morar' : undefined,
-    corretor: CORRETOR,
-  };
-
-  // complementos manuais (condomínio, valores, destaques, coordenadas...)
-  delete extra.corretor; // o contato é sempre o mesmo
-  const mesclar = (a, b) => {
-    for (const [k, v] of Object.entries(b)) a[k] = v && typeof v === 'object' && !Array.isArray(v) && a[k] && typeof a[k] === 'object' ? mesclar(a[k], v) : v;
-    return a;
-  };
-  mesclar(dados, extra);
-
-  // planta ilustrativa a partir de área, cômodos e ambientes citados no anúncio
-  // (só para imóveis residenciais com quartos; terrenos, rurais e comerciais não têm cômodos no anúncio)
-  if (!dados.planta && residencial && dados.medidas.quartos > 0 && dados.medidas.unidade === 'm²')
-    dados.planta = gerarPlanta({ ...dados.medidas, casa, amenities: amen, descricao: desc });
+  const { dados, rural } = montarDados(o, codigo, urlFinal, fotos, extra);
+  dados.fotosComMarca = true;
+  dados.importacaoCompleta = true;
 
   // região: pontos de interesse ao redor (OpenStreetMap)
   // imóveis rurais ficam longe do centro: a região medida a partir da cidade enganaria
@@ -311,7 +356,8 @@ export async function importar(codigo) {
 
   fs.mkdirSync(path.join(RAIZ, 'dados'), { recursive: true });
   fs.writeFileSync(path.join(RAIZ, 'dados', `${codigo}.json`), JSON.stringify(dados, null, 2) + '\n');
-  console.log(`  ✔ dados/${codigo}.json (${dados.tipo}, ${dados.endereco.bairro}, ${venda ? 'venda R$ ' + venda : ''}${locacao ? ' locação R$ ' + locacao : ''})`);
+  const v = dados.valores;
+  console.log(`  ✔ dados/${codigo}.json (${dados.tipo}, ${dados.endereco.bairro}, ${v.venda ? 'venda R$ ' + v.venda : ''}${v.locacao ? ' locação R$ ' + v.locacao : ''})`);
   return dados;
 }
 
