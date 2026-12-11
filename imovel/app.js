@@ -157,7 +157,7 @@ function render(d) {
         </div>
       </section>` : ''}
 
-      ${d.condominio ? `<section class="sec" id="condominio">
+      ${d.condominio && (c.sobre || c.construtora || c.entrega || c.torres || c.totalUnidades || lista(d.caracteristicas?.['Condomínio']).length) ? `<section class="sec" id="condominio">
         <div class="cab-sec"><div><h2>${esc(c.nome)}</h2></div><p>O condomínio</p></div>
         ${c.sobre ? `<p style="margin:0;max-width:68ch">${esc(c.sobre)}</p>` : ''}
         <div class="ficha">${[
@@ -277,7 +277,7 @@ function ambientesHTML(grupos, cod) {
       ${so ? '' : `<h3>${esc(g.nome)} <span class="sub">· ${plural(g.fotos.length, 'foto', 'fotos')}</span></h3>`}
       <div class="grade-fotos">${g.fotos.map((f, i) => `<button class="foto ${tamanho(g.fotos.length, i)}" data-grupo="${gi}" data-i="${i}" aria-label="Abrir foto: ${esc(f.legenda)}">
         <img src="${esc(f.src)}" alt="${esc(f.legenda)}" loading="lazy" draggable="false">${marcaDagua(cod)}
-        <span class="leg">${esc(f.legenda)}</span></button>`).join('')}</div>
+        ${/^Foto \d+$/.test(f.legenda) ? '' : `<span class="leg">${esc(f.legenda)}</span>`}</button>`).join('')}</div>
     </div>`).join('')}</div>
   </section>`;
 }

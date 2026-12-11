@@ -85,7 +85,10 @@ function separarDescricao(txt) {
   const descricao = [], aviso = [];
   for (const l of linhas) {
     if (!l) { if (descricao.at(-1) !== '') descricao.push(''); continue; }
-    if (/^\*+/.test(l) || /entre em contato conosco/i.test(l)) { aviso.push(l.replace(/^\*+/, '')); continue; }
+    if (/^\*+/.test(l) || /entre em contato|agende (já )?sua visita|^valor de venda:/i.test(l)) {
+      if (!/^valor de venda:/i.test(l)) aviso.push(l.replace(/^\*+|\*+$/g, '').trim());
+      continue;
+    }
     descricao.push(l);
   }
   // junta linhas em blocos: parágrafos e listas ("- item")
@@ -122,11 +125,22 @@ function tituloLimpo({ tipo, quartos, suites, condominio, bairro, cidade, area, 
   const fmt = n => n.toLocaleString('pt-BR', { maximumFractionDigits: 2 });
   const un = unidade === 'alqueire' && area !== 1 ? 'alqueires' : unidade;
   const medida = !q && area ? ` de ${fmt(area)} ${un}` : '';
-  const onde = condominio ? `no ${condominio}` : !bairro || (/zona rural|^centro$/i.test(bairro) || bairro === cidade) && cidade ? (/^centro$/i.test(bairro || '') ? `no Centro de ${cidade}` : `em ${cidade}`) : `no ${bairro}`;
+  const no = n => /^(vila|gleba|ch[aá]caras?|fazenda|col[oô]nia|regi[aã]o|quinta|granja|est[aâ]ncia|cidade|zona)\b/i.test(n) ? `na ${n}` : `no ${n}`;
+  const onde = condominio ? `no ${condominio}` : !bairro || (/zona rural|^centro$/i.test(bairro) || bairro === cidade) && cidade ? (/^centro$/i.test(bairro || '') ? `no Centro de ${cidade}` : `em ${cidade}`) : no(bairro);
   return `${tipo}${q ? ` com ${q}` : medida} ${onde}`;
 }
 
 // valor no título do anúncio ("... por R$ 1.350.000,00 ..."), para quando o campo de preço vem zerado
+// nome do empreendimento em títulos personalizados ("Apartamento à Venda – R.F. Home - Complexo ...");
+// títulos automáticos do site ("... por R$ ... - Bairro - Cidade/UF") são ignorados
+function empreendimentoNoTitulo(t, evitar = []) {
+  if (!t || /R\$|\/[A-Z]{2}\b/.test(t)) return null;
+  const partes = t.split(/\s+[–—-]\s+/).map(x => x.trim()).filter(Boolean);
+  if (partes.length < 2 || !/venda|aluguel|loca[çc][ãa]o|alugar/i.test(partes[0])) return null;
+  const nome = partes[1];
+  return nome && nome.length <= 40 && !evitar.some(e => e && e.toLowerCase() === nome.toLowerCase()) ? nome : null;
+}
+
 function precoNoTitulo(t) {
   const m = (t || '').match(/R\$\s*([\d.]+(?:,\d{2})?)/);
   return m ? Number(m[1].replace(/\./g, '').replace(',', '.')) || null : null;
@@ -184,7 +198,9 @@ export async function importar(codigo) {
   const unidade = UNIDADES[o.property_metreage] || 'm²';
   const vagasTexto = desc.match(/(\d+)\s*(?:vagas?|carros)/i);
   const amen = (o.amenities || []).filter(a => !/^(PICTURES|TAG_)/.test(a));
-  const condNome = /condom[ií]nio|residencial|edif[ií]cio/i.test(desc) ? nomeCondominio(desc, o.city || '') : null;
+  const condNome = (/condom[ií]nio|residencial|edif[ií]cio/i.test(desc) ? nomeCondominio(desc, o.city || '') : null)
+    || empreendimentoNoTitulo(o.title, [o.neighborhood, o.city]);
+  const entrega = desc.match(/entrega\s+(?:prevista)?\s*(?:para|em|:)?\s*:?\s*((?:janeiro|fevereiro|março|abril|maio|junho|julho|agosto|setembro|outubro|novembro|dezembro)?\s*(?:de\s*)?\d{4})/i);
 
   const medidas = {
     areaPrivativa: num(o.private_floor_area) || num(o.usable_floor_area) || num(o.area),
@@ -256,6 +272,7 @@ export async function importar(codigo) {
       venda, locacao,
       condominio: valorNoTexto(desc, 'condom[ií]nio'),
       iptuAnual: (v => v && (o.property_tax_payment === 'MONTHLY' && v < 2000 ? v * 12 : v))(valorNoTexto(desc, 'IPTU')),
+      aceitaPermuta: /permuta/i.test(desc) && !/n[ãa]o aceita permuta/i.test(desc) || undefined,
     },
     medidas,
     descricao: blocos,
@@ -266,6 +283,7 @@ export async function importar(codigo) {
     },
     fotos,
     condominio: condNome ? { nome: condNome } : null,
+    situacao: entrega ? `Entrega prevista: ${entrega[1].replace(/\s+/g, ' ').trim()}` : /pronto para morar/i.test(desc) ? 'Pronto para morar' : undefined,
     corretor: CORRETOR,
   };
 

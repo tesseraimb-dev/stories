@@ -34,6 +34,16 @@ const CATEGORIAS = [
   { tipo: 'transporte', filtros: ['highway=bus_stop'], nomes: { bus_stop: 'Ponto de ônibus' } },
 ];
 
+// nomes do mesmo lugar escritos de formas diferentes ("Faculdade Teológica Sul Americana" / "Faculdade de teologia Sul Americana")
+const palavras = t => new Set(t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().split(/[^a-z0-9]+/)
+  .filter(w => w.length > 2 && !['de', 'da', 'do', 'dos', 'das'].includes(w)).map(w => w.slice(0, 5)));
+function parecidos(a, b) {
+  if (a.startsWith(b) || b.startsWith(a)) return true;
+  const A = palavras(a), B = palavras(b);
+  const comum = [...A].filter(w => B.has(w)).length;
+  return comum / Math.min(A.size, B.size) >= 0.75;
+}
+
 const distKm = (a, b) => {
   const R = 6371, rad = Math.PI / 180;
   const dLat = (b.lat - a.lat) * rad, dLng = (b.lng - a.lng) * rad;
@@ -93,7 +103,7 @@ export async function buscarRegiao(endereco, condominio) {
     const escolhidos = [];
     for (const p of [...achados.filter(a => a.nomeado || a.tipo === 'transporte'), ...achados]) {
       if (escolhidos.length >= 3 || usados.has(p.nome)) continue;
-      if (escolhidos.some(q => (q.nome.startsWith(p.nome) || p.nome.startsWith(q.nome)) && Math.abs(q.km - p.km) <= 0.3)) continue;
+      if (escolhidos.some(q => parecidos(q.nome, p.nome) && Math.abs(q.km - p.km) <= 0.3)) continue;
       usados.add(p.nome); escolhidos.push(p);
     }
     pontos.push(...escolhidos.sort((a, b) => a.km - b.km).map(({ nome, generico, tipo, km, ang }) => ({ nome, ...(nome !== generico ? { categoria: generico } : {}), tipo, km: Math.max(km, 0.1), ang })));
