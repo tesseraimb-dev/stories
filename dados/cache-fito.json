@@ -26,17 +26,17 @@
   "boi-gordo": {
     "nome": "Boi Gordo em Pé",
     "unidade": "R$/@",
-    "valor": 400,
-    "variacaoPct": 0.53,
-    "data": "2026-12-09",
+    "valor": 399.46,
+    "variacaoPct": 0.01,
+    "data": "2026-12-10",
     "fonte": "Fito App"
   },
   "vaca-corte": {
     "nome": "Vaca de Corte",
     "unidade": "R$/@",
-    "valor": 365,
-    "variacaoPct": 0.45,
-    "data": "2026-12-09",
+    "valor": 358.48,
+    "variacaoPct": -0.03,
+    "data": "2026-12-10",
     "fonte": "Fito App"
   },
   "cafe": {
@@ -60,7 +60,7 @@
     "unidade": "R$/L",
     "valor": 7.49,
     "variacaoPct": -0.27,
-    "data": "2026-12-09",
+    "data": "2026-12-10",
     "fonte": "Fito App"
   },
   "diesel-s500": {
@@ -68,7 +68,7 @@
     "unidade": "R$/L",
     "valor": 6.89,
     "variacaoPct": 0.58,
-    "data": "2026-12-09",
+    "data": "2026-12-10",
     "fonte": "Fito App"
   }
 }
