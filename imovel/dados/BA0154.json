@@ -1,0 +1,224 @@
+{
+  "codigo": "BA0154",
+  "origem": "https://www.tessera.imb.br/imovel/barracao-londrina-250-m/BA0154-TFZA",
+  "finalidade": [
+    "Venda",
+    "Locação"
+  ],
+  "tipo": "Barracão",
+  "titulo": "Barracão de 250 m² no Centro de Londrina",
+  "tituloSite": "Barracão no centro de Londrina, 250 m² - venda por R$ 2.450.000 ou aluguel por R$ 12.900/mês - Centro - Londrina/PR",
+  "endereco": {
+    "bairro": "Centro",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-09-28",
+  "fontes": {
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
+  },
+  "valores": {
+    "venda": 2450000,
+    "locacao": 12900,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 250,
+    "areaTotal": 300,
+    "unidade": "m²",
+    "rotuloArea": "Área útil",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 2,
+    "vagas": 2
+  },
+  "descricao": [
+    "Barracão no centro de Londrina, 250 m² - venda por R$ 2.450.000 ou aluguel por R$ 12.900/mês - Centro - Londrina/PR",
+    "Características dos salões comerciais:",
+    [
+      "Salão menor: 250 m²",
+      "Cobertura termoacústica",
+      "Mezanino e pé-direito de 6 metros",
+      "2 WC, sendo 1 banheiro adaptado para PCD",
+      "Piso em porcelanato acetinado, com possibilidade de adaptação para entrada de veículos",
+      "Forração em gesso modular branco",
+      "Iluminação com painéis de LED de alta potência",
+      "Platibanda frontal disponível para publicidade de interesse do locatário",
+      "Fachada totalmente em vidro",
+      "Recuo frontal de 7 metros, possibilitando estacionamento privativo para cada imóvel",
+      "Pavimentação frontal em paver, incluindo as calçadas"
+    ],
+    "Valor de Aluguel: R$ 12.900,00"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income",
+      "Sewer",
+      "Electric energy",
+      "Mezzanine"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu05F5+xNzQgciOEQYZCzkQugx66L6dnEtX2fwsn04pH10ZjQbZbx+rgIj7LrSmKKlaA6e+14KxliRdV+eAXxQbCMG11yrQu++0zzQYxeSlUK3wMdlU5h6waFQcSl11kZ5zyHKuL9siywTPvFPX0CJd5HR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1tf69Buv0cGyOQLQu6RsCWBxb3Eys2Ygxux0sLziKnYxODhfNjf5YEVjqjULXO2gYJbF8Y5E0NJZ8piZzC3Q4HQA0psvDSFm2HtFIpDRnQMwBoQrAx+xGGWDJWu+Wc75Tu8O-jRgSSVff7JBl9TQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0J50vRJ4zcZttslQIi6uHmk8qu43vfGhkKNpLX1sLTw0e-Td8rg97xjiKPXC0eMl6tPZtt+DHBDZ85NewXrWtjcYH1-vHyvvxnfRLZeYUoK+jMU1Tpc3ECAAL+m7EE75wyrBN7CiACDVvyjJXNlQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu19M2-ZJ+AsXpZAfRKaBjSSnm72YxY66rkCH-pz1nIPA6vzmW5zVlZgu2JGtElqBs5Nafdw3AWVUe+thGDDpYJmlAkcA-iG0lFztQ6NoTXJKzw0UsQhTwWKGarmbrAMq-niZKfXqliyrTK-lE1dSTvxHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu186lYo+3xUAqeUiZ4KdmRiY-ISK58WWshuU0q3yvJjR5+DNa+qBwrBh6vL1TVWXl75-QdEDI0pZWehReQTKZ9fFbUQMnDKgr0DGF4xJYHV-9l04qR5QlVqoU8Kez1orygD9TsLqthG7XK3tMwdlRbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 5",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Centro, em Londrina/PR. Num raio de 1,5 km há 16 escolas, 22 farmácias e clínicas, 17 mercados e padarias e 27 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.31387,
+      "lng": -51.16208,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Sesc Londrina",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": -1.97
+      },
+      {
+        "nome": "Senac",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": 1.32
+      },
+      {
+        "nome": "UNIFIL - Centro Universitário Filadélfia",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": 2.61
+      },
+      {
+        "nome": "Panvel",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": 2.41
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": 3.1
+      },
+      {
+        "nome": "Vale Verde",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": -1.9
+      },
+      {
+        "nome": "Pão Puro",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 2.4
+      },
+      {
+        "nome": "Empório Santo Pão",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 1.01
+      },
+      {
+        "nome": "Pátio San Miguel",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.5,
+        "ang": 2.45
+      },
+      {
+        "nome": "Body by Brazil",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": 1.9
+      },
+      {
+        "nome": "Bar",
+        "categoria": "Café",
+        "tipo": "lazer",
+        "km": 0.2,
+        "ang": -2.85
+      },
+      {
+        "nome": "Charcoal Steakhouse",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 3
+      },
+      {
+        "nome": "Shell",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.1,
+        "ang": -0.76
+      },
+      {
+        "nome": "China Construction Bank",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": 3.01
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": -1.89
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.5,
+        "ang": -0.42
+      }
+    ]
+  }
+}

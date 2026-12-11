@@ -1,0 +1,80 @@
+{
+  "codigo": "SI0045",
+  "origem": "https://www.tessera.imb.br/imovel/sitio-jataizinho-15-alqueires-paulista/SI0045-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Sítio",
+  "titulo": "Sítio de 15 alqueires em Jataizinho",
+  "tituloSite": "Sítio à venda, 15 alqueires paulistas por R$ 5.250.000 - Zona Rural - Jataizinho/PR",
+  "endereco": {
+    "bairro": "Zona Rural",
+    "cidade": "Jataizinho",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2025-07-19",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 5250000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 15,
+    "unidade": "alqueire",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Sítio em Jataizinho/PR",
+    "Ótimo sítio disponível a venda em Jataizinho/PR",
+    [
+      "Área total: 15 alqueires",
+      "Área plantanda: 14 alqueires",
+      "Benfeitorias: 1 casa",
+      "Terra Roxa",
+      "Localização privilegiada",
+      "Apenas 1 km da rodovia"
+    ],
+    "R$ 350.000 por alqueire"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income",
+      "Grains",
+      "Livestock",
+      "Main house"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3w89+t-+ggMo8UZZvqerheK8KWp2fuCoFu9ya3OuLOK+JLSYffl49An9qnTAH-96q1ZFtUmCVs8ZLN3TwDweailJj0BoASzr2mVYKRsfG5F0FArmilu-32hW6f800dtigqvEqLHqxm2Q47jPHBlQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2NficBK6iYhn+EBY5qV5yuwhbKX5vyJrmGU8bqOjvbV7vHQctrPwqU86OvCHQKc65VCTNZ9DWBWeNZTbBPPfo2PF0d1nWeHq0nBUaFxcTFO6BwfqkhX4QOXBrOX92FgwnyrJ9P+jgmAFLn-M2t1QPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

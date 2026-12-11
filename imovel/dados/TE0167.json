@@ -1,0 +1,66 @@
+{
+  "codigo": "TE0167",
+  "origem": "https://www.tessera.imb.br/imovel/terreno-ibipora-600-m/TE0167-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Terreno",
+  "titulo": "Terreno de 600 m² no Jardim Beltrão",
+  "tituloSite": "Terreno à Venda no centro em Ibiporã-PR",
+  "endereco": {
+    "bairro": "Jardim Beltrão",
+    "cidade": "Ibiporã",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-08-10",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 585000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 600,
+    "unidade": "m²",
+    "rotuloArea": "Área do terreno",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Terreno à Venda no Centro, Ibiporã -PR",
+    [
+      "Terreno: 600 m2",
+      "sem construção ."
+    ],
+    "Valor R$ 585.000,00",
+    "Excelente oportunidade para investimento em localização estratégica."
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxZjwOJswDECvJEycbKQk3fX1aGXyPC1nE64+aGGtrb8+sDSfMXwxK48gbf9NmKDl4xaVN4XEWchSMpkaC3BW4aEAFIA-2CynludFr5WZ0UQwgY8vUZ94XzmfpK0+F9p+QirG82GrR6LXazCE1ECNfdHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

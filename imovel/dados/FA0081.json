@@ -1,0 +1,84 @@
+{
+  "codigo": "FA0081",
+  "origem": "https://www.tessera.imb.br/imovel/fazenda-barao-de-melgaco-13-000-hectares/FA0081-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Fazenda",
+  "titulo": "Fazenda de 13.000 m² no Centro de Barão de Melgaço",
+  "tituloSite": "Fazenda de 13.000 hectares Centro - Barão de Melgaço, à venda por R$ 91.000.000",
+  "endereco": {
+    "bairro": "Centro",
+    "cidade": "Barão de Melgaço",
+    "uf": "MT"
+  },
+  "atualizadoEm": "2025-07-17",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 91000000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 13000,
+    "unidade": "m²",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Fazenda disponível a venda em Barão do Melgaço/MT",
+    "Fazenda voltada para pecuária",
+    "Possui luz elétrica, poço artesiano, sede de alvenaria,",
+    "Localizada a apenas 130 km de Cuiabá e 30 km de mimoso MT"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income",
+      "Electric energy",
+      "Caretaker",
+      "Pasture",
+      "Livestock"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1g+9-Fewgwuk8k4fJmFrHSI06qF4vzIsl2L6LLRvu3DieDlUtvVk7kb+K3fS2a2laF8Wv8-dl94a+NFSgPvU9mDH3cKgDnVok7rSoVsH2gP4gYroEZd-Ua6dpiB3VsC3SCFIc-WnTW9HanaCAFTOLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2dXwuxA2h4Mz5IAV5WD43Gk7p-Jv4ae8lmW4dbso6-L8Nz-GemEzNwUyvW2OUO87-R1QP1-HV8kbsl4fTjWcti5Jn5Yo2bQrRXNRqJobUUEgDlioCBP42DjTa+1wA8i3wH4VqKFui+HYKujMEJWLLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3k+itAy7xAmvpoAUaCHsCy++beW6925kmjP47fJnb7Gj-yhQeTB0MUUz7KrOQWCk4d5bdcgEn1lduhlaUPPbd-YMFtRjwm+gUnHbKV5aWtE2BhrwTVW+neJaorxyxsq93GfJd-7sgGtZoK5HHUFCrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2xB1-R3wQ4Vne8CAKGCgi7W2NuP5o24tVaTxazd+p7c-vLiAujc6J0A8o7XG2G974BkF9MZaht-btd2ZgGyUoqOIiFBoRaqr0jWReZ+QVht2yU1lk1zyneEcYPypn0W-3qCFsjm+gGtUJr2WXgMJclHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

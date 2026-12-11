@@ -1,0 +1,79 @@
+{
+  "codigo": "TE0143",
+  "origem": "https://www.tessera.imb.br/imovel/terreno-ibipora-250-m/TE0143-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Terreno",
+  "titulo": "Terreno de 250 m² no Condomínio Horizontal Marajoara",
+  "tituloSite": "Terreno de 250 m² Condomínio Horizontal Marajoara - Ibiporã, à venda por R$ 250.000",
+  "endereco": {
+    "bairro": "Condomínio Horizontal Marajoara",
+    "cidade": "Ibiporã",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-06-08",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 250000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null,
+    "aceitaPermuta": true
+  },
+  "medidas": {
+    "areaPrivativa": 250,
+    "unidade": "m²",
+    "rotuloArea": "Área do terreno",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Terreno à Venda em Ibiporã-PR",
+    [
+      "250m2 Totais",
+      "Excelente Localização",
+      "Próximo ao Lago Dom Pedro Zilli"
+    ],
+    "Negociação Facilitada: Aceita carro como permuta!!"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0Fkz8pU7UcXlPQmXOOUpyOczt6ox+eVlByr8pqGs-aEz-T8cdv15b4vyK7CCnKd4v5eZtw5K1hlR-ZWf0T7Aq7ZDnZz5gi9-BuVdZlKH1IF0Q4rtQ1i80q0DKqMrVg91yGKGe7f9C2lY+X4Cm51GsFHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0x+wN5To040ncYDZuSVnh6N4tipxNOIjHTL6Y3-sL6F8JzdcPnuyNpi+4faEl6tg6pKGMMXHHJwPs9aej7vebmSI0IMoCesoRuWQZdKZkZq+AAflAxQgQOXV6qNsgAynhH0Iv-XkTecUI7aPX1bC-xHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu35i7-Ar+holyeweQOLlhg6dw9jR-va8rRy5yMvym+vb+pzHQODR7YQ776+tCQ+C7bVnf8EKFh11eLZTfwKzW5ygJlNKqR7Xp2bREZZYTU9kwyEqpxVcngSGc4CI+WYC3gevBMqA9xaHHf39O3ZSRbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

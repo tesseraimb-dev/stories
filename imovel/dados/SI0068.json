@@ -1,0 +1,101 @@
+{
+  "codigo": "SI0068",
+  "origem": "https://www.tessera.imb.br/imovel/sitio-goioere-30-alqueires-paulista/SI0068-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Sítio",
+  "titulo": "Sítio de 30 alqueires em Goioerê",
+  "tituloSite": "Sítio à venda, 30 alqueires por R$ 8.300.000,00 - Zona Rural - GOIOERÊ/PR",
+  "endereco": {
+    "bairro": "Zona Rural",
+    "cidade": "Goioerê",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-12-07",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 8300000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 30,
+    "unidade": "alqueire",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "SITIO À VENDA EM GOIOERÊ/PR",
+    [
+      "Área total: 30 alqueires",
+      "Área plantio: 27 alqueires",
+      "Pasto",
+      "Barracão, curral",
+      "2 represas",
+      "Beira asfalto",
+      "Solo (0-5cm)"
+    ],
+    "Argila: 40.4g/kg",
+    "Areia: 35.3g/kg",
+    "Silte: 24.3g/kg",
+    "pH: 5.6pH",
+    "Carbono orgânico: 39.0g/kg",
+    [
+      "Precipitação (30 dias) -Total: 181.9 mm | Média diária: 5.9mm",
+      "Embargos IBAMA (Nenhum)",
+      "Desmatamento (PRODES/INPE) - Sem apontamentos após 31/07/2019"
+    ],
+    "Valor R$: 8.300.000,00 (2.000 scs)",
+    "Baseado no valor da saca da soja no dia 07/dez/2026 R$138,00."
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxwi7shU4DxukeVEGYeggwm2x7qy2+Cup0DP2pbUtoHk3M-yUtvEkb4T3JziAGejsf9-T+4MH2VlW8J0ZzfdbduKI0kO8jKLrRvgT4xaSG0EghENolJgwlnib6mhy1sp9x6KCuLbsReXaZyjXARGErMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0I5woMx+TQ4mfgpDbOEhQPawKfF6d6ZkkObva75vqra0J3jQ+nc2Ks6jKT6DEbwtLRYVPkZI2ElP7dIby77b42SFlZDjgKprHz2Yr4aG2oKhhsvrShR+GWeAbWr8GEx5CuCIfDDlRWve4TmXkZcErMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1c50dhJ6yUYq5QURoOxuCqhz4nJuPLA9lua49aPgun8yMauZZfM4qQxzfL4KV2ojPBeW8wXE3tUautIGAH7UJWYGlZ8jWmHoEGcbOFZTGhe+R0WkBtU1Xu0Y6mVzgcR4QWFC+nAqBSrRoW7CG0HGrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2ds3dN8xSYgosUCUKSisTGM2KHL3NuogUuY9rbap73kkNPyZf3F19EZ8pzdLGCshKdmds08GhhAYslaWhnMf4DbGXpbjCKgmHfPFadrQWtx7iYurkd1+ku9cqev0WwZ5zCDW9SAqzKXE6nYDVgZDrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3s96sNLvg0suPMIWLOzg3aW47KdvPGrtWK-563diI3ehcDtWpnc76AP0vGiT06Xk4pMSYMnOXt3XulcHi30A5WpHXRVvSCio1ziSIVUamhSxl8JwSBe7QOwDJ+96X8bxCKPFNnBhieREKy9BntTPLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 5",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

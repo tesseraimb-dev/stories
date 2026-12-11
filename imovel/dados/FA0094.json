@@ -1,0 +1,76 @@
+{
+  "codigo": "FA0094",
+  "origem": "https://www.tessera.imb.br/imovel/fazenda-alto-longa-14-759-hectares/FA0094-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Fazenda",
+  "titulo": "Fazenda de 14.759 m² no Bom Passar",
+  "tituloSite": "Fazenda de 14.759 hectares Bom Passar - Alto Longá, à venda por R$ 250.000.000",
+  "endereco": {
+    "bairro": "Bom Passar",
+    "cidade": "Alto Longá",
+    "uf": "PI"
+  },
+  "atualizadoEm": "2025-07-21",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 250000000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 14759,
+    "unidade": "m²",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Fazenda disponível a venda em Alto Longa/PI",
+    [
+      "Atualmente a área necessita de abertura de mata",
+      "Não possui área aproveitável ainda",
+      "No Piauí, a porcentagem da área que pode ser aberta para uso, ou seja, desmatada, varia conforme o tipo de vegetação e a localização do imóvel, seguindo o Código Florestal Brasileiro. Em áreas de floresta, a Reserva Legal deve corresponder a 80% da área do imóvel. Em áreas de cerrado, esse percentual é de 35%, e em áreas de campos gerais, 20%.",
+      "É importante ressaltar que existem exceções e regras específicas para regularização de imóveis com área rural consolidada, além de situações em que o zoneamento ecológico-econômico (ZEE) pode indicar a redução do percentual da Reserva Legal."
+    ]
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income",
+      "Water",
+      "Local reservation",
+      "Aceita pet"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3t40upK3ysJgtFEALKjmAan-ZiO4vKEoh2y9J-YhuPf797GcJ3llrEw-57qNkGPvZl4GsQiN39Da852XEDXfqS+BH8UvRyVrX--aqNCQlR0+lwTsDIL9mKUQJqnx0MbwA+bFN6dixeUXoH0AGZDQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0dF1vFW5Scmg8scZoGH5BHdxa+l1fqmm0Cc-JLmoKPH2tvQV8760NEm5qzZPgXzqplrfN8eEk17TMR4YzewdqqPP0Fu+WGom2KcbaEbSktyhTArnzNNxWDnT7b0yV86yQemCsrU8gm2a-q4KndERN1HR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

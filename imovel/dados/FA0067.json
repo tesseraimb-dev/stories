@@ -1,0 +1,121 @@
+{
+  "codigo": "FA0067",
+  "origem": "https://www.tessera.imb.br/imovel/fazenda-perobal-300-alqueires-paulista/FA0067-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Fazenda",
+  "titulo": "Fazenda de 300 alqueires em Perobal",
+  "tituloSite": "Fazenda à venda, 300 Alqueires por R$ 89.000.000 - Zona Rural - Perobal/PR",
+  "endereco": {
+    "bairro": "Zona Rural",
+    "cidade": "Perobal",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2025-05-05",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 89000000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 300,
+    "unidade": "alqueire",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Fazenda à Venda em Perobal Excelente Oportunidade para Produtores e Investidores",
+    [
+      "Área Total: 300 alqueires",
+      "Área Agricultável (planta): 245 alqueires (aproximadamente 593 hectares)",
+      "Área de Reserva Legal: 43 alqueires"
+    ],
+    "Infraestrutura:",
+    [
+      "Rede de energia elétrica presente",
+      "2 sedes administrativas com estrutura funcional"
+    ],
+    "Fácil acesso e logística facilitada",
+    "Forma de Pagamento:",
+    "Entrada + 2 parcelas",
+    "Valor: 780.000 sacas de soja",
+    "Equivalente em 05/05/2025: R$ 89.000.000",
+    "Proprietário aberto à negociação"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income",
+      "Water",
+      "Electric energy",
+      "Main house"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3hNgMJxw1IhiOMJR5Ln4Avcj6qQ1ueQrBuv6sOKp7XX1NHbe-fE0Iww07TOKl2SipdBT+0hAl58SMdTWSLHdYrYIHtWozODqn7MSpxeeEFMhS0UvR5Q7wu7X5iA1VRg-Sz-Tu3G9hSrE426AWcBFP1HR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1hK9Nc02zFno-MmU5+R5Rut8riswPe1ll+R5Mz-pKzy052mQ83F8axnz-DQHW6DjfB8HNgbb0B+avdGZDnOA4GnBHZJrhDT+necYucefU574Ag5nEsJ8wCOB8mmq2EP9ir4V9j0pSeyfIHvDmB1HrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxk269ZP6iYBiY8efOaYvQrej6K55eyzhhy7xr7NnYmAhdHmQOHXlKEdivPJOFC16ax0fs4IM0Z7PrR1ACa0Yr7ZHFR7+zSCmn3qcKsYYjdi0SwPngVXlUaCcabw6VAS-GSMNMTArRGlXqPXIlplQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu31A7u9l2iAboOw3Bq6dsQCo8cCVwNmbk0epxYzstZ3508byRObuw7wu-YXfFVmn65xBaYV3Ih5XPtdwXkS0TrmiHFVbmWK8gWHORqRPaDsJ8EQZuyxC5HC2Wpv8yXMW2y+AFOjVuAqIHJK9KnlXMLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2NlyelC5RMjvJMFZIWs5CWV+LLR9vGSvhTI+pWMkrrp9-TUA+Xy0tkZ1rDLP2a1rJJ5ZeYYF0J5QMlwHBzbB7WeMl5a-WOpgX2IS+V2QV137g5stAh52nXoVKr89Xgx2iCDMarjhSyySuX+W3ZWLLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 5",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2J35+NR3BgTkdUmc5KGjjvbzo+15PfC8Bqb95Hyv+zZ7ZrccZrxwZ4O-aysPAeSioJ8X9kkY2xXRexLfRK1Y8KgECBvvj2g+W7xXqtCUlNZxSsfrRxxmEGiT4aPxWcO3D+eCt3krCGjfJ-dOnIBGsNHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 6",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2NY84lU60YdtsMQUe+xohu6goGO7umWlh-Gwc2I+onSi8H1a9b1z9EPjq3uPAemt5c0ZoQWFUt7aNVDT0zsDo6EYFlzkjKwlF7RT+FUBlJ8xRk4pyZ3w0qjWqeGrUwanj+MV+jEqB6AZ5D2W2NzLLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 7",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu01OitZf2C80t5cWV62xnnCb4L-RvN6Wk0en27DsuYvriMSvGcfizt0P-6X9PXv2o69FaNd9HR9Xf8BwQyDpRb3eHUJhsnzQuBzKYet+aVhL1hkfrA5c7XC8XZiQ83Rv7CWAL++CqnKCT6HZHn8MMdZHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 8",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1l8ydJTtkoOuegyAKaCrDHb7KqI6Py6i323+5H8pYnf7-S6UMHgz58Q+5TIAEOPipxZWOQlPRFCZ7FQZwe0BoOjAF5BhGiUpliQf5ccW0FxziAzvhRylF6HXoK90Ac2xA6mEvL3jQKsbI-JCExfJcxHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 9",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

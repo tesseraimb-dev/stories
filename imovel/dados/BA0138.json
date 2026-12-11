@@ -1,0 +1,72 @@
+{
+  "codigo": "BA0138",
+  "origem": "https://www.tessera.imb.br/imovel/barracao-londrina-170-m/BA0138-TFZA",
+  "finalidade": [
+    "Venda",
+    "Locação"
+  ],
+  "tipo": "Barracão",
+  "titulo": "Barracão de 170 m² no Abussafe",
+  "tituloSite": "Barracão, 170 m² - venda por R$ 950.000,00 ou aluguel por R$ 6.000,00/mês - Abussafe - Londrina/PR",
+  "endereco": {
+    "bairro": "Abussafe",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-06-17",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 950000,
+    "locacao": 6000,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 170,
+    "areaTotal": 250,
+    "unidade": "m²",
+    "rotuloArea": "Área útil",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 2,
+    "vagas": 4
+  },
+  "descricao": [
+    "Excelente imóvel em região de expansão, o imóvel conta com:",
+    [
+      "170m2 construção",
+      "250m terreno",
+      "2 banheiros",
+      "Pia",
+      "Portas em vidro espelhado",
+      "Amplo espaço para melhor atendê-lo"
+    ]
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3g4jdhBzzYZstowRoicpifXj4ar1cyEsE6556OThaL68JrFTvWD94cviLH-KXWriq53YsQdA0dSbtgnFDfme77fLmZN-zWy9xrLd5peUnFuhyELtwZPxFC2ZqOiynBh+waJCujouHbVd7C4PntWPLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

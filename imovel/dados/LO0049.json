@@ -1,0 +1,69 @@
+{
+  "codigo": "LO0049",
+  "origem": "https://www.tessera.imb.br/imovel/loja-londrina-250-m/LO0049-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Loja",
+  "titulo": "Loja de 250 m² na Vila São Caetano",
+  "tituloSite": "LOJA COMERCIAL Á VENDA EM LONDRINA - PR",
+  "endereco": {
+    "bairro": "Vila São Caetano",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-05-18",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 1050000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 250,
+    "areaTotal": 536,
+    "unidade": "m²",
+    "rotuloArea": "Área útil",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "LOJA COMERCIAL Á VENDA EM LONDRINA - PR",
+    [
+      "Área de Terreno: 536 m2",
+      "Testada: 15 m",
+      "Área de construção: 250 m2"
+    ],
+    "Obs. Locado atualmente por: R$ 3.500,00 mensais"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2g8yMo3-BMblcgAeo6ehnCf+aK7yYa4nBq-wK7OrY7JzcT6Vd7HyN4m67TtLHebnpllSc4LEFhSadRqHSe0T46qHHkN-mS9t3fNTbdJXk1-+D02gBx69EeDfqL27Vdh9Si-DMvatDKofKr9O1FBPv9HR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

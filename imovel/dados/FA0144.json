@@ -1,0 +1,82 @@
+{
+  "codigo": "FA0144",
+  "origem": "https://www.tessera.imb.br/imovel/fazenda-santa-cruz-de-monte-castelo-78-alqueires-paulista/FA0144-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Fazenda",
+  "titulo": "Fazenda de 78,21 alqueires no Centro de Santa Cruz de Monte Castelo",
+  "tituloSite": "Fazenda de 78 alqueires paulista Centro - Santa Cruz de Monte Castelo, à venda por R$ 15.650.000",
+  "endereco": {
+    "bairro": "Centro",
+    "cidade": "Santa Cruz de Monte Castelo",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-06-16",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 15650000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 78.21,
+    "unidade": "alqueire",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Área a venda em Santa Cruz do Monte Castelo",
+    [
+      "Área total: 78,21 alqueires",
+      "Área aproveitável: 62,21 alqueires",
+      "Sem benfeitorias",
+      "Fácil acesso"
+    ]
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para obter mais informações ou agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income",
+      "Water",
+      "Electric energy",
+      "Pasture",
+      "Livestock"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2R+6Isw1xM7k5JITLOvgQO-goOX7s-C9Em2orKJ5qLhyJqnVZn+59wdjKnNEE6otfA-Q+YFaW1dZMlqd0OzZ6GRPSJmsmOgrGTtYrRGHUEOjg4elBFn41CTULS0-GAf5BCpKO+BrS6Hdfq3M3xlQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0REiPJn5BBgz9FCbp6Dhzjf7oKG2vW59HXL6bnXlO79jPnCA5vnxrgvjI7eHVqrmIJ4Wet3A2lIP8ZkTCXvY93aJmdvoyORgV+XZZ4dRlsM4hAulktCyQbhb5my0EEe0i2qAsTf73G7U47BBgVlQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1dZyddZvw4uj+xJQ6G1myO30YeG2-e1jWehx8-surj31efUbOj486I88oGoT0OCvJxnSOEXaVBbYtFCRhbaZZe8YElOkhCnnVuVH75CY1VSgV4DqTUN21ieXYSOxXgM0hC5DfTotHGwXvHfAw1lQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

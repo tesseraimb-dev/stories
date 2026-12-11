@@ -1,0 +1,79 @@
+{
+  "codigo": "TE0204",
+  "origem": "https://www.tessera.imb.br/imovel/terreno-ibipora-750-m/TE0204-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Terreno",
+  "titulo": "Terreno de 750 m² no San Rafael",
+  "tituloSite": "Terreno Comercial à venda, 750 m² por R$ 820.000 - San Rafael - Ibiporã/PR",
+  "endereco": {
+    "bairro": "San Rafael",
+    "cidade": "Ibiporã",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-11-10",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 820000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 750,
+    "unidade": "m²",
+    "rotuloArea": "Área do terreno",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Terreno Comercial à Venda Av. Londrina, Ibiporã/PR",
+    "750 m² | Plano | Amplo | Excelente localização",
+    [
+      "Área total: 750 m² de terreno plano, sem necessidade de terraplenagem",
+      "Uso ideal: construção de sede empresarial, barracão comercial",
+      "Localização estratégica: na Av. Londrina, próximo à saída para Londrina acesso rápido e direto à principal rota da região",
+      "Terreno plano e amplo: facilita o projeto arquitetônico, a implantação de pátio de manobras e a circulação de veículos",
+      "Vocação comercial: via de grande fluxo, com boa visibilidade e exposição da marca",
+      "Acesso facilitado: proximidade do eixo IbiporãLondrina, favorecendo logística, clientes e colaboradores"
+    ]
+  ],
+  "avisoDescricao": null,
+  "caracteristicas": {
+    "Imóvel": [
+      "Income",
+      "Sewer",
+      "Water",
+      "Electric energy"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu115-fs24TEhjcgCeIbuhjHZ4KSP94mholqx-L7Tno--xcnxBZ3Z0aI83vXMAFySj5x7R+YHHB5DdusqXCCyfJuSPXkBqSvQ-VydF5JLUVhpwCAerBJixFKdQbb1xWxv1R2AAPHThn6uSYS4WW4DHrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2tI7d5s6g8lqtYuZOOVvwqb57LF4vihgR6tyJDrpZP8i-SvZOPvkZ4gj4P9A0+XqpdGedUZEUdaWflUaBHKQcKObV51jWmyq2PCH4J2SmRb7T4Mkz13mVmcYpv3y0wUxiyDJfzk8RWiXZvRLnV3PLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

@@ -1,0 +1,73 @@
+{
+  "codigo": "BA0063",
+  "origem": "https://www.tessera.imb.br/imovel/barracao-londrina-344-m/BA0063-TFZA",
+  "finalidade": [
+    "Locação"
+  ],
+  "tipo": "Barracão",
+  "titulo": "Barracão de 344 m² no Indústrias Leves",
+  "tituloSite": "Barracão para alugar, 344 m² por R$ 4.970,00/mês - Indústrias Leves - Londrina/PR",
+  "endereco": {
+    "bairro": "Indústrias Leves",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-10-29",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": null,
+    "locacao": 4800,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 344,
+    "unidade": "m²",
+    "rotuloArea": "Área útil",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 2,
+    "vagas": 0
+  },
+  "descricao": [
+    "Barracão Comercial em Londrina, PR - Parque Industrial",
+    "Descrição do Barracão Comercial em Londrina, PR - Parque Industrial",
+    "Excelente oportunidade para sua empresa! Este barracão comercial está localizado no renomado Parque Industrial de Londrina e oferece uma estrutura funcional e bem planejada.",
+    "Características do Imóvel:",
+    [
+      "Área Construída: 344m², proporcionando um espaço amplo e versátil.",
+      "Escritório: Um escritório integrado ao barracão, ideal para gerenciar suas operações com conforto e praticidade.",
+      "Banheiros: Dois banheiros bem posicionados, atendendo às necessidades de funcionários e visitantes.",
+      "Localização: Situado no Parque Industrial de Londrina, uma área estratégica para atividades industriais e comerciais, com fácil acesso a principais vias da cidade."
+    ]
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Sewer",
+      "Electric energy",
+      "Breakfast nook"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxlCiuxuzz0ikZAyXoiRjRS20Nm459GahhSSyK-tr5Pbyvvbc9-h9I0Q6ar6VwPzkIBVYNAIGBtmffd7ekzYQomZGngLkjuguEPobbFKHFNo5jMYgEdZ9kmWcMGC3FE5hS+UU9LcsgKwfIXULVt1QPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

@@ -1,0 +1,165 @@
+{
+  "codigo": "CA0251",
+  "origem": "https://www.tessera.imb.br/imovel/casa-ibipora-3-quartos-135-m/CA0251-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Casa",
+  "titulo": "Casa com 3 quartos no Jardim Beltrão",
+  "tituloSite": "Casa à Venda no Centro, Ibiporã -PR",
+  "endereco": {
+    "bairro": "Jardim Beltrão",
+    "cidade": "Ibiporã",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-08-10",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 350000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 135,
+    "areaTotal": 253,
+    "unidade": "m²",
+    "rotuloArea": "Área construída",
+    "rotuloAreaTotal": "Área do terreno",
+    "quartos": 3,
+    "suites": 0,
+    "banheiros": 2,
+    "vagas": 0
+  },
+  "descricao": [
+    "Casa à Venda no Centro, Ibiporã -PR",
+    [
+      "Terreno: 253m2",
+      "Construído: 135m2",
+      "3 Quartos",
+      "2 Banheiros",
+      "Sala",
+      "Cozinha",
+      "Despensa",
+      "Garagem"
+    ],
+    "Valor R$ 350.000,00",
+    "Excelente oportunidade para investimento em localização estratégica."
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Sewer",
+      "Water",
+      "Electric energy",
+      "Despensa"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0g39d9A1y0xkPUja+GgvHWo4aCv3fXJkUS116L5hJLE0MPhRuju+Yw-6ZnzCU+Oqo5ad+U7BG1UUO1eGDezfI2LN0hIrg68ilrqcKJFbnNW8yIJmQxZ4l-lVr+s5xschiuqEP3RkHWgYZLrDVANHrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "planta": {
+    "ilustrativa": true,
+    "gerada": true,
+    "peDireito": 2.8,
+    "comodos": [
+      {
+        "nome": "Estar e jantar",
+        "tipo": "social",
+        "x": 0,
+        "y": 0,
+        "w": 8.6,
+        "h": 5.5
+      },
+      {
+        "nome": "Cozinha",
+        "tipo": "servico",
+        "x": 0,
+        "y": 5.5,
+        "w": 8.6,
+        "h": 1.8
+      },
+      {
+        "nome": "Área de serviço",
+        "tipo": "servico",
+        "x": 0,
+        "y": 7.3,
+        "w": 3,
+        "h": 2.4
+      },
+      {
+        "nome": "Despensa",
+        "tipo": "servico",
+        "x": 3,
+        "y": 7.3,
+        "w": 1.8,
+        "h": 2.4
+      },
+      {
+        "nome": "Banho social",
+        "tipo": "banho",
+        "x": 4.7,
+        "y": 7.3,
+        "w": 2.4,
+        "h": 2.4
+      },
+      {
+        "nome": "Lavabo",
+        "tipo": "banho",
+        "x": 7.1,
+        "y": 7.3,
+        "w": 1.5,
+        "h": 2.4
+      },
+      {
+        "nome": "Circulação",
+        "tipo": "circulacao",
+        "x": 8.6,
+        "y": 0,
+        "w": 0.7,
+        "h": 9.6
+      },
+      {
+        "nome": "Quarto 1",
+        "tipo": "intimo",
+        "x": 9.4,
+        "y": 0,
+        "w": 4.3,
+        "h": 3.2
+      },
+      {
+        "nome": "Quarto 2",
+        "tipo": "intimo",
+        "x": 9.4,
+        "y": 3.2,
+        "w": 4.3,
+        "h": 3.2
+      },
+      {
+        "nome": "Quarto 3",
+        "tipo": "intimo",
+        "x": 9.4,
+        "y": 6.4,
+        "w": 4.3,
+        "h": 3.2
+      }
+    ]
+  },
+  "fotosRemotas": true
+}

@@ -1,0 +1,90 @@
+{
+  "codigo": "SI0064",
+  "origem": "https://www.tessera.imb.br/imovel/sitio-assai-6-hectares/SI0064-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Sítio",
+  "titulo": "Sítio de 5,7 m² em Assaí",
+  "tituloSite": "Sítio de 6 hectares Zona Rural - Assaí, à venda por R$ 700.000",
+  "endereco": {
+    "bairro": "Zona Rural",
+    "cidade": "Assaí",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-09-28",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 700000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 5.7,
+    "unidade": "m²",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Sítio a venda",
+    "Área total: 5.7 hectares",
+    "Area agricultável: 5.3 hectares.",
+    "Benfeitorias: casa, energia trifásico, poço artesiano, tuia, estufa, chiqueiro, pomar.",
+    "Qualidade de solo:",
+    [
+      "Argila: 36.9g/kg",
+      "Areia: 23.2g/kg",
+      "Silte: 39.9g/kg",
+      "pH: 5.5pH",
+      "Carbono orgânico: 32.3g/kg"
+    ],
+    "Obs: arrendado por 45 sacas por alqueire",
+    "R$ 650.000,00"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Water",
+      "Electric energy",
+      "Grains",
+      "Pasture",
+      "Livestock",
+      "Main house",
+      "Stable",
+      "Orchard",
+      "Local reservation",
+      "Barn",
+      "Aceita pet"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2JD14h22Cosns8+f6CF5iqj2byJ6tqUvUuapKT6nLeL-vn2ZJns9Z8a9vPoHweQmKhqRs4ZMEc8TsJHaETAWraZECZSvAWuglrUROt5ZHJb9iYLyUgByVKcB8H33AcHxRiqMuPJkwvUR524JEFmDt1HR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxxcy+929D0zzfEiZ4Xm4A6WjrqM+uerl364pbza4ZrE5eX1Df-04YQn-4XLTVyXn7R5ZdcAAktXXOghVwLOY5W+B2lDnGG2+knPYpV0WEZ75Q5ooj0B4XywYaDzyQ8d9AG3L-Tnqmuzc4vqGhlVTbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

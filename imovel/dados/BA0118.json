@@ -1,0 +1,73 @@
+{
+  "codigo": "BA0118",
+  "origem": "https://www.tessera.imb.br/imovel/barracao-londrina-800-m/BA0118-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Barracão",
+  "titulo": "Barracão de 800 m² no Alpes",
+  "tituloSite": "BARRACÃO PARA VENDA EM LONDRINA-PR",
+  "endereco": {
+    "bairro": "Alpes",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-03-05",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 3000000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 800,
+    "areaTotal": 1100,
+    "unidade": "m²",
+    "rotuloArea": "Área útil",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 1,
+    "vagas": 4
+  },
+  "descricao": [
+    "BARRACÃO PARA VENDA EM LONDRINA-PR",
+    [
+      "Terreno: 1100 m²",
+      "Construção: 800 m²",
+      "1 banheiro",
+      "4 vagas na garagem"
+    ],
+    "Rua Antônio Piovesan - Jardim dos Alpes - Londrina PR",
+    "Valor da locação: R$ 15.000,00"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Sewer",
+      "Water",
+      "Electric energy"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0hn1dJx4wYxzZYhQKKPsjS327+E2taGt0LPxIKK5ZT36cm6Ue7ckblv-qfMIlyT66x1QeElI3p0efF9HBe7Q5eZPElsgCOd43zocr5fE1hr8h0Sqi154UDnVqqqymAU3zuPFqyCqByLc4PMXBlyOrtHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

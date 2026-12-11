@@ -1,0 +1,70 @@
+{
+  "codigo": "TE0118",
+  "origem": "https://www.tessera.imb.br/imovel/terreno-ibipora-1-081-m/TE0118-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Terreno",
+  "titulo": "Terreno de 1.081 m² no Royal Boulevard Residence & Resort",
+  "tituloSite": "Terreno à venda, 1081 m² por R$ 1.459.000,00 - Royal Boulevard Residence & Resort - Ibiporã/PR",
+  "endereco": {
+    "bairro": "Royal Boulevard Residence & Resort",
+    "cidade": "Ibiporã",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-07-17",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 1459000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 1081,
+    "unidade": "m²",
+    "rotuloArea": "Área do terreno",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Terreno exclusivo à venda no Royal Boulevard Residence & Resort, com 1.081,4 m², ideal para quem busca construir com espaço, sofisticação e qualidade de vida em um dos condomínios mais valorizados de Ibiporã.",
+    "O condomínio oferece infraestrutura completa de lazer e segurança, proporcionando conforto e tranquilidade para toda a família. Conta com portaria e segurança 24 horas, piscinas adulto e aquecida coberta, academia equipada, quadras esportivas, campo de futebol, salão de festas, espaço gourmet, playground, salão de jogos, trilhas e amplas áreas verdes preservadas.",
+    "Uma excelente oportunidade para investir ou construir a casa dos sonhos em um ambiente exclusivo, seguro e com fácil acesso a Londrina e região.",
+    "Condições especiais de compra, com possibilidade de parcelamento"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Exchange",
+      "Alarme",
+      "Sewer",
+      "Electric gate",
+      "Water",
+      "Electric energy"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtux8834NB+jojzJFCTePjuBe55I6o5I258X6KpKjWvZrb0fimRt-994Y98K-6NVKNooVof9YKCW1zRLlLZDWyYZ+kLVlvkxjTi1fUHqliHG1Y1Vl3tRdXxHWBWKeCrF5p+R+9Ntj+hySxcou5PkdVOvhHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

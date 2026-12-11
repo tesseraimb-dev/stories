@@ -1,0 +1,177 @@
+{
+  "codigo": "CA0137",
+  "origem": "https://www.tessera.imb.br/imovel/casa-ibipora-3-quartos-100-m/CA0137-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Casa",
+  "titulo": "Casa com 3 quartos, 1 suíte no Residencial Malibu",
+  "tituloSite": "Casa com 3 dormitórios à venda, 100 m² por R$ 450.000 - Residencial Malibu - Ibiporã/PR",
+  "endereco": {
+    "bairro": "Residencial Malibu",
+    "cidade": "Ibiporã",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2024-10-23",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 450000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 100,
+    "areaTotal": 200,
+    "unidade": "m²",
+    "rotuloArea": "Área construída",
+    "rotuloAreaTotal": "Área do terreno",
+    "quartos": 3,
+    "suites": 1,
+    "banheiros": 1,
+    "vagas": 2
+  },
+  "descricao": [
+    "Excelente casa de esquina à venda no Residencial Malibu, em Ibiporã!",
+    "Este imóvel oferece 3 quartos, sendo 1 suíte que se abre para um charmoso jardim de inverno. As salas de estar e jantar são integradas, proporcionando um espaço amplo. A cozinha é funcional e prática. Conta ainda com uma área de serviço bem planejada e uma garagem com espaço para 2 carros, garantindo comodidade e segurança."
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income",
+      "Interphone",
+      "Sewer",
+      "Electric gate",
+      "Water",
+      "Electric energy",
+      "Cozinha",
+      "Laundry room",
+      "Laundry room br",
+      "Porcelanato"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3Z97ox89CZlj-UVVpyxtXid8t2I7t6eqEOr06P6rbPVxZj4ff3d+a09+LauEnWnvbd0Qf0Fb2RbR-NmHBzlBp2iE0J8vGaRjRWIQeMacUVXzRoYkzNJmwumfaee9VE2wwb-JtLfkiKQar38CERDQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1xBwf9A7w4Eq9E5VYHmgDbC1LW13se09kap3IKOmYz-6P-2BOrb0II4iaHhPwOburZPWsUIaXprQPRobETLfqm8FXRevTanq2X3X6JKbFFM2i8rqhJW-lvkUoKB2gca5SS9Js+D83WvS6vIC3t-CrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu044-d1C50oyqsk7d+WkpXOp9YKMv8+oohWa9LLulrCBx-7CYfbyzpEa34HLHWa9rp9gaN8CKBpSYbB-dTL2eKuMBGB+kj6QnWTJZZl9fkdZ3R9umzJqyWaFU8WDqwQp8g61OuLVijzJQpjoJQR4RbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1Yi6PxI4xEAn802bpmipiWa36qPv+i6sE6786iOr7qC-vLSZffU870-9ZztPULziqxFeuV+Hkp3W-NUQBm2VLWgYEMAsgS2iRj8VetrHXdc9VANwC9-332pB4qxqwVq3CapKen7hgmGQvzMDW5+TbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxo29PllvhkPtpMmBa3is3mh1KG-wvaF8xuQ8pKHjb-4ztHOB57Q770f4LzxEgOJsrU8TNI7LX4iVtBlZ03uWq2HDSh8+CC8nl3Ha5hGHkN47lAXkjhrzgGYB7z8+1gf0DqXMd368h6nE4LbXAJSDrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 5",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1h9yfUw9hQJnPYmGe+0u3Og4aqUzPWljXvLyszvv6OC9unAV5z617sv0IL+TXyKuZxfXNMgEFpWfthBHSX0W4m4O0FfpWbU-3j6deVqH0BP3RBvqhgNnHqHQ6Ky1HoggBqcC-LVhA2zYrjlUGdhHrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 6",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "planta": {
+    "ilustrativa": true,
+    "gerada": true,
+    "peDireito": 2.8,
+    "comodos": [
+      {
+        "nome": "Garagem (2 vagas)",
+        "tipo": "externo",
+        "x": 0,
+        "y": 0,
+        "w": 6.1,
+        "h": 4.3
+      },
+      {
+        "nome": "Estar e jantar",
+        "tipo": "social",
+        "x": 0,
+        "y": 4.3,
+        "w": 6.1,
+        "h": 5.6
+      },
+      {
+        "nome": "Cozinha",
+        "tipo": "servico",
+        "x": 0,
+        "y": 9.9,
+        "w": 6.1,
+        "h": 1.8
+      },
+      {
+        "nome": "Área de serviço",
+        "tipo": "servico",
+        "x": 0,
+        "y": 11.7,
+        "w": 6.1,
+        "h": 0.8
+      },
+      {
+        "nome": "Circulação",
+        "tipo": "circulacao",
+        "x": 6.1,
+        "y": 4.3,
+        "w": 0.9,
+        "h": 8.3
+      },
+      {
+        "nome": "Suíte master",
+        "tipo": "intimo",
+        "x": 7,
+        "y": 4.3,
+        "w": 3.8,
+        "h": 4.3
+      },
+      {
+        "nome": "Banho master",
+        "tipo": "banho",
+        "x": 10.7,
+        "y": 4.3,
+        "w": 1.3,
+        "h": 4.3
+      },
+      {
+        "nome": "Quarto 2",
+        "tipo": "intimo",
+        "x": 7,
+        "y": 8.6,
+        "w": 5.1,
+        "h": 2
+      },
+      {
+        "nome": "Quarto 3",
+        "tipo": "intimo",
+        "x": 7,
+        "y": 10.6,
+        "w": 5.1,
+        "h": 2
+      }
+    ]
+  },
+  "fotosRemotas": true
+}

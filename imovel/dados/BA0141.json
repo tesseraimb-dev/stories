@@ -1,0 +1,92 @@
+{
+  "codigo": "BA0141",
+  "origem": "https://www.tessera.imb.br/imovel/barracao-ibipora-320-m/BA0141-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Barracão",
+  "titulo": "Barracão de 320 m² no Jardim Beltrão",
+  "tituloSite": "Barracão à venda, 320 m² por R$ 1.700.000,00 - Jardim Beltrão - Ibiporã/PR",
+  "endereco": {
+    "bairro": "Jardim Beltrão",
+    "cidade": "Ibiporã",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-06-23",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 1700000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 320,
+    "areaTotal": 420,
+    "unidade": "m²",
+    "rotuloArea": "Área útil",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "BARRACÃO COMERCIAL À VENDA IBIPORÃ/PR",
+    "Localização privilegiada na Avenida Prefeito Mário de Menezes, em Ibiporã/PR.",
+    "Características do imóvel:",
+    [
+      "Terreno com 420 m²",
+      "Salão comercial com 282 m²",
+      "Mezanino com 39,60 m²",
+      "Amplo espaço interno para armazenamento, indústria, logística ou comércio",
+      "Escritório instalado",
+      "2 banheiros (masculino e feminino)",
+      "Pé-direto alto, ideal para operações comerciais e industriais",
+      "Fácil acesso para carga, descarga e circulação de veículos"
+    ],
+    "Diferenciais:",
+    [
+      "Excelente localização em região de grande desenvolvimento",
+      "Estrutura pronta para empresas, distribuidoras, oficinas e centros de operação",
+      "Imóvel bem conservado e com ótima área útil",
+      "Fachada ampla e de fácil visualização"
+    ],
+    "Valor para venda conjunta: R$ 3.400.000,00",
+    "Excelente oportunidade para quem busca um imóvel comercial amplo, funcional e estrategicamente localizado em Ibiporã."
+  ],
+  "avisoDescricao": null,
+  "caracteristicas": {
+    "Imóvel": [],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3hB-Ikwww0jlc0pYKOXkCuOhaGM+oqiqU62yLn7nemA1vrBeYLp5qlkzpzEIgOjqpx5Xcwea0R+O9AjSg7zYtmMBWN8mGashkrfFbxLXTpUwV8WzQh7zWWXXsKm2l11hHiYEePKmDKTSvzbC3wFSbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu21a-eNeuy5uz+E8WqKSrA2B9KeqvfKXo2Kz9a73+pzJ-pzGYJf+0a0-+KO2PU6wrLBYT4QmKUFGWdtXYTzVA9qvB3sMkjPVukL0Cr9EWjtShFk3n0d6zWCVQKKuxWYK4CWBUsyDuHOVfZvcMHF9JN1HR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1w--N9V5EsXueAmQbqDh3af1LjJ-u7D93+2-Mz4uan375v0Uerzk68047LYEUy8j4VOf4d3AWRlONVcdxbpZd25Inl8oD+3nUmQRuVxRG1kxzMXgFJrzkafdJm89mQfwnGGOamBiCSnSqTCW1N1QPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

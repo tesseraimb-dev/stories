@@ -1,0 +1,76 @@
+{
+  "codigo": "BA0103",
+  "origem": "https://www.tessera.imb.br/imovel/barracao-londrina-650-m/BA0103-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Barracão",
+  "titulo": "Barracão de 650 m² no Coliseu",
+  "tituloSite": "Barracão à Venda – Av. Winston Churchill",
+  "endereco": {
+    "bairro": "Coliseu",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-01-12",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 3500000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 650,
+    "areaTotal": 784,
+    "unidade": "m²",
+    "rotuloArea": "Área útil",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 3,
+    "vagas": 0
+  },
+  "descricao": [
+    "Av. Winston Churchill",
+    "Terreno: 784 m²",
+    "Área construída: 650 m²",
+    "Configuração do imóvel:",
+    "3 salas de escritório no térreo com banheiro",
+    "Mezanino de 50 m² com banheiro",
+    "2 vestiários",
+    "Pé-direito: 9 metros",
+    "Inquilino antigo e idôneo",
+    "Imóvel locado por R$ 12.500,00"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Sewer",
+      "Water",
+      "Electric energy",
+      "Cloakroom",
+      "Escritório"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1ZW3c9KzDQ-iMQEUp-h5CaGx6u2xZKFrW6qoszppa-80s7Idsbj7p8E2-62DHKgvPBrS40lHnFeVspXRwPDW4egYCdRswmlhUvjSb8fdDVF6CU8shpXn1HjR4W89w8hxw-4Fd7aln+WT6zkBmRROOZHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

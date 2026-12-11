@@ -1,0 +1,101 @@
+{
+  "codigo": "BA0124",
+  "origem": "https://www.tessera.imb.br/imovel/barracao-ibipora-450-m/BA0124-TFZA",
+  "finalidade": [
+    "Locação"
+  ],
+  "tipo": "Barracão",
+  "titulo": "Barracão de 450 m² no Contorno Norte",
+  "tituloSite": "Barracão para alugar, 450 m² por R$ 9.000,00/mês - Contorno Norte - Ibiporã/PR",
+  "endereco": {
+    "bairro": "Contorno Norte",
+    "cidade": "Ibiporã",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-08-26",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": null,
+    "locacao": 9000,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 450,
+    "areaTotal": 900,
+    "unidade": "m²",
+    "rotuloArea": "Área útil",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 2,
+    "vagas": 0
+  },
+  "descricao": [
+    "Barracão comercial/industrial estratégico com 450m² de área construída, ideal para empresas que buscam logística eficiente e localização privilegiada. O imóvel conta com 8 metros de pé-direito, proporcionando excelente aproveitamento vertical para armazenagem, operação industrial e logística.",
+    "Possui doca para carga e descarga, facilitando o fluxo operacional e oferecendo mais agilidade no recebimento e expedição de mercadorias. Conta ainda com poço artesiano, garantindo autonomia e redução de custos operacionais.",
+    "Localizado em ponto estratégico no principal funil de acesso ao Norte Pioneiro do Paraná, com fácil e rápido acesso à Londrina e às principais rodovias da região, tornando-se uma excelente oportunidade para centros logísticos, distribuidoras, transportadoras e empresas do setor industrial.",
+    "Estrutura preparada para potencializar a operação da sua empresa em uma das regiões mais estratégicas do Paraná."
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Interphone",
+      "Sewer",
+      "Water",
+      "Electric energy",
+      "Breakfast nook",
+      "Dock"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu34+8-ZToxkRv-AbWZju43aOxaq59YiX-RusybyKv5X4kJ3VVuvf7Ztm0q7+P0GRjplkRcYLDEt4ZdZFFQ3waICqM1tBjBzSv16QVJthYVt-1S8eqlJR4R7heaax0wY++RyJBevvtiGeb6TnAkdORbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxZN9NQ291Ibvvsca4+Yozai5KOM1saftk64pp71r6jA+Jj8dsmbkZgT+5SjAEWotIh5cdZ9KVxJS-BYfj7adKGeGyNOriOGqnLqcLdaZmtZ+F8bvyhbyQSjXbj1p1wrnn6MIPidjXSna73eGFt8CM1HR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1xg3Ph+tycZqZcgQLHnpjaO2bSVvfi6sliS25Ppv5jx-MDhevXw2pAvj-boLVSCqa9AG+YOEFF+PthgGSzRBJajB3kO-BCMvX6ccYpxGlAM3w4ykhtJ6HK8bKiqyX0L2Tq5TtzWqRmhXvDAOnprPLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu35F-dZO4REhgsA1a+S-4juF4q+zwdCXtHSa5s36v+7wzvPfUNrVmJ9v7p-eE2CpnaF8fMQmP29VPsNdHBbRWYPQeV9Ipgmu+GHxfaNHU2YKxyM8iwUN-QeBRIOO1H8z63C9IdOCoyjUdKXLXg0NFrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0NG8-ww1xMJmesgX5OOjAuN56WOwM2hlx+s5rz0gq3ihOLgcO3h7I0R-6vCSkGpnqJsSIcoMhxTZ-QkXifbWL24JiRAvgeuqF7mTaRacnZq3z0Tmjpvywu-e4qU3V0++hq5N6nEpQqsff-oWX9ySO9HR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 5",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0hF6e823wgHqJQQf7KC5ATY87+q9tqdvhmQ0ojWpLSB+PLlUJuE1JhllKvWGwGsuadZH-w4AX8if+pdfUC0bYmlAk8Agxuy92nQFuRXU1tJhSUtjjxplUaeWKmw50E69xGcG-+Dty6FHZLXHEBtL99HR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 6",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0JM3YM2vCAnl+wbTZ6HmQKa2aau9-W0pkStpaGKlOnB6+rEZNeFxrwg2q-wCWahlJ4-ScI9AkdgX8NcRk3LeKnZEURdmDuKv13fb5lJZl1w7T0+sE8KzWmABsWy0WcehTz7ENT-gAyeco73C01+GrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 7",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

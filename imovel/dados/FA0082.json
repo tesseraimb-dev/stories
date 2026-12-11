@@ -1,0 +1,95 @@
+{
+  "codigo": "FA0082",
+  "origem": "https://www.tessera.imb.br/imovel/fazenda-ortigueira-159-alqueires-paulista/FA0082-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Fazenda",
+  "titulo": "Fazenda de 159 alqueires em Ortigueira",
+  "tituloSite": "Fazenda à venda, 159 alqueires paulistas por R$ 22.000.000 - Zona Rural - Ortigueira/PR",
+  "endereco": {
+    "bairro": "Zona Rural",
+    "cidade": "Ortigueira",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2025-07-17",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 22000000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 159,
+    "unidade": "alqueire",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Propriedade a venda em Ortigueira/PR",
+    "Área total: 159 alqueires",
+    "106 alqueires em pasto",
+    "13 divisões de pasto",
+    "Toda em pasto",
+    "A propriedade conta com duas casas em alvenaria, em ótimo estado de conservação, todas com infraestrutura completa e duas casas simples em madeira;",
+    "Barracão tipo garagem para automóveis;",
+    "Mangueira coberta completa com tronco, embarcador e balança, algumas repartições conta com bebedouros naturais, outras em concreto e cocho de sal coberto, com galpão anexo à mangueira para arreamento de animais, armazenamento de remédios para animais, sal e ferramentas em geral;",
+    "Energia elétrica monofásica; um poço artesiano com central de distribuição de água com reservatório de água em caixas PVC e dez mil litros;",
+    "Bomba d'água nas nascentes para escoamento até a sede; cercas de alta qualidade, com arame liso e madeira tratada, e parte em arame farpado;",
+    "Maioria brisantão;",
+    "Porteiras em madeira;",
+    "Estrada exclusiva da propriedade de boa qualidade,",
+    "Aproximadamente seis alqueires de plantio de eucalipto com média de sete anos;",
+    "Várias represas de pequeno, médio e grande portes"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income",
+      "Water",
+      "Electric energy",
+      "Pasture",
+      "Livestock"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu35u+fJHuQoFnfZHa4-nvBmB4t6O48aonlWS1I7cpIyK0v--euv99KoSzLX1PW+ckZZDYcE+HXwhNtskQAH1frChPyZyqRK9hlXxE51FXmlrxC0yjxtfynHkYbiS2VMe9xalDcL1oD-TUJL4HWVjOLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2FQ3sxT5Bw9nsg4Tq6GvAejwrXMvNi48GKQ4ZPWv7KD6v2heeWO4t4+yI7UKX+r9qxZQus+Yht8d+Z4QlmwaIusJmBwjDagt372H7FvUlJQhRs+sRx150mHQL+s2mk69xudBP-HlDGtT-vBWk19FrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0U9-os+xEsvn-dCDJPg7XCezI6b2YvErUTNya3GuILy7cD8GerhlYIOibHDL2K3roNvb+AALWkpTrVAfAb3A9ekNntUpnySgEDNSuBPQW5pzhsZwEZp9VahRqm89FFv0nmSJ-SCpxywb-DEPUx7SbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0U+jdBO5h4VrY8DTIWupCeb2Yqx5pKh8kCz-Yrbj47l6OXeWMfuyKM55r-1DXjwsoxOR-k6HUAmWddzaTjlRZamE0UPphK0r1vATLwdckEQ8woszD0A-wWkZrWM-Rsd9if7Mvr19y6FdK79UQFWMLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

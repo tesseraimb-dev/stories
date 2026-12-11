@@ -1,0 +1,77 @@
+{
+  "codigo": "BA0047",
+  "origem": "https://www.tessera.imb.br/imovel/barracao-ibipora-1-000-m/BA0047-TFZA",
+  "finalidade": [
+    "Locação"
+  ],
+  "tipo": "Barracão",
+  "titulo": "Barracão de 1.000 m² no Contorno Norte",
+  "tituloSite": "Barracão para alugar, 1000 m² por R$ 15.000,00/mês - Contorno Norte - Ibiporã/PR",
+  "endereco": {
+    "bairro": "Contorno Norte",
+    "cidade": "Ibiporã",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-08-26",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": null,
+    "locacao": 15000,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 1000,
+    "areaTotal": 1700,
+    "unidade": "m²",
+    "rotuloArea": "Área útil",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0,
+    "frente": 20
+  },
+  "descricao": [
+    "Oportunidade Única: Barracão Industrial no Contorno Norte em Ibiporã, PR",
+    "Detalhes do Barracão:",
+    [
+      "Área Total de 1700m²: Sendo 1000m² de Construção + 700m² de Doca",
+      "20 Metros de Frente",
+      "15 metros em doca",
+      "5 metros em rampa",
+      "Localização Privilegiada: Situado no Contorno Norte, este barracão possui uma localização estratégica que facilita o acesso a importantes vias de transporte, como a PR 862"
+    ]
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Dock"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu19u0tN0vi4BmckSX4eH5nGV-4+s6s+GskaU0Y7OiIzk2dKkBoL-0Jxl3I3+TAWD4qlHfdkhaW1wVbN9WQXqB5yKOEUJmGWClhXOTZt0UlF89lw4vBJ-4UqwfIqF1kIghS+oAsnklymoe6HFDnJbHrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu31CgN9IvTgcmMw5Z56H5BWjhrizyPyatkKho8nqo4r80drNVdbv65k98bD+KFvpl7FJYfoDF31ZWfRjewX2QoamHCV+hCGTonuRbqN+X2pujlAVkRBo-Hq3Wp++qnA85C2kVajSihWFUv-cOgADNLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

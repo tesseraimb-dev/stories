@@ -1,0 +1,98 @@
+{
+  "codigo": "FA0118",
+  "origem": "https://www.tessera.imb.br/imovel/fazenda-zacarias-113-alqueires-paulista/FA0118-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Fazenda",
+  "titulo": "Fazenda de 113 alqueires em Zacarias",
+  "tituloSite": "Fazenda à venda, 113 alqueires por R$ 29.500.000 - Zona Rural - Zacarias/SP",
+  "endereco": {
+    "bairro": "Zona Rural ",
+    "cidade": "Zacarias",
+    "uf": "SP"
+  },
+  "atualizadoEm": "2025-08-12",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 29500000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 113,
+    "unidade": "alqueire",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Fazenda a venda em Zacarias/Sp",
+    "Área total: 113 ALQUEIRES",
+    "Área em cana: 83 ALQUEIRES",
+    "Área em pasto: 20 ALQUEIRES",
+    "Área em reserva/app: 10 alqueires",
+    "LUCRATIVIDADE: Arrendada para cana-de-açúcar, 56 toneladas por alqueire, contrato vigente até 2031",
+    "Possibilidade de integração de mais 15 alqueires para plantio, hoje operada na pecuária",
+    "Divisa de 1300 metros com o Rio Tietê",
+    "Benfeitorias: Casa sede, Casas para funcionários, Curral e barracão prontos para operação, Energia elétrica,",
+    "Recurso hídrico: Rio Tietê e Poço artesiano",
+    "7,5 km da cidade (somente 3 km de estrada de terra)."
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income",
+      "Water",
+      "Electric energy",
+      "Pasture",
+      "Sugar cane",
+      "Livestock",
+      "Main house",
+      "Settler house",
+      "Fence",
+      "Shed",
+      "River",
+      "Local reservation"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxl41upV1j0Aj8srV72Mh3ijj93N3+qrvHamwYuIhbyH+Zzte8rG45IUyaPYMV2KiqNca-cJCFkhdrhHXgPVdIeSMkBPvTyskWyRYIJoE09Shzgyi0x0zly4ct2b9Hc84h6OBOP7iCuQCYHKPFp1QPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3ZVyusr7BovsJY6BaSuvR7Xhdyjweyyik6U5YLnsunU54bIDJ7Vw7s+3r6iTAWq7K9iceYhbFBIWsVVZDvbVp6wBlZvviPWtmzhRuNcY0wF+1kgugwJ-Fi2VK+U+nlh9wKSW8PEuxy8V67CO01VS9lHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxhO68pM6U4mm9AQQYbl+SWs4Z22+u6XnR+Q5cj0sKHH0YbcbJ-Tl5sfiP6pTFv9vfNvfuwKDl14P9RkSxb2dbe8bVgBrmSirF3MZbJbRWpV4Tw7tSh9yEC1Y8T88g8d9xObVNT+ihSCarHELGFwDrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu19639Zqo0Zjq5U+RaKnhjON19mLwPGXtlqZx4rGhK3L8vjZf9aA8cUEyI73NwCSkLRBfcMYDGpoOrdcHw2vTb6eZ19hnjSAvGbwF4cbeHB5g0QrohpK7niSVrOO+ng0hAi1AsLXgAiRXK--An4HDrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

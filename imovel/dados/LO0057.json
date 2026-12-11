@@ -1,0 +1,103 @@
+{
+  "codigo": "LO0057",
+  "origem": "https://www.tessera.imb.br/imovel/loja-jataizinho-400-m/LO0057-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Loja",
+  "titulo": "Loja de 400 m² em Jataizinho",
+  "tituloSite": "Loja de 400 m² Jataizinho - Jataizinho, à venda por R$ 2.500.000",
+  "endereco": {
+    "bairro": "Jataizinho",
+    "cidade": "Jataizinho",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-10-12",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 2500000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 400,
+    "areaTotal": 960,
+    "unidade": "m²",
+    "rotuloArea": "Área útil",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 4,
+    "vagas": 0
+  },
+  "descricao": [
+    "ÁREA COMERCIAL À VENDA JATAIZINHO/PR",
+    "Localização estratégica: BR-369, km 129.",
+    "Excelente oportunidade para investidores e empreendedores que buscam localização estratégica e potencial de retorno!"
+  ],
+  "avisoDescricao": "Área total do terreno: 960 m² Área construída: 400 m² Poço artesiano Excelente localização, com grande potencial comercial e visibilidade às margens da rodovia. Ideal para restaurante, empreendimento comercial ou outros negócios.",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income",
+      "Breakfast nook",
+      "Cozinha",
+      "Cabinet kitchen"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuwJV4exc20wiluVJe+bkuxe3x4KI7Y+96UXTvcz24ZDbjN3PQsHY4cUTj6OtDHqnlaxsdIZ9E08iWvd7GQLEDpq8ZHsMrHyS9m7HYr8dQTd4xV9vzRtL83vjBZ+xrHd1hiSSJ6KEkDTcSqDWEWZSOLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtux1b7uV-5EwVv-dDTZnjvynb3abKvYfcjWuN8Y-wsZzfxer+XJ-e0qsj1LHoGVqCkLJbYvYOAgVYOO98ejbLcIjdZ3wUlCWio3zwUZVcXk5y4Bkbji9bm2erDcWby1spgSqlOa7qqg2OFIH7MHZlQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2Na2Y5LuDoumftGB7Xl5guF0NqX-dW2qhukybXPs5rA6eyhcZyb04FuwfLrGAe+sKtMTIV8H0N8a7hbdC36U9a5JH8J-xvcln3hfrlqQmhu-Ro2sxJB3gqOZ8iVx1UWwh+UNdb7oCShUab2NnV-L-1HR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2p7wIh+yyhvtuMyUI21p3K40Lu4-PaSkm6X+J-zpazyj-jUduvY1YYn6IzdFHOwoZF0VOwNbXxXR9l2ZRvWWtmOYVYJ+gurgknzSbxGU0hc3S0itzZi43aXV4On8A4-8HyOJNH+lDyQdqq6RFF5FrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3s4gYth3godrJsCTpObgQKHhZ2w2IyLh0WaypjW4oPX-p-AQOP08qt676zNAGSuto9GTdYtNx1dYMN3fhjOA7qSbUd+qB+m-WvnEqd6em5n0R04rxd24XvidKPy5l0d1gu5JtD5rwe1crD9BHFBRbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 5",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu01Lycxp3T4zifsLcI6DniWE5YKTwsmZvUawxoj8roPhz57OUe7407800PDOO3u3iIhOR9E9AXgkIrZ-ABLjBLuFDVoNigGutFn0U4l4Y3ZIzjFtvQV03h6kBrz0xWMx4z28JemD8SKKRrLmIH1ASbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 6",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0l-i9ZC3isEyZtGbJ2ntQmAha+s-PabowGV0pr8iLj8xMzFRMvp9osa9an-AnKNqrBheYNiaE8ie6xiFDfLTYCRDWBxuTCyu2adf+QbBjBx9ioZtEhQxn+lA7+ixmQu3RCKMtbqkHCQYa-ZIl51QPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 7",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2JV9pcr5z0ggMgmXrSEkjmhw7+9zeXcjF7IxMLLkqPi8c3VRMj++Nsc5pPqEwC0tq9VGf8dH2RgSeBcTj-Sfq2SHHUOjTC0vBn6f7tCYTt4gis1kAkOn3+cAcWx70Af3BGaAqP2miXdR5HDJ1FNRbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 8",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}
