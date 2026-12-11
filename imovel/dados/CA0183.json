@@ -388,5 +388,124 @@
         "ang": 0.49
       }
     ]
+  },
+  "planta": {
+    "ilustrativa": true,
+    "gerada": true,
+    "peDireito": 2.8,
+    "comodos": [
+      {
+        "nome": "Garagem (2 vagas)",
+        "tipo": "externo",
+        "x": 0,
+        "y": 0,
+        "w": 8.9,
+        "h": 2.9
+      },
+      {
+        "nome": "Estar e jantar",
+        "tipo": "social",
+        "x": 0,
+        "y": 2.9,
+        "w": 8.9,
+        "h": 5.1
+      },
+      {
+        "nome": "Cozinha e gourmet",
+        "tipo": "servico",
+        "x": 0,
+        "y": 8,
+        "w": 8.9,
+        "h": 3.3
+      },
+      {
+        "nome": "Área de serviço",
+        "tipo": "servico",
+        "x": 0,
+        "y": 11.3,
+        "w": 2.2,
+        "h": 3
+      },
+      {
+        "nome": "Despensa",
+        "tipo": "servico",
+        "x": 2.2,
+        "y": 11.3,
+        "w": 1.3,
+        "h": 3
+      },
+      {
+        "nome": "Banho social",
+        "tipo": "banho",
+        "x": 3.6,
+        "y": 11.3,
+        "w": 1.8,
+        "h": 3
+      },
+      {
+        "nome": "Escritório",
+        "tipo": "intimo",
+        "x": 5.4,
+        "y": 11.3,
+        "w": 3.6,
+        "h": 3
+      },
+      {
+        "nome": "Circulação",
+        "tipo": "circulacao",
+        "x": 8.9,
+        "y": 2.9,
+        "w": 0.9,
+        "h": 11.3
+      },
+      {
+        "nome": "Suíte master",
+        "tipo": "intimo",
+        "x": 9.8,
+        "y": 2.9,
+        "w": 4.7,
+        "h": 4.6
+      },
+      {
+        "nome": "Banho master",
+        "tipo": "banho",
+        "x": 14.5,
+        "y": 2.9,
+        "w": 1.6,
+        "h": 4.6
+      },
+      {
+        "nome": "Suíte 2",
+        "tipo": "intimo",
+        "x": 9.8,
+        "y": 7.5,
+        "w": 4.7,
+        "h": 3.4
+      },
+      {
+        "nome": "Banho 2",
+        "tipo": "banho",
+        "x": 14.6,
+        "y": 7.5,
+        "w": 1.6,
+        "h": 3.4
+      },
+      {
+        "nome": "Suíte 3",
+        "tipo": "intimo",
+        "x": 9.8,
+        "y": 10.9,
+        "w": 4.7,
+        "h": 3.4
+      },
+      {
+        "nome": "Banho 3",
+        "tipo": "banho",
+        "x": 14.6,
+        "y": 10.9,
+        "w": 1.6,
+        "h": 3.4
+      }
+    ]
   }
 }

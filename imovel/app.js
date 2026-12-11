@@ -22,6 +22,7 @@ const CORRETOR = {
   creci: 'CRECI 8380J', telefone: '(43) 99987-7766', whatsapp: '5543999877766',
 };
 // ordem em que os ambientes aparecem na página
+const CORES = { social: '#e9dcc4', intimo: '#d6e4da', banho: '#cfe0ea', servico: '#e6e1d8', externo: '#dfe9c9', circulacao: '#eeeeea' };
 const ORDEM_AMBIENTES = ['Fachada', 'Sala', 'Cozinha', 'Área gourmet', 'Varanda', 'Suítes', 'Quartos', 'Banheiros', 'Escritório',
   'Área de serviço', 'Área externa', 'Garagem', 'Área comum', 'Vista', 'Outros', 'Fotos'];
 const slug = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-');
@@ -133,6 +134,20 @@ function render(d) {
 
       ${metragemHTML(d, rArea, rTotal)}
 
+      ${d.planta ? `<section class="sec" id="planta">
+        <div class="cab-sec"><div><h2>Planta 3D</h2></div><p>${n1(m.areaPrivativa)} m² em ${d.planta.comodos.filter(r => r.tipo !== 'circulacao').length} ambientes</p></div>
+        <div class="planta">
+          <div class="abas" role="group" aria-label="Visualização da planta">
+            <button aria-pressed="true" data-vista="3d">3D</button>
+            <button aria-pressed="false" data-vista="2d">Planta baixa</button>
+            <span class="dica">Arraste para girar · role para aproximar</span>
+          </div>
+          <div class="palco" id="palco"></div>
+          <div class="legenda-planta">${d.planta.comodos.filter(r => r.tipo !== 'circulacao').map(r => `<div><span><i style="background:${CORES[r.tipo] || '#eee'}"></i>${esc(r.nome)}</span><span class="num sub">${n1(r.w * r.h)} m²</span></div>`).join('')}</div>
+        </div>
+        ${d.planta.ilustrativa ? '<p class="aviso">Planta ilustrativa, montada a partir da área, dos cômodos e dos ambientes citados no anúncio. Disposição e medidas são aproximadas.</p>' : ''}
+      </section>` : ''}
+
       ${lista(d.destaques).length || lista(d.caracteristicas?.['Imóvel']).length ? `<section class="sec" id="caracteristicas">
         <div class="listas">
           ${lista(d.destaques).length ? `<div><h3>Destaques</h3><ul class="lista forte">${d.destaques.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : ''}
@@ -229,6 +244,7 @@ function render(d) {
 
   const visor = criarVisor(d.codigo);
   document.querySelectorAll('[data-foto]').forEach(b => b.onclick = () => visor(d.fotos, +b.dataset.foto));
+  if (d.planta) iniciarPlanta(d.planta);
   document.querySelectorAll('[data-grupo]').forEach(b => b.onclick = () => visor(grupos[+b.dataset.grupo].fotos, +b.dataset.i));
   if (d.regiao) mapa(d.regiao.proximidades);
 }
@@ -404,6 +420,20 @@ function criarVisor(cod) {
     $('#lbTiras').innerHTML = fotos.map((f, k) => `<button data-i="${k}" aria-label="${esc(f.legenda)}"><img src="${esc(f.src)}" alt="" loading="lazy"></button>`).join('');
     lb.hidden = false; document.body.style.overflow = 'hidden'; mostrar(i); $('#lbFechar').focus();
   };
+}
+
+/* ---------- planta 3D / baixa ---------- */
+function iniciarPlanta(p) {
+  const palco = $('#palco');
+  let vista = window.THREE ? '3d' : '2d', parar = null;
+  const abrir = () => {
+    parar?.(); parar = null; palco.innerHTML = '';
+    document.querySelectorAll('[data-vista]').forEach(b => b.setAttribute('aria-pressed', b.dataset.vista === vista));
+    parar = vista === '3d' && window.THREE ? Planta.tresD(palco, p, CORES) : Planta.duasD(palco, p, CORES, n1, esc);
+  };
+  document.querySelectorAll('[data-vista]').forEach(b => b.onclick = () => { vista = b.dataset.vista; abrir(); });
+  if (!window.THREE) $('[data-vista="3d"]').hidden = true;
+  abrir();
 }
 
 carregar();

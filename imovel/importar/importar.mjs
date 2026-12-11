@@ -10,6 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
 import { classificarFotos, AMBIENTES } from './ambientes.mjs';
+import { gerarPlanta } from './planta.mjs';
 import { buscarRegiao } from './regiao.mjs';
 
 const RAIZ = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
@@ -247,6 +248,9 @@ export async function importar(codigo) {
     return a;
   };
   mesclar(dados, extra);
+
+  // planta ilustrativa a partir de área, cômodos e ambientes citados no anúncio
+  if (!dados.planta) dados.planta = gerarPlanta({ ...dados.medidas, casa, amenities: amen, descricao: desc });
 
   // região: pontos de interesse ao redor (OpenStreetMap)
   if (!dados.regiao) {

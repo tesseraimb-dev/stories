@@ -13,7 +13,8 @@ Página única que mostra um imóvel pelo código:
 O importador (`importar/importar.mjs`) busca no site da Téssera (Kenlo):
 fotos (com marca d'água no canto e o código), valores, áreas, frente do terreno,
 quartos, descrição e características; separa as fotos por ambiente
-(`importar/ambientes.mjs`) e busca os pontos próximos pelo OpenStreetMap (`importar/regiao.mjs`).
+(`importar/ambientes.mjs`), monta a planta 3D ilustrativa a partir da área, dos cômodos e dos
+ambientes citados (`importar/planta.mjs`, exibida por `planta3d.js`) e busca os pontos próximos pelo OpenStreetMap (`importar/regiao.mjs`).
 
 O contato em todas as páginas é sempre **Gabriel Zulian · (43) 99987-7766**
 (definido em `app.js` → `CORRETOR` e em `importar/importar.mjs` → `CORRETOR`).
@@ -63,7 +64,7 @@ Sempre a identidade da Téssera, igual à página de cotações e ao story:
 
 ## Arquivos
 
-- `index.html` estilo e estrutura · `app.js` montagem da página
+- `index.html` estilo e estrutura · `app.js` montagem da página · `planta3d.js` planta 3D e planta baixa
 - `dados/<CODIGO>.json` dados de cada imóvel (`dados/AP0123.json` é o exemplo de layout)
 - `dados/extra/<CODIGO>.json` complementos manuais
 - `fotos/<CODIGO>/` fotos do imóvel

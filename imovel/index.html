@@ -167,6 +167,23 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .barras i.a{background:var(--acento)}
 .barras b{grid-column:2;grid-row:1;font-weight:800}
 
+/* planta */
+.planta{border:1px solid var(--linha);border-radius:12px;overflow:hidden;background:var(--card)}
+.abas{display:flex;gap:4px;padding:8px;border-bottom:1px solid var(--linha);flex-wrap:wrap;align-items:center}
+.abas button{border:0;background:none;border-radius:999px;min-height:36px;padding:0 14px;font-weight:700;cursor:pointer;color:var(--sub)}
+.abas button[aria-pressed=true]{background:var(--verde);color:#fff}
+.abas .dica{margin-left:auto;font-size:13px;color:var(--sub);padding-right:8px}
+.palco{position:relative;height:420px;touch-action:none;cursor:grab}
+.palco:active{cursor:grabbing}
+.palco canvas,.palco svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.rotulos{position:absolute;inset:0;pointer-events:none}
+.rotulos div{position:absolute;transform:translate(-50%,-50%);font-size:12px;font-weight:700;color:#10231b;background:rgb(255 255 255/.88);padding:2px 8px;border-radius:999px;white-space:nowrap}
+#svgPlanta text{font:600 12px 'Plus Jakarta Sans',sans-serif;fill:#10231b}
+#svgPlanta .area{font-weight:500;fill:#4b5a53}
+.legenda-planta{display:grid;grid-template-columns:repeat(auto-fill,minmax(12em,1fr));gap:4px 20px;padding:12px 16px;border-top:1px solid var(--linha);font-size:14px}
+.legenda-planta div{display:flex;justify-content:space-between;gap:8px;border-bottom:1px dashed var(--linha);padding:3px 0}
+.legenda-planta i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:8px}
+
 /* condomínio */
 .ficha{display:grid;grid-template-columns:repeat(auto-fill,minmax(10em,1fr));gap:18px 24px;margin:18px 0 0}
 .ficha b{font-weight:700}
@@ -265,6 +282,8 @@ footer b{color:#fff}
   .grade-fotos .foto.g,.grade-fotos .foto.w{grid-column:auto;grid-row:auto;aspect-ratio:4/3}
   .grade-fotos .foto:first-child:nth-last-child(odd){grid-column:1/-1;aspect-ratio:16/9}
   .metragem .ficha{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .palco{height:330px}
+  .abas .dica{display:none}
   .logo{height:30px}
   .lb .palcofoto{padding:0}
   .lb .nav{display:none}
@@ -294,6 +313,8 @@ footer b{color:#fff}
   <div class="tiras" id="lbTiras"></div>
 </div>
 
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="planta3d.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
