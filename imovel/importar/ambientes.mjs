@@ -10,7 +10,8 @@ import { zodOutputFormat } from '@anthropic-ai/sdk/helpers/zod';
 
 export const AMBIENTES = [
   'Fachada', 'Sala', 'Cozinha', 'Área gourmet', 'Quartos', 'Suítes', 'Banheiros',
-  'Área de serviço', 'Área externa', 'Garagem', 'Escritório', 'Varanda', 'Área comum', 'Vista', 'Outros',
+  'Área de serviço', 'Área externa', 'Garagem', 'Escritório', 'Varanda', 'Área comum',
+  'Área interna', 'Terreno', 'Área rural', 'Vista', 'Outros',
 ];
 
 const Resposta = z.object({
@@ -38,7 +39,7 @@ export async function classificarFotos(arquivos, contexto) {
       `Estas são fotos de um anúncio imobiliário (${contexto}). Para cada foto, diga o ambiente ` +
       `e escreva uma legenda curta em português (até 6 palavras, ex.: "Suíte master com sacada", "Piscina do condomínio"). ` +
       `Use "Suítes" para quartos com banheiro próprio visível ou quando o anúncio só tem suítes; "Área comum" para áreas do condomínio ` +
-      `(piscina, academia, quadras, salão, portaria). Não invente o que não aparece na foto.` });
+      `(piscina, academia, quadras, salão, portaria). Em imóveis comerciais (salas, lojas, barracões), use "Área interna" para o espaço de trabalho; em terrenos, "Terreno"; em fazendas, sítios e chácaras, "Área rural" para pastos, lavouras, represas e paisagens. Não invente o que não aparece na foto.` });
     try {
       const resp = await client.messages.parse({
         model: 'claude-opus-5-5',

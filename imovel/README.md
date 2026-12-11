@@ -32,6 +32,13 @@ banheiros, área comum...) há duas formas:
 
 Sem nenhuma das duas, as fotos aparecem juntas numa única galeria.
 
+Funciona com todos os tipos do site (testado nos 862 códigos publicados em dez/2026):
+casas, sobrados, apartamentos, kitnets, terrenos, salas, lojas, salões, pontos, barracões,
+galpões, andares corporativos, chácaras, sítios e fazendas. A planta 3D só é montada para
+imóveis residenciais com quartos; áreas rurais aparecem em alqueires (com hectares e m²);
+imóveis rurais não têm a seção de região; sem preço no cadastro, o valor vem do título do
+anúncio ou aparece como "Sob consulta".
+
 Para rodar localmente: `node imovel/importar/importar.mjs CA0183`.
 
 ### Completar o que o site não tem

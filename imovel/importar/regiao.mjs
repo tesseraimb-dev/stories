@@ -2,7 +2,7 @@
 // O site não informa o endereço exato, então o centro é o condomínio (se houver nome)
 // ou o bairro. Distâncias em linha reta.
 const UA = { 'user-agent': 'imovel-landing/1.0', 'accept-language': 'pt-BR' };
-const OVERPASS = ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter'];
+const OVERPASS = (process.env.OVERPASS_URLS ?? 'https://overpass-api.de/api/interpreter,https://overpass.kumi.systems/api/interpreter').split(',').filter(Boolean);
 
 const espera = ms => new Promise(r => setTimeout(r, ms));
 async function nominatim(params) {
@@ -12,14 +12,17 @@ async function nominatim(params) {
 }
 
 async function geocodificar(endereco, condominio) {
-  const [bairro] = await nominatim(`limit=1&q=${encodeURIComponent(`${endereco.bairro}, ${endereco.cidade}, ${endereco.uf}, Brasil`)}`);
+  const semBairro = !endereco.bairro || /zona rural/i.test(endereco.bairro);
+  let [bairro] = semBairro ? [] : await nominatim(`limit=1&q=${encodeURIComponent(`${endereco.bairro}, ${endereco.cidade}, ${endereco.uf}, Brasil`)}`);
+  let base = 'bairro';
+  if (!bairro) { [bairro] = await nominatim(`limit=1&q=${encodeURIComponent(`${endereco.cidade}, ${endereco.uf}, Brasil`)}`); base = 'cidade'; }
   if (condominio) {
     // só usa o condomínio se o resultado estiver no mesmo bairro do anúncio (evita homônimos)
     const [c] = await nominatim(`limit=1&q=${encodeURIComponent(`${condominio}, ${endereco.cidade}, ${endereco.uf}, Brasil`)}`);
     const normal = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
-    if (c && normal(c.display_name).includes(normal(endereco.bairro))) return { lat: Number(c.lat), lng: Number(c.lon), base: 'condominio' };
+    if (c && !semBairro && normal(c.display_name).includes(normal(endereco.bairro))) return { lat: Number(c.lat), lng: Number(c.lon), base: 'condominio' };
   }
-  return bairro ? { lat: Number(bairro.lat), lng: Number(bairro.lon), base: 'bairro' } : null;
+  return bairro ? { lat: Number(bairro.lat), lng: Number(bairro.lon), base } : null;
 }
 
 const CATEGORIAS = [
@@ -54,7 +57,7 @@ async function viaOverpass(c, raio) {
       });
     } catch (e) { ultimo = e; }
   }
-  throw ultimo;
+  throw ultimo || new Error('nenhum servidor Overpass configurado');
 }
 
 // alternativa mais lenta: uma busca no Nominatim por tipo de local, dentro de um quadrado ao redor
@@ -104,6 +107,6 @@ export async function buscarRegiao(endereco, condominio) {
   ].filter(([n]) => n > 0).map(([n, um, varios]) => `${n} ${n === 1 ? um : varios}`);
   const sobre = `${endereco.bairro}, em ${endereco.cidade}/${endereco.uf}.` +
     (resumo.length ? ` Num raio de 1,5 km há ${resumo.slice(0, -1).join(', ')}${resumo.length > 1 ? ' e ' : ''}${resumo.at(-1)}.` : '') +
-    (centro.base === 'bairro' ? ' Distâncias medidas a partir do centro do bairro.' : '');
+    (centro.base === 'bairro' ? ' Distâncias medidas a partir do centro do bairro.' : centro.base === 'cidade' ? ` Distâncias medidas a partir do centro de ${endereco.cidade}.` : '');
   return { sobre, centro: { lat: Math.round(centro.lat * 1e5) / 1e5, lng: Math.round(centro.lng * 1e5) / 1e5, base: centro.base }, proximidades: pontos };
 }

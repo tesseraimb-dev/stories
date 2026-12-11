@@ -24,7 +24,7 @@ const CORRETOR = {
 // ordem em que os ambientes aparecem na página
 const CORES = { social: '#e9dcc4', intimo: '#d6e4da', banho: '#cfe0ea', servico: '#e6e1d8', externo: '#dfe9c9', circulacao: '#eeeeea' };
 const ORDEM_AMBIENTES = ['Fachada', 'Sala', 'Cozinha', 'Área gourmet', 'Varanda', 'Suítes', 'Quartos', 'Banheiros', 'Escritório',
-  'Área de serviço', 'Área externa', 'Garagem', 'Área comum', 'Vista', 'Outros', 'Fotos'];
+  'Área de serviço', 'Área interna', 'Área externa', 'Garagem', 'Terreno', 'Área rural', 'Área comum', 'Vista', 'Outros', 'Fotos'];
 const slug = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-');
 
 const ICONE_ZAP = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>';
@@ -79,19 +79,21 @@ function render(d) {
   document.title = `${d.tipo} ${end.bairro} · ${d.codigo} · Téssera`;
   $('#onde').innerHTML = `<b>${esc(d.tipo)} · ${esc(end.bairro)}</b>${esc(end.cidade)} · ${esc(end.uf)}`;
 
-  const suitesTxt = m.suites === m.quartos ? plural(m.suites, 'suíte', 'suítes') : `${plural(m.quartos, 'quarto', 'quartos')}`;
+  const un = m.unidade || 'm²';
   const rArea = m.rotuloArea || 'Área privativa', rTotal = m.rotuloAreaTotal || 'Área total';
+  const suitesTxt = !m.quartos ? null : m.suites === m.quartos ? plural(m.suites, 'suíte', 'suítes') : plural(m.quartos, 'quarto', 'quartos');
   const capaDados = [
-    [rArea, `${n1(m.areaPrivativa)} m²`, true],
-    ['Tipologia', suitesTxt],
-    ['Vagas', plural(m.vagas, 'vaga', 'vagas')],
-    m.andar ? ['Andar', `${m.andar}º`] : ['Banheiros', m.banheiros],
+    m.areaPrivativa ? [rArea, fmtArea(m.areaPrivativa, un), true] : m.areaTotal ? [rTotal, fmtArea(m.areaTotal, un), true] : null,
+    suitesTxt ? ['Tipologia', suitesTxt] : null,
+    m.vagas ? ['Vagas', plural(m.vagas, 'vaga', 'vagas')] : null,
+    m.andar ? ['Andar', `${m.andar}º`] : m.banheiros ? ['Banheiros', m.banheiros] : null,
     v.venda ? ['Venda', brl(v.venda), true] : null,
     v.locacao ? ['Aluguel', brl(v.locacao) + '/mês', true] : null,
+    !v.venda && !v.locacao ? ['Valor', 'Sob consulta', true] : null,
   ].filter(Boolean);
 
   const dados = [
-    ['Quartos', m.quartos], ['Suítes', m.suites], ['Banheiros', m.banheiros], ['Vagas', m.vagas],
+    ['Quartos', m.quartos || null], ['Suítes', m.suites || null], ['Banheiros', m.banheiros || null], ['Vagas', m.vagas || null],
     ['Andar', m.andar && `${m.andar}º`], ['Posição solar', m.posicaoSolar], ['Face', m.face], ['Situação', d.situacao],
   ].filter(x => x[1] != null && x[1] !== '');
 
@@ -99,7 +101,7 @@ function render(d) {
   ${d.exemplo ? '<div class="exemplo">Dados e fotos de exemplo, para aprovação do layout</div>' : ''}
   <section class="capa">
     <div class="capa-txt">
-      <span class="sobre">${fins.map(f => f === 'venda' ? 'Venda' : 'Locação').join(' · ')}</span>
+      <span class="sobre">${fins.length ? fins.map(f => f === 'venda' ? 'Venda' : 'Locação').join(' · ') : 'Sob consulta'}</span>
       <span class="barra"></span>
       <h1>${esc(d.titulo)}</h1>
       <p class="end">${end.rua ? `${esc(end.rua)} · ` : ''}${esc(end.bairro)}, ${esc(end.cidade)}/${esc(end.uf)}</p>
@@ -135,7 +137,7 @@ function render(d) {
       ${metragemHTML(d, rArea, rTotal)}
 
       ${d.planta ? `<section class="sec" id="planta">
-        <div class="cab-sec"><div><h2>Planta 3D</h2></div><p>${n1(m.areaPrivativa)} m² em ${d.planta.comodos.filter(r => r.tipo !== 'circulacao').length} ambientes</p></div>
+        <div class="cab-sec"><div><h2>Planta 3D</h2></div><p>${n1(m.areaPrivativa || 0)} m² em ${d.planta.comodos.filter(r => r.tipo !== 'circulacao').length} ambientes</p></div>
         <div class="planta">
           <div class="abas" role="group" aria-label="Visualização da planta">
             <button aria-pressed="true" data-vista="3d">3D</button>
@@ -173,11 +175,11 @@ function render(d) {
       <section class="sec" id="ficha">
         <div class="cab-sec"><div><h2>Ficha técnica</h2></div><p>Atualizada em ${new Date(d.atualizadoEm + 'T12:00').toLocaleDateString('pt-BR')}</p></div>
         <div class="tecnica"><table><tbody>${[
-          ['Código', d.codigo], ['Anúncio', d.tituloSite], ['Tipo', d.tipo], ['Finalidade', fins.map(f => f === 'venda' ? 'Venda' : 'Locação').join(' e ')],
-          [rArea, `${n1(m.areaPrivativa)} m²`], [rTotal, m.areaTotal ? `${n1(m.areaTotal)} m²` : null],
-          ['Quartos', `${m.quartos}${m.suites ? ` (${plural(m.suites, 'suíte', 'suítes')})` : ''}`], ['Banheiros', m.banheiros], ['Vagas de garagem', m.vagas],
+          ['Código', d.codigo], ['Anúncio', d.tituloSite], ['Tipo', d.tipo], ['Finalidade', fins.map(f => f === 'venda' ? 'Venda' : 'Locação').join(' e ') || null],
+          [rArea, fmtArea(m.areaPrivativa, un)], [rTotal, fmtArea(m.areaTotal, un)],
+          ['Quartos', m.quartos ? `${m.quartos}${m.suites ? ` (${plural(m.suites, 'suíte', 'suítes')})` : ''}` : null], ['Banheiros', m.banheiros || null], ['Vagas de garagem', m.vagas || null],
           ['Andar', m.andar ? `${m.andar}º` : null], ['Posição solar', m.posicaoSolar],
-          ['Valor de venda', v.venda ? brl(v.venda) : null], [`Valor do m² (${rArea.toLowerCase()})`, v.venda ? brl(v.venda / m.areaPrivativa) : null],
+          ['Valor de venda', v.venda ? brl(v.venda) : null], [un === 'm²' ? `Valor do m² (${rArea.toLowerCase()})` : `Valor por ${un === 'alqueire' ? 'alqueire' : 'hectare'}`, v.venda && m.areaPrivativa ? brl(v.venda / m.areaPrivativa) : null],
           ['Aluguel', v.locacao ? `${brl(v.locacao)} por mês` : null],
           ['Condomínio', v.condominio ? `${brl(v.condominio)} por mês` : null], ['IPTU', v.iptuAnual ? `${brl(v.iptuAnual)} por ano` : null],
           ['Edifício', c.nome], ['Construtora', c.construtora],
@@ -208,16 +210,24 @@ function render(d) {
 
   // valores por finalidade
   const valores = fin => {
+    if (!fin) {
+      $('#valoresIn').innerHTML = `<small class="rotulo">Valor</small><div class="preco">Sob consulta</div>
+        <p class="obs" style="margin-top:8px">Fale com o corretor para saber valores e condições.</p>
+        <a class="btn laranja" href="${zapLink()}" target="_blank" rel="noopener">${ICONE_ZAP} Consultar valor</a>
+        <div class="corretor"><span class="ini">${esc(cor.nome.split(' ').map(p => p[0]).slice(0, 2).join(''))}</span>
+          <span><b>${esc(cor.nome)}</b><br><span class="sub">${esc(cor.cargo)} · <span class="num">${esc(cor.telefone)}</span></span></span></div>`;
+      return;
+    }
     const iptuMes = v.iptuAnual ? v.iptuAnual / 12 : 0;
     const linhas = [];
     let topo;
     if (fin === 'venda') {
       topo = `<small class="rotulo">Valor de venda</small><div class="preco num">${brl(v.venda)}</div>
-        <div class="m2"><span class="num">${brl(v.venda / m.areaPrivativa)}</span> por m² de ${rArea.toLowerCase()}</div>`;
+        ${m.areaPrivativa ? `<div class="m2"><span class="num">${brl(v.venda / m.areaPrivativa)}</span> por ${un === 'm²' ? `m² de ${rArea.toLowerCase()}` : un === 'alqueire' ? 'alqueire' : 'hectare'}</div>` : ''}`;
       if (v.condominio) linhas.push(['Condomínio', brl(v.condominio)]);
       else if (c.nome) linhas.push(['Condomínio', '<span class="sub" style="font-weight:500">a consultar</span>']);
       if (iptuMes) linhas.push([`IPTU <span class="sub">(${brl(v.iptuAnual)}/ano)</span>`, brl(iptuMes)]);
-      else linhas.push(['IPTU', '<span class="sub" style="font-weight:500">a consultar</span>']);
+      else if (!/rural|terreno/i.test(rArea + d.tipo)) linhas.push(['IPTU', '<span class="sub" style="font-weight:500">a consultar</span>']);
       if (v.condominio && iptuMes) linhas.push(['Encargos mensais', brl(v.condominio + iptuMes), true]);
     } else {
       topo = `<small class="rotulo">Aluguel</small><div class="preco num">${brl(v.locacao)}<small> /mês</small></div>
@@ -261,7 +271,7 @@ function ambientesHTML(grupos, cod) {
   const total = grupos.reduce((s, g) => s + g.fotos.length, 0);
   const so = grupos.length === 1 && grupos[0].nome === 'Fotos';
   return `<section class="sec" id="ambientes">
-    <div class="cab-sec"><div><h2>${so ? 'Fotos' : 'Fotos por ambiente'}</h2></div><p>${total} fotos</p></div>
+    <div class="cab-sec"><div><h2>${so ? 'Fotos' : 'Fotos por ambiente'}</h2></div><p>${plural(total, 'foto', 'fotos')}</p></div>
     ${so ? '' : `<nav class="chips" aria-label="Ambientes">${grupos.map(g => `<a href="#amb-${slug(g.nome)}">${esc(g.nome)} <span>${g.fotos.length}</span></a>`).join('')}</nav>`}
     <div class="ambs">${grupos.map((g, gi) => `<div class="amb n${Math.min(g.fotos.length, 3)}" id="amb-${slug(g.nome)}">
       ${so ? '' : `<h3>${esc(g.nome)} <span class="sub">· ${plural(g.fotos.length, 'foto', 'fotos')}</span></h3>`}
@@ -281,19 +291,31 @@ function tamanho(n, i) {
   return i === 0 || i === 2 ? 'w' : '';
 }
 
+// área com a unidade do anúncio (m², alqueire paulista ou hectare)
+const ALQ = 24200;
+const fmtArea = (x, un = 'm²') => x ? `${n1(x)} ${un === 'alqueire' && x !== 1 ? 'alqueires' : un}` : null;
+const emM2 = (x, un = 'm²') => x ? (un === 'alqueire' ? x * ALQ : un === 'ha' ? x * 10000 : x) : null;
+
 function metragemHTML(d, rArea, rTotal) {
-  const m = d.medidas, v = d.valores;
+  const m = d.medidas, v = d.valores, un = m.unidade || 'm²';
+  const aP = m.areaPrivativa || null;
+  if (!aP && !m.areaTotal) return '';
   const terreno = m.areaTotal && /terreno/i.test(rTotal);
   const prof = terreno && m.frente ? (m.fundo || m.areaTotal / m.frente) : null;
+  const rural = un !== 'm²';
+  const base = aP || m.areaTotal;
   const itens = [
-    [rArea, `${n1(m.areaPrivativa)} m²`, true],
-    m.areaTotal ? [rTotal, `${n1(m.areaTotal)} m²`, true] : null,
+    aP ? [rArea, fmtArea(aP, un), true] : null,
+    m.areaTotal ? [rTotal, fmtArea(m.areaTotal, un), true] : null,
+    rural && un === 'alqueire' ? ['Em hectares', `≈ ${n1(base * 2.42)} ha`] : null,
+    rural ? ['Em metros quadrados', `≈ ${Math.round(emM2(base, un)).toLocaleString('pt-BR')} m²`] : null,
     m.frente ? ['Frente do terreno', `${n1(m.frente)} m`] : null,
     prof ? [m.fundo ? 'Fundo do terreno' : 'Profundidade (aprox.)', `${m.fundo ? '' : '≈ '}${n1(prof)} m`] : null,
-    v.venda ? [`Valor do m² (${rArea.toLowerCase()})`, brl(v.venda / m.areaPrivativa)] : null,
+    v.venda && aP ? [rural ? `Valor por ${un === 'alqueire' ? 'alqueire' : 'hectare'}` : `Valor do m² (${rArea.toLowerCase()})`, brl(v.venda / aP)] : null,
     v.venda && terreno ? ['Valor do m² do terreno', brl(v.venda / m.areaTotal)] : null,
+    v.locacao && aP && !rural ? ['Aluguel por m²', brl(v.locacao / aP, 2)] : null,
   ].filter(Boolean);
-  const pct = m.areaTotal ? Math.round(m.areaPrivativa / m.areaTotal * 100) : null;
+  const pct = m.areaTotal && aP ? Math.round(aP / m.areaTotal * 100) : null;
   // desenho do terreno em escala, quando há frente; senão, barras comparando as áreas
   let fig = '';
   if (prof) {
@@ -308,10 +330,10 @@ function metragemHTML(d, rArea, rTotal) {
       <text transform="translate(${x - 22},${y + h / 2}) rotate(-90)" text-anchor="middle">${m.fundo ? '' : '≈ '}${n1(prof)} m</text>
       <text x="${W / 2}" y="${y - 10}" text-anchor="middle" class="rua">rua</text>
     </svg>`;
-  } else if (m.areaTotal) {
+  } else if (m.areaTotal && aP && pct <= 100) {
     fig = `<div class="barras">
-      <div><span>${esc(rTotal)}</span><i style="width:100%"></i><b>${n1(m.areaTotal)} m²</b></div>
-      <div><span>${esc(rArea)}</span><i class="a" style="width:${pct}%"></i><b>${n1(m.areaPrivativa)} m²</b></div></div>`;
+      <div><span>${esc(rTotal)}</span><i style="width:100%"></i><b>${esc(fmtArea(m.areaTotal, un))}</b></div>
+      <div><span>${esc(rArea)}</span><i class="a" style="width:${pct}%"></i><b>${esc(fmtArea(aP, un))}</b></div></div>`;
   }
   return `<section class="sec" id="metragem">
     <div class="cab-sec"><div><h2>Metragem</h2></div><p>${pct && terreno ? `${rArea} equivale a ${pct}% do terreno` : 'Áreas informadas no anúncio'}</p></div>

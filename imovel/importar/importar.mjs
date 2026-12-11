@@ -17,12 +17,20 @@ const RAIZ = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..')
 const SITE = 'https://www.tessera.imb.br';
 const UA = 'Mozilla/5.0 (compatible; tessera-landing/1.0)';
 
-const TIPOS = {
+export const TIPOS = {
   HOUSE: 'Casa', APARTMENT: 'Apartamento', CONDOMINIUM_HOUSE: 'Casa em condomínio', PENTHOUSE: 'Cobertura',
   FLAT: 'Flat', STUDIO: 'Studio', KITNET: 'Kitnet', LAND: 'Terreno', LOT: 'Terreno', COMMERCIAL_ROOM: 'Sala comercial',
   OFFICE: 'Sala comercial', STORE: 'Loja', SHED: 'Barracão', WAREHOUSE: 'Barracão', FARM: 'Fazenda', SMALL_FARM: 'Chácara',
   RANCH: 'Sítio', BUILDING: 'Prédio', SOBRADO: 'Sobrado', TOWNHOUSE: 'Sobrado',
+  ROOM: 'Sala comercial', SMALLHOLDING: 'Sítio', BUSINESS: 'Loja', HALL: 'Salão comercial', POINT: 'Ponto comercial',
+  CORPORATE_FLOOR: 'Andar corporativo', STUDIO_APARTMENT: 'Kitnet', OUTHOUSE: 'Galpão', TWO_STORY_HOUSE: 'Sobrado',
 };
+// grupos de tipo: definem rótulos de área, título e se cabe planta de cômodos
+const RESIDENCIAL = /^(HOUSE|TWO_STORY_HOUSE|CONDOMINIUM_HOUSE|SOBRADO|TOWNHOUSE|APARTMENT|PENTHOUSE|FLAT|STUDIO|STUDIO_APARTMENT|KITNET)$/;
+const CASA = /^(HOUSE|TWO_STORY_HOUSE|CONDOMINIUM_HOUSE|SOBRADO|TOWNHOUSE)$/;
+const TERRENO = /^(LAND|LOT)$/;
+const RURAL = /^(FARM|SMALL_FARM|SMALLHOLDING|RANCH)$/;
+const UNIDADES = { ALQUEIRE_PAULISTA: 'alqueire', ALQUEIRE_MINEIRO: 'alqueire mineiro', HECTARE: 'ha', SQFT: 'm²', SQM: 'm²' };
 const COMODIDADES = {
   BARBECUE_GRILL: 'Churrasqueira', SWIMMING_POOL: 'Piscina', SPORTS_COURT: 'Quadra poliesportiva', OFFICE: 'Escritório',
   FLOOR_PORCELAIN_TILES: 'Porcelanato', FLOOR_LAMINATE: 'Piso laminado', PET_FRIENDLY: 'Aceita pet', GYM: 'Academia',
@@ -53,7 +61,7 @@ const num = v => { const n = Number(primeiro(v)); return Number.isFinite(n) && n
 const titulo = s => s.toLowerCase().replace(/_/g, ' ').replace(/^./, c => c.toUpperCase());
 
 // Encontra o objeto JSON do imóvel embutido na página (estado do Marko/Kenlo).
-function extrairObjeto(html, codigo) {
+export function extrairObjeto(html, codigo) {
   const i = html.indexOf(`"property_reference":"${codigo}"`);
   if (i < 0) return null;
   const fecha = j => {
@@ -108,10 +116,20 @@ function valorNoTexto(txt, rotulo) {
 }
 
 // "Casa com 3 suítes no Golden Park 2" em vez do título de SEO do site
-function tituloLimpo({ tipo, quartos, suites, condominio, bairro }) {
+function tituloLimpo({ tipo, quartos, suites, condominio, bairro, cidade, area, unidade }) {
   const q = suites && suites === quartos ? `${suites} ${suites === 1 ? 'suíte' : 'suítes'}`
     : quartos ? `${quartos} ${quartos === 1 ? 'quarto' : 'quartos'}${suites ? `, ${suites} ${suites === 1 ? 'suíte' : 'suítes'}` : ''}` : '';
-  return `${tipo}${q ? ` com ${q}` : ''} ${condominio ? `no ${condominio}` : `no ${bairro}`}`;
+  const fmt = n => n.toLocaleString('pt-BR', { maximumFractionDigits: 2 });
+  const un = unidade === 'alqueire' && area !== 1 ? 'alqueires' : unidade;
+  const medida = !q && area ? ` de ${fmt(area)} ${un}` : '';
+  const onde = condominio ? `no ${condominio}` : !bairro || (/zona rural|^centro$/i.test(bairro) || bairro === cidade) && cidade ? (/^centro$/i.test(bairro || '') ? `no Centro de ${cidade}` : `em ${cidade}`) : `no ${bairro}`;
+  return `${tipo}${q ? ` com ${q}` : medida} ${onde}`;
+}
+
+// valor no título do anúncio ("... por R$ 1.350.000,00 ..."), para quando o campo de preço vem zerado
+function precoNoTitulo(t) {
+  const m = (t || '').match(/R\$\s*([\d.]+(?:,\d{2})?)/);
+  return m ? Number(m[1].replace(/\./g, '').replace(',', '.')) || null : null;
 }
 
 async function baixar(url) {
@@ -154,10 +172,16 @@ export async function importar(codigo) {
   const desc = o.listing_description || '';
   const { blocos, aviso } = separarDescricao(desc);
   const fins = o.property_purposes || [];
-  const venda = fins.includes('FOR_SALE') ? num(o.sale_price) : null;
-  const locacao = fins.includes('FOR_RENT') ? num(o.rent_price) : null;
-  const tipo = TIPOS[o.property_type] || titulo(o.property_type || 'Imóvel');
-  const casa = /HOUSE|SOBRADO|TOWNHOUSE/.test(o.property_type || '');
+  let venda = fins.includes('FOR_SALE') ? num(o.sale_price) : null;
+  let locacao = fins.includes('FOR_RENT') ? num(o.rent_price) : null;
+  if (!venda && !locacao && fins.length === 1) {
+    const p = precoNoTitulo(o.title || o.website_title);
+    if (fins[0] === 'FOR_SALE') venda = p; else locacao = p;
+  }
+  const pt = o.property_type || '';
+  const tipo = TIPOS[pt] || titulo(pt || 'Imóvel');
+  const casa = CASA.test(pt), terreno = TERRENO.test(pt), rural = RURAL.test(pt), residencial = RESIDENCIAL.test(pt);
+  const unidade = UNIDADES[o.property_metreage] || 'm²';
   const vagasTexto = desc.match(/(\d+)\s*(?:vagas?|carros)/i);
   const amen = (o.amenities || []).filter(a => !/^(PICTURES|TAG_)/.test(a));
   const condNome = /condom[ií]nio|residencial|edif[ií]cio/i.test(desc) ? nomeCondominio(desc, o.city || '') : null;
@@ -165,13 +189,16 @@ export async function importar(codigo) {
   const medidas = {
     areaPrivativa: num(o.private_floor_area) || num(o.usable_floor_area) || num(o.area),
     areaTotal: num(o.gross_floor_area),
-    rotuloArea: casa ? 'Área construída' : 'Área privativa',
+    unidade,
+    rotuloArea: casa ? 'Área construída' : terreno ? 'Área do terreno' : rural ? 'Área total' : residencial ? 'Área privativa' : 'Área útil',
     rotuloAreaTotal: casa ? 'Área do terreno' : 'Área total',
     quartos: num(o.bedrooms) || 0,
     suites: num(o.suites) || 0,
     banheiros: num(o.bathrooms) || 0,
     vagas: num(o.garages) || (vagasTexto ? Number(vagasTexto[1]) : 0),
   };
+  if (medidas.areaTotal && medidas.areaTotal === medidas.areaPrivativa) delete medidas.areaTotal;
+  if (!medidas.areaPrivativa && medidas.areaTotal && !casa) { medidas.areaPrivativa = medidas.areaTotal; delete medidas.areaTotal; }
   const andar = desc.match(/(\d{1,2})\s*º?\s*andar/i);
   if (andar) medidas.andar = Number(andar[1]);
   const frente = desc.match(/(\d+(?:[.,]\d+)?)\s*m(?:etros|ts)?\.?\s*de\s*frente/i);
@@ -218,7 +245,8 @@ export async function importar(codigo) {
     origem: urlFinal,
     finalidade: [venda && 'Venda', locacao && 'Locação'].filter(Boolean),
     tipo,
-    titulo: tituloLimpo({ tipo, quartos: num(o.bedrooms), suites: num(o.suites), condominio: condNome, bairro: o.neighborhood_display || o.neighborhood }),
+    titulo: tituloLimpo({ tipo, quartos: residencial ? num(o.bedrooms) : 0, suites: residencial ? num(o.suites) : 0, condominio: condNome,
+      bairro: o.neighborhood_display || o.neighborhood, cidade: o.city, area: num(o.area) || num(o.gross_floor_area), unidade }),
     tituloSite: o.title || o.website_title,
     endereco: { bairro: o.neighborhood_display || o.neighborhood, cidade: o.city, uf: o.state },
     atualizadoEm: (o.updated_at || new Date().toISOString()).slice(0, 10),
@@ -250,10 +278,13 @@ export async function importar(codigo) {
   mesclar(dados, extra);
 
   // planta ilustrativa a partir de área, cômodos e ambientes citados no anúncio
-  if (!dados.planta) dados.planta = gerarPlanta({ ...dados.medidas, casa, amenities: amen, descricao: desc });
+  // (só para imóveis residenciais com quartos; terrenos, rurais e comerciais não têm cômodos no anúncio)
+  if (!dados.planta && residencial && dados.medidas.quartos > 0 && dados.medidas.unidade === 'm²')
+    dados.planta = gerarPlanta({ ...dados.medidas, casa, amenities: amen, descricao: desc });
 
   // região: pontos de interesse ao redor (OpenStreetMap)
-  if (!dados.regiao) {
+  // imóveis rurais ficam longe do centro: a região medida a partir da cidade enganaria
+  if (!dados.regiao && !rural) {
     try {
       dados.regiao = await buscarRegiao(dados.endereco, dados.condominio?.nome);
       if (dados.regiao) dados.fontes.regiao = 'OpenStreetMap';
