@@ -1,11 +1,10 @@
 {
-  "compra": 5.7344,
-  "venda": 5.7344,
+  "compra": 5.7316,
+  "venda": 5.7322,
   "maxima": null,
   "minima": null,
-  "variacaoPct": 0.8636307670659445,
+  "variacaoPct": -0.038364955357146374,
   "historico": [
-    5.6143,
     5.6518,
     5.7324,
     5.7851,
@@ -24,9 +23,10 @@
     5.6706,
     5.7726,
     5.6853,
-    5.7344
+    5.7344,
+    5.7322
   ],
-  "atualizadoEm": "2026-12-10T13:00:00-03:00",
-  "boletim": "fechamento",
-  "fonte": "Banco Central · PTAX fechamento"
+  "atualizadoEm": "2026-12-11T10:11:13-03:00",
+  "boletim": "abertura",
+  "fonte": "Banco Central · PTAX abertura"
 }
