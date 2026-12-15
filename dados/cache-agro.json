@@ -91,16 +91,16 @@
     "praca": "média PR (13 praças)"
   },
   "boi__estado": {
-    "valor": 397.5,
-    "variacaoPct": 0.5,
+    "valor": 398,
+    "variacaoPct": 0.1,
     "data": "2026-12-15",
     "media": true,
     "uf": "PR",
     "n": 14,
-    "min": 397.5,
-    "max": 397.5,
+    "min": 398,
+    "max": 398,
     "valores": [
-      397.5
+      398
     ],
     "praca": "média PR (14 praças)"
   },
