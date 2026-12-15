@@ -105,16 +105,16 @@
     "praca": "média PR (14 praças)"
   },
   "vaca__estado": {
-    "valor": 366.5,
-    "variacaoPct": 0.1,
+    "valor": 366,
+    "variacaoPct": 0.8,
     "data": "2026-12-15",
     "media": true,
     "uf": "PR",
     "n": 14,
-    "min": 366.5,
-    "max": 366.5,
+    "min": 366,
+    "max": 366,
     "valores": [
-      366.5
+      366
     ],
     "praca": "média PR (14 praças)"
   },
