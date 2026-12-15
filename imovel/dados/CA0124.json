@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2024-09-03",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 15000000,
@@ -359,5 +360,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Bela Suiça, em Londrina/PR. Num raio de 1,5 km há 8 escolas, 15 farmácias e clínicas, 8 mercados e padarias e 16 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.33523,
+      "lng": -51.16352,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Centro de Educação Infantil Dom Geraldo Fernandes",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": -0.98
+      },
+      {
+        "nome": "Escola Pio XII",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": -1.08
+      },
+      {
+        "nome": "Escola Municipal Norman Prochet",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": -2.58
+      },
+      {
+        "nome": "Hospital do Coração - Unidade Bela Suíça",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.7,
+        "ang": 1.6
+      },
+      {
+        "nome": "Farmácia São João",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": -0.66
+      },
+      {
+        "nome": "Hospital do Câncer",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.9,
+        "ang": -0.61
+      },
+      {
+        "nome": "Nelson Boulangerie",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.4,
+        "ang": -3.05
+      },
+      {
+        "nome": "Tusura Panificadora e Confeitaria",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 1.2,
+        "ang": -0.24
+      },
+      {
+        "nome": "Supermercados Viscardi",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.3,
+        "ang": -0.86
+      },
+      {
+        "nome": "Parque Igapó I",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.5,
+        "ang": -0.54
+      },
+      {
+        "nome": "Praça Adolfo Barbosa Góis",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": -0.55
+      },
+      {
+        "nome": "Parque José de Azevedo",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.7,
+        "ang": -1.65
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.5,
+        "ang": -3.01
+      },
+      {
+        "nome": "Bradesco",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 1,
+        "ang": -1.03
+      },
+      {
+        "nome": "Auto Posto Via Lago",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.1,
+        "ang": -1.01
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 1,
+        "ang": -0.93
+      }
+    ]
+  }
 }

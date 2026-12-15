@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-03-10",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 520000,
@@ -265,5 +266,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Gleba Palhano, em Londrina/PR. Num raio de 1,5 km há 9 escolas, 7 farmácias e clínicas, 12 mercados e padarias e 5 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.32943,
+      "lng": -51.18542,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Faculdade Teológica Sul Americana",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": 1.86
+      },
+      {
+        "nome": "Escola Municipal Professor Joaquim Pereira Mendes",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": -2.06
+      },
+      {
+        "nome": "Faculdade Arthur Thomas",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.1,
+        "ang": -1.02
+      },
+      {
+        "nome": "Hospital Araucária de Londrina",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": -1.2
+      },
+      {
+        "nome": "Farmácia Preço Popular",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.9,
+        "ang": 0.1
+      },
+      {
+        "nome": "Farmácia Escola",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 1.1,
+        "ang": -2.73
+      },
+      {
+        "nome": "Super Muffato Aurora",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.8,
+        "ang": -0.1
+      },
+      {
+        "nome": "Aurora Shopping Londrina",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.8,
+        "ang": -0.08
+      },
+      {
+        "nome": "Panetteria Palhano",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.9,
+        "ang": 0.46
+      },
+      {
+        "nome": "Praça dos Pioneiros",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": -1.15
+      },
+      {
+        "nome": "Café Mojo",
+        "categoria": "Café",
+        "tipo": "lazer",
+        "km": 0.8,
+        "ang": -0.26
+      },
+      {
+        "nome": "Praça Prefeito Goichi",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1.2,
+        "ang": -0.46
+      },
+      {
+        "nome": "Auto Posto Palhano",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.8,
+        "ang": 0.19
+      },
+      {
+        "nome": "Shell",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.1,
+        "ang": 1.58
+      },
+      {
+        "nome": "Agência dos Correios Catuaí",
+        "categoria": "Correios",
+        "tipo": "servicos",
+        "km": 1.3,
+        "ang": 1.6
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.3,
+        "ang": -2.8
+      }
+    ]
+  }
 }

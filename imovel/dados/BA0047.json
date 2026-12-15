@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-08-26",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": null,
@@ -73,5 +74,77 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Contorno Norte, em Ibiporã/PR. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.28053,
+      "lng": -51.09227,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual do Jardim San Rafael",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 2,
+        "ang": -0.04
+      },
+      {
+        "nome": "Centro de Educação Infantil Padre Cláudio Romano",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 2,
+        "ang": -0.2
+      },
+      {
+        "nome": "Escola Municipal Professora Vanildes Gonçalves Nalin E.I.E.F",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 2,
+        "ang": 0.42
+      },
+      {
+        "nome": "Praça Jardim San Rafael",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1.8,
+        "ang": -0.14
+      },
+      {
+        "nome": "Conjunto Habitacional José Maurício Barroso",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 2.1,
+        "ang": -3.11
+      },
+      {
+        "nome": "Restaurante Contorno Norte",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 2.2,
+        "ang": -1.1
+      },
+      {
+        "nome": "Auto Posto Ceasa",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.6,
+        "ang": 2.02
+      },
+      {
+        "nome": "Shell",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2.1,
+        "ang": -1.11
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 1.1,
+        "ang": 0.52
+      }
+    ]
+  }
 }

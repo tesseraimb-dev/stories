@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-10-07",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": null,
@@ -120,5 +121,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Cinco Conjunto, em Londrina/PR. Num raio de 1,5 km há 12 escolas, 11 farmácias e clínicas, 8 mercados e padarias e 10 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.25458,
+      "lng": -51.14793,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Municipal Professor Moacyr Teixeira",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.1,
+        "ang": 1.78
+      },
+      {
+        "nome": "Escola Estadual Cívico-Militar Professor Lauro Gomes da Veiga Pessoa",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": -0.58
+      },
+      {
+        "nome": "Colégio Estadual Cívico-Militar Professora Olympia Morais Tormenta",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": 0.92
+      },
+      {
+        "nome": "Farmácia Maria Cecília",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.2,
+        "ang": 2.03
+      },
+      {
+        "nome": "Unidade Básica de Saúde Doutor Orlando Vicentini",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": 1.15
+      },
+      {
+        "nome": "Panvel",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": 1.7
+      },
+      {
+        "nome": "Panificadora e Confeitaria Pães Londrina",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.1,
+        "ang": 2.38
+      },
+      {
+        "nome": "Nadyne II",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.8,
+        "ang": -1.59
+      },
+      {
+        "nome": "Pedrosa 3",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.9,
+        "ang": -0.39
+      },
+      {
+        "nome": "Pizzaria Parma Pizza",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 1.11
+      },
+      {
+        "nome": "Praça Fernandes Mendes de Mello",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.5,
+        "ang": 2.2
+      },
+      {
+        "nome": "Praça Ângelo Kretã",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.7,
+        "ang": -0.75
+      },
+      {
+        "nome": "Itaú",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.5,
+        "ang": 2.31
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.6,
+        "ang": 2.5
+      },
+      {
+        "nome": "Posto Cincão",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.8,
+        "ang": 2.73
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.1,
+        "ang": 2.06
+      }
+    ]
+  }
 }

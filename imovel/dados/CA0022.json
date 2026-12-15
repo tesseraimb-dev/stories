@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2023-09-27",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 2500000,
@@ -330,5 +331,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Quebec, em Ibiporã/PR. Num raio de 1,5 km há 5 escolas, 15 farmácias e clínicas, 9 mercados e padarias e 7 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.25783,
+      "lng": -51.05724,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Cívico-Militar Basílio de Lucca",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": 2.13
+      },
+      {
+        "nome": "Colégio Ética",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": 2.58
+      },
+      {
+        "nome": "Colégio Estadual Teothônio Brandão Vilela",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": -0.07
+      },
+      {
+        "nome": "Unidade Basica de Saúde Doutor Antonio Carlos Gomes",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": 3.12
+      },
+      {
+        "nome": "UPA 24 horas",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": 1.69
+      },
+      {
+        "nome": "Farmácia Drogamais",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 1,
+        "ang": 0.85
+      },
+      {
+        "nome": "Chaves Atacarejo",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": -0.16
+      },
+      {
+        "nome": "Mercearia Estoril",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": 1.59
+      },
+      {
+        "nome": "Panificadora Suprema",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": -0.2
+      },
+      {
+        "nome": "Praça Jardim Cinquentenário",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.7,
+        "ang": -0.91
+      },
+      {
+        "nome": "Ginásio Municipal Gnnan",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.7,
+        "ang": -0.07
+      },
+      {
+        "nome": "Praça Jardim Canaã",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.9,
+        "ang": -0.78
+      },
+      {
+        "nome": "Auto Posto San Domingo",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.9,
+        "ang": 0.78
+      },
+      {
+        "nome": "Auto Posto Souza Naves",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1,
+        "ang": 1.31
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 1.6,
+        "ang": 0.99
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.2,
+        "ang": -2.96
+      }
+    ]
+  }
 }

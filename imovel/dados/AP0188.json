@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-08-07",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 970000,
@@ -272,5 +273,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Residencial do Lago, em Londrina/PR. Num raio de 1,5 km há 11 escolas, 10 farmácias e clínicas, 9 mercados e padarias e 9 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.32677,
+      "lng": -51.18226,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Faculdade Arthur Thomas",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": -1.19
+      },
+      {
+        "nome": "Colégio Universitário",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1,
+        "ang": -0.31
+      },
+      {
+        "nome": "Faculdade Teológica Sul Americana",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 1.1,
+        "ang": 2.06
+      },
+      {
+        "nome": "Hospital Araucária de Londrina",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": -1.63
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": 0.78
+      },
+      {
+        "nome": "Farmácia Preço Popular",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.7,
+        "ang": 0.62
+      },
+      {
+        "nome": "Super Muffato Aurora",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.5,
+        "ang": 0.46
+      },
+      {
+        "nome": "Aurora Shopping Londrina",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.5,
+        "ang": 0.49
+      },
+      {
+        "nome": "Angeloni",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.8,
+        "ang": 0.31
+      },
+      {
+        "nome": "Praça Pé Vermelho",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 1.08
+      },
+      {
+        "nome": "Aterro do Lago Igapó",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.5,
+        "ang": -0.9
+      },
+      {
+        "nome": "Café Mojo",
+        "categoria": "Café",
+        "tipo": "lazer",
+        "km": 0.5,
+        "ang": 0.17
+      },
+      {
+        "nome": "Auto Posto Palhano",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.6,
+        "ang": 0.79
+      },
+      {
+        "nome": "Shell",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.4,
+        "ang": 1.81
+      },
+      {
+        "nome": "Auto Posto Quebec",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.5,
+        "ang": -1.19
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.6,
+        "ang": 2.81
+      }
+    ]
+  }
 }

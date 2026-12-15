@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-04-24",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": null,
@@ -280,5 +281,125 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Santa Rosa, em Londrina/PR. Num raio de 1,5 km há 9 escolas, 8 farmácias e clínicas, 12 mercados e padarias e 7 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.30879,
+      "lng": -51.14353,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Centro Municipal de Educação Infantil Abdias do Nascimento",
+        "categoria": "Escola de educação infantil",
+        "tipo": "educacao",
+        "km": 0.1,
+        "ang": -0.86
+      },
+      {
+        "nome": "Centro Municipal de Educação Infantil Malvina Poppi Pedrialli",
+        "categoria": "Escola de educação infantil",
+        "tipo": "educacao",
+        "km": 0.2,
+        "ang": -2.15
+      },
+      {
+        "nome": "Faculdade Unicesumar",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": -1.11
+      },
+      {
+        "nome": "Unidade Básica de Saúde Fraternidade",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": 3.07
+      },
+      {
+        "nome": "Maternidade Municipal Lucilla Ballalai",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.9,
+        "ang": 2.99
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 1.1,
+        "ang": 1.97
+      },
+      {
+        "nome": "Boulevard Londrina Shopping",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.5,
+        "ang": 2.28
+      },
+      {
+        "nome": "Panificadora Três Marcos",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.6,
+        "ang": -1.49
+      },
+      {
+        "nome": "Super Golff",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.9,
+        "ang": 0.23
+      },
+      {
+        "nome": "Royal Park Estacionamento",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1.3,
+        "ang": 2.84
+      },
+      {
+        "nome": "Pizzaria Fornelli",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 1.4,
+        "ang": 2.47
+      },
+      {
+        "nome": "Praça Willie Davids",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1.5,
+        "ang": 2.95
+      },
+      {
+        "nome": "Correios",
+        "tipo": "servicos",
+        "km": 0.7,
+        "ang": 3.1
+      },
+      {
+        "nome": "Ipiranga",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.9,
+        "ang": 2.91
+      },
+      {
+        "nome": "Herrera",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.2,
+        "ang": 2.74
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.7,
+        "ang": 3.13
+      }
+    ]
+  }
 }

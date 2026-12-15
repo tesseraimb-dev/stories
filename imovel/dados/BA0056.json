@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-06-29",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 13000000,
@@ -193,5 +194,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Cilo 3, em Londrina/PR. Num raio de 1,5 km há 1 mercado ou padaria. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.28439,
+      "lng": -51.21853,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "ESCOLA MUNICIPAL MARIA TEREZA MELEIRO AMANCIO, PROF.",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.6,
+        "ang": -0.12
+      },
+      {
+        "nome": "Colégio Estadual Polivalente",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.7,
+        "ang": 0.34
+      },
+      {
+        "nome": "Colégio Estadual Cívico-Militar Tsuru Oguido",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.8,
+        "ang": 0.08
+      },
+      {
+        "nome": "Unidade Básica de Saúde Municipal Herbert de Souza - Betinho",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1.7,
+        "ang": 0.3
+      },
+      {
+        "nome": "Farmácia São João",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 2,
+        "ang": 2.49
+      },
+      {
+        "nome": "Pronto Atendimento Leonor",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 2.1,
+        "ang": 0.36
+      },
+      {
+        "nome": "Assaí Atacadista",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.1,
+        "ang": 0.89
+      },
+      {
+        "nome": "Tonhão Max Supermercados",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.8,
+        "ang": -0.05
+      },
+      {
+        "nome": "Supermercado Santarém",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.9,
+        "ang": 0.24
+      },
+      {
+        "nome": "Praça do CÈU",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1.6,
+        "ang": 0.34
+      },
+      {
+        "nome": "Espeto do Cebola",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 2.3,
+        "ang": 2.46
+      },
+      {
+        "nome": "Praça dos Escritores",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 2.4,
+        "ang": 0.18
+      },
+      {
+        "nome": "Posto Birigui",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2.1,
+        "ang": 0.74
+      },
+      {
+        "nome": "Petrofive",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2.2,
+        "ang": 0.5
+      },
+      {
+        "nome": "Posto Herrera",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2.4,
+        "ang": 0.63
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 1.7,
+        "ang": 0.39
+      }
+    ]
+  }
 }

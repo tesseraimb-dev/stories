@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-08-10",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 350000,
@@ -161,5 +162,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Jardim Beltrão, em Ibiporã/PR. Num raio de 1,5 km há 7 escolas, 30 farmácias e clínicas, 15 mercados e padarias e 18 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.27415,
+      "lng": -51.05202,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Antônio Iglesias",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": 0.61
+      },
+      {
+        "nome": "Colégio Estadual Olavo Bilac",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": -1.92
+      },
+      {
+        "nome": "Centro Tecnológico do Trabalhador",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": -0.57
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": -1.49
+      },
+      {
+        "nome": "Biogeo - Farmácia de Manipulação",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": -1.12
+      },
+      {
+        "nome": "Farmacia Nissei",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": -1.02
+      },
+      {
+        "nome": "Alvorada Casa de Canes - Mercado - Açougue - Sacolão",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": -2.76
+      },
+      {
+        "nome": "Almeida Mercado",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": -1.53
+      },
+      {
+        "nome": "Shopping Terra Bonita",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.6,
+        "ang": -0.99
+      },
+      {
+        "nome": "Ginásio de Esportes Pedro Dias",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": 2.88
+      },
+      {
+        "nome": "Restaurante Frago Frito",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": -2.79
+      },
+      {
+        "nome": "Bentô Sushi",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": -2.31
+      },
+      {
+        "nome": "Auto Posto Zapa",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": -3.1
+      },
+      {
+        "nome": "Sicredi",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.5,
+        "ang": -1.06
+      },
+      {
+        "nome": "Auto Posto Ortec",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.5,
+        "ang": -1.17
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.5,
+        "ang": -3.05
+      }
+    ]
+  }
 }

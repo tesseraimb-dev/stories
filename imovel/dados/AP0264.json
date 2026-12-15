@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-11-18",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 290000,
@@ -254,5 +255,125 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Amaro, em Londrina/PR. Num raio de 1,5 km há 12 escolas, 13 farmácias e clínicas, 16 mercados e padarias e 12 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.31064,
+      "lng": -51.14755,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Centro Municipal de Educação Infantil Malvina Poppi Pedrialli",
+        "categoria": "Escola de educação infantil",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": -0.97
+      },
+      {
+        "nome": "Centro Municipal de Educação Infantil Abdias do Nascimento",
+        "categoria": "Escola de educação infantil",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": -0.49
+      },
+      {
+        "nome": "CIEE - Centro de Integração Empresa-Escola",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": 2.51
+      },
+      {
+        "nome": "Unidade Básica de Saúde Fraternidade",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.2,
+        "ang": -1.18
+      },
+      {
+        "nome": "Maternidade Municipal Lucilla Ballalai",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": -2.96
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": 1.61
+      },
+      {
+        "nome": "Boulevard Londrina Shopping",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.2,
+        "ang": 1.23
+      },
+      {
+        "nome": "Hiper Condor Londrina",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.6,
+        "ang": -2.68
+      },
+      {
+        "nome": "Supermercados Viscardi",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.6,
+        "ang": 2.42
+      },
+      {
+        "nome": "Royal Park Estacionamento",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.9,
+        "ang": 2.93
+      },
+      {
+        "nome": "Kiberama",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.9,
+        "ang": -3.13
+      },
+      {
+        "nome": "Kilomania",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 1,
+        "ang": 2.76
+      },
+      {
+        "nome": "Correios",
+        "tipo": "servicos",
+        "km": 0.3,
+        "ang": -2.61
+      },
+      {
+        "nome": "Auto Posto Lotus",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.5,
+        "ang": 2.39
+      },
+      {
+        "nome": "Herrera",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.8,
+        "ang": 2.78
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.1,
+        "ang": 2.45
+      }
+    ]
+  }
 }

@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-07-22",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 380000,
@@ -335,5 +336,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Pedro Baize, em Ibiporã/PR. Num raio de 1,5 km há 9 escolas, 10 farmácias e clínicas, 5 mercados e padarias e 13 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.27462,
+      "lng": -51.03524,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "CAIC - Centro de Atenção Integral a Criança e ao Adolescente",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": -0.2
+      },
+      {
+        "nome": "Colégio Estadual Cívico-Militar Ulysses Guimarães",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1,
+        "ang": 0.49
+      },
+      {
+        "nome": "Escola Municipal Prefeito Mário de Menezes",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1,
+        "ang": -1.54
+      },
+      {
+        "nome": "Farmacia Vale Verde",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 1,
+        "ang": -2.57
+      },
+      {
+        "nome": "Farmácia Nissei",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 1.1,
+        "ang": -2.58
+      },
+      {
+        "nome": "Farmácia Nossa Senhora Aparecida",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 1.1,
+        "ang": -2.61
+      },
+      {
+        "nome": "Supermercado Supersul",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.1,
+        "ang": -2.53
+      },
+      {
+        "nome": "Panificadora e Confeitaria Cia do Pão",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 1.1,
+        "ang": -2.61
+      },
+      {
+        "nome": "In Natura Produtos Naturais",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.5,
+        "ang": -2.58
+      },
+      {
+        "nome": "Praça Eugênio Esperandio",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.9,
+        "ang": -2.69
+      },
+      {
+        "nome": "S.E.R.I - Sociedade Esportiva de Ibiporã",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.9,
+        "ang": -2.66
+      },
+      {
+        "nome": "Bom Bife",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 1,
+        "ang": -1.81
+      },
+      {
+        "nome": "Auto Posto San Domingos",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.3,
+        "ang": -1.72
+      },
+      {
+        "nome": "Auto Posto Florida (Petrobras)",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1,
+        "ang": -1.78
+      },
+      {
+        "nome": "Auto Posto Ibiporã",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.1,
+        "ang": -2.52
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.7,
+        "ang": 0.03
+      }
+    ]
+  }
 }

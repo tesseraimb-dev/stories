@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-09-25",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 450000,
@@ -219,5 +220,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Jardim Novo Sabará, em Londrina/PR. Num raio de 1,5 km há 12 escolas, 1 farmácia ou clínica, 2 mercados e padarias e 6 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.3159,
+      "lng": -51.20901,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Municipal Cecília Hermínia Oliveira Gonçalves",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": -2.47
+      },
+      {
+        "nome": "Centro de Educação Física e Esporte",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": 1.12
+      },
+      {
+        "nome": "Centro de Educação, Comunicação e Artes",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 1,
+        "ang": 1.31
+      },
+      {
+        "nome": "UPA Sabará",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.1,
+        "ang": -2.2
+      },
+      {
+        "nome": "Farmácia São João",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 1.6,
+        "ang": 0.37
+      },
+      {
+        "nome": "Unidade Básica de Saúde Municipal Carlos Augusto Mungo Genez",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1.6,
+        "ang": -0.46
+      },
+      {
+        "nome": "Planos Supermercados",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.9,
+        "ang": -2.83
+      },
+      {
+        "nome": "Supermercado Maffei",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.3,
+        "ang": -0.43
+      },
+      {
+        "nome": "Supermercado Tonhão Maxi",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.5,
+        "ang": -2.47
+      },
+      {
+        "nome": "Restaurante Pinheiros",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 1.2,
+        "ang": -0.45
+      },
+      {
+        "nome": "Perobal",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1.3,
+        "ang": 0.65
+      },
+      {
+        "nome": "Restaurante Universitário",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 1.3,
+        "ang": 0.92
+      },
+      {
+        "nome": "Agencia dos Correios",
+        "categoria": "Correios",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": 2.32
+      },
+      {
+        "nome": "Posto Cid",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.8,
+        "ang": 2.54
+      },
+      {
+        "nome": "Banco do Brasil",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 1.4,
+        "ang": 0.84
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.1,
+        "ang": -2.52
+      }
+    ]
+  }
 }

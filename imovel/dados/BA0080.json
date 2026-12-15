@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-10-29",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 2000000,
@@ -80,5 +81,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Waldemar Hauer, em Londrina/PR. Num raio de 1,5 km há 6 escolas, 4 farmácias e clínicas, 1 mercado ou padaria e 1 opção de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.2903,
+      "lng": -51.12703,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Municipal Hikoma Udihara",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": -0.36
+      },
+      {
+        "nome": "Colégio Estadual Cívico-Militar Carlos de Almeida",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": -1.22
+      },
+      {
+        "nome": "Escola Municipal Pedro Vergara Correa",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.1,
+        "ang": -1.65
+      },
+      {
+        "nome": "Droga Mais",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": -0.79
+      },
+      {
+        "nome": "Unidade Básica de Saúde Irmã Maria Osvalda Kneer",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.7,
+        "ang": -0.71
+      },
+      {
+        "nome": "Unidade Básica de Saúde Armando Porto Alegre",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1.3,
+        "ang": 2.62
+      },
+      {
+        "nome": "Atacadão",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.5,
+        "ang": 2.86
+      },
+      {
+        "nome": "Matinal",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 2,
+        "ang": -2.47
+      },
+      {
+        "nome": "Panificadora Três Marcos",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 2.2,
+        "ang": 2.41
+      },
+      {
+        "nome": "Praça Bem-Aventurado José Marello",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.9,
+        "ang": 0.14
+      },
+      {
+        "nome": "Conjunto Habitacional José Maurício Barroso",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1.8,
+        "ang": -0.67
+      },
+      {
+        "nome": "Praça Norte Farid Libos",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 2,
+        "ang": -2.6
+      },
+      {
+        "nome": "Ipiranga",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": 1.48
+      },
+      {
+        "nome": "Posto Alvorada",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.6,
+        "ang": 2.93
+      },
+      {
+        "nome": "Posto Cid",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2.4,
+        "ang": 1.76
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.8,
+        "ang": 0.19
+      }
+    ]
+  }
 }

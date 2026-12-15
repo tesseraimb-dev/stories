@@ -12,9 +12,10 @@
     "cidade": "Londrina",
     "uf": "PR"
   },
-  "atualizadoEm": "2026-10-19",
+  "atualizadoEm": "2026-12-14",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": null,
@@ -37,6 +38,7 @@
     "Barracão para alugar, 1.598,28 m² por R$ 29.500/mês - Alpes - Londrina/PR",
     "Imóvel conta com infraestrutura completa:",
     [
+      "Zoneamento: ZI-1",
       "Área total construída: 1598,28m²",
       "Área total do terreno de 2654 m²",
       "Área de pátio e manobra: 821,17m²",
@@ -142,5 +144,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Alpes, em Londrina/PR. Num raio de 1,5 km há 6 escolas, 5 farmácias e clínicas, 4 mercados e padarias e 8 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.28309,
+      "lng": -51.16404,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "ESCOLA MUNICIPAL NEMAN SAHYUN",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": -1.51
+      },
+      {
+        "nome": "Instituto Federal do Paraná",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": -1.55
+      },
+      {
+        "nome": "Colégio Estadual Padre Wistremundo Roberto Perez Garcia",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1,
+        "ang": -2.97
+      },
+      {
+        "nome": "Unidade Básica de Saúde Carnascialli",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.7,
+        "ang": -1.85
+      },
+      {
+        "nome": "Farmácia São João",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.9,
+        "ang": -0.17
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 1,
+        "ang": 2.93
+      },
+      {
+        "nome": "Supermercado Carnascialli",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.6,
+        "ang": -1.89
+      },
+      {
+        "nome": "Supermercado Viscardi",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.9,
+        "ang": -2.83
+      },
+      {
+        "nome": "Amigão Supermercados",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1,
+        "ang": -2.56
+      },
+      {
+        "nome": "Estádio do Café",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": -2.36
+      },
+      {
+        "nome": "Autódromo Internacional Ayrton Senna",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": -2.77
+      },
+      {
+        "nome": "Pizzaria Piu Bella",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.9,
+        "ang": 3.08
+      },
+      {
+        "nome": "Posto Herrera",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.9,
+        "ang": -0.06
+      },
+      {
+        "nome": "BR;Petrobras",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.3,
+        "ang": 2.31
+      },
+      {
+        "nome": "Shell",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.5,
+        "ang": -0.16
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.9,
+        "ang": -2.73
+      }
+    ]
+  }
 }

@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-10-19",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": null,
@@ -65,5 +66,125 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Indústrias Leves, em Londrina/PR. Num raio de 1,5 km há 6 escolas, 4 farmácias e clínicas, 1 mercado ou padaria e 1 opção de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.28858,
+      "lng": -51.13159,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Cívico-Militar Carlos de Almeida",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": -0.64
+      },
+      {
+        "nome": "Colégio Estadual Cívico-Militar Professora Célia Moraes de Oliveira",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": 2.1
+      },
+      {
+        "nome": "Espemel - Escola Profissional e Social do Menor de Londrina.",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": 2.95
+      },
+      {
+        "nome": "Droga Mais",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 1,
+        "ang": -0.28
+      },
+      {
+        "nome": "Unidade Básica de Saúde Irmã Maria Osvalda Kneer",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1,
+        "ang": -0.25
+      },
+      {
+        "nome": "Unidade Básica de Saúde Armando Porto Alegre",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1,
+        "ang": 2.22
+      },
+      {
+        "nome": "Atacadão",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.2,
+        "ang": 2.59
+      },
+      {
+        "nome": "Matinal",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.6,
+        "ang": -2.38
+      },
+      {
+        "nome": "Max Atacadista",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 2,
+        "ang": -2.99
+      },
+      {
+        "nome": "Parque",
+        "tipo": "lazer",
+        "km": 1.4,
+        "ang": -2.12
+      },
+      {
+        "nome": "Praça Angelo Meranca",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1.9,
+        "ang": 2.22
+      },
+      {
+        "nome": "Restaurante Cozinha Brasil",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 2.1,
+        "ang": -2.73
+      },
+      {
+        "nome": "Ipiranga",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.7,
+        "ang": 0.84
+      },
+      {
+        "nome": "Posto Alvorada",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.2,
+        "ang": 2.69
+      },
+      {
+        "nome": "Shell",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2,
+        "ang": -2.7
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 1.2,
+        "ang": 0.18
+      }
+    ]
+  }
 }

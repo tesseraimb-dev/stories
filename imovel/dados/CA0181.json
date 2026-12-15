@@ -15,7 +15,8 @@
   },
   "atualizadoEm": "2026-03-09",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 2000000,
@@ -336,5 +337,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Canaã, em Londrina/PR. Num raio de 1,5 km há 15 escolas, 27 farmácias e clínicas, 14 mercados e padarias e 22 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.3255,
+      "lng": -51.1668,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual José de Anchieta",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": -2.24
+      },
+      {
+        "nome": "Integrale - Centro de Educação Continua em Odontologia",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": 0.26
+      },
+      {
+        "nome": "Colégio Universitário",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": -2.92
+      },
+      {
+        "nome": "Hospital Otocentro",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": 0.42
+      },
+      {
+        "nome": "Hospital do Coração Paes Leme",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": -0.5
+      },
+      {
+        "nome": "NeuroClinica",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": -0.06
+      },
+      {
+        "nome": "Viscardi",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.4,
+        "ang": -1.84
+      },
+      {
+        "nome": "Super Muffato",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": -0.99
+      },
+      {
+        "nome": "Angeloni",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.9,
+        "ang": 2.7
+      },
+      {
+        "nome": "Zerão",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": -0.17
+      },
+      {
+        "nome": "Iate Clube de Londrina",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 1.24
+      },
+      {
+        "nome": "Academia Arena Club",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": 0.3
+      },
+      {
+        "nome": "Banco do Brasil",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.5,
+        "ang": -0.17
+      },
+      {
+        "nome": "Bradesco",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.9,
+        "ang": 0.24
+      },
+      {
+        "nome": "Auto Posto Via Lago",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.9,
+        "ang": 0.21
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.6,
+        "ang": -0.43
+      }
+    ]
+  }
 }

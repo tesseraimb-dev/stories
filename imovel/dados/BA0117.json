@@ -15,7 +15,8 @@
   },
   "atualizadoEm": "2026-03-05",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 1500000,
@@ -188,5 +189,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Jardim Higienópolis, em Londrina/PR. Num raio de 1,5 km há 14 escolas, 25 farmácias e clínicas, 16 mercados e padarias e 20 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.31663,
+      "lng": -51.15389,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "CIEE - Centro de Integração Empresa-Escola",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": -1.19
+      },
+      {
+        "nome": "Senac",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": 2.54
+      },
+      {
+        "nome": "Centro Municipal de Educação Infantil Valéria Veronesi",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1,
+        "ang": -2.02
+      },
+      {
+        "nome": "Santa Casa de Londrina",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": 2.98
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": -2.63
+      },
+      {
+        "nome": "Farmácia Super Popular Duque - Super Quadra",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": 1.86
+      },
+      {
+        "nome": "Super Muffato Celso Garcia",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": -1.46
+      },
+      {
+        "nome": "Supermercados Viscardi",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": -0.94
+      },
+      {
+        "nome": "Padaria e Restaurante Nathalia",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": -2.58
+      },
+      {
+        "nome": "Pizzaria Fornelli",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": -2.13
+      },
+      {
+        "nome": "Puebla",
+        "categoria": "Café",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": -3.08
+      },
+      {
+        "nome": "Café Pistelli",
+        "categoria": "Café",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": 1.97
+      },
+      {
+        "nome": "BR",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.3,
+        "ang": 2.11
+      },
+      {
+        "nome": "Auto Posto Lotus",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": -0.86
+      },
+      {
+        "nome": "Banco do Brasil",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.5,
+        "ang": -2.06
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.3,
+        "ang": -2.75
+      }
+    ]
+  }
 }

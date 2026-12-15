@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-06-08",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 330000,
@@ -192,5 +193,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Jardim São Paulo II, em Londrina/PR. Num raio de 1,5 km há 6 escolas, 7 farmácias e clínicas, 9 mercados e padarias e 7 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.2551,
+      "lng": -51.17646,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Municipal Ignez Corso Andreazza",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": 0.54
+      },
+      {
+        "nome": "Colégio Estadual Professora Roseli Piotto Roehrig",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": 2.63
+      },
+      {
+        "nome": "Projeto Viva Vida",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.1,
+        "ang": -2.78
+      },
+      {
+        "nome": "Vale Verde",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": 1.4
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.7,
+        "ang": 1.15
+      },
+      {
+        "nome": "Farmacias Nissei",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.9,
+        "ang": 0.98
+      },
+      {
+        "nome": "Supermercados Santarém",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.6,
+        "ang": 1.22
+      },
+      {
+        "nome": "Em breve novo estabelecimento",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.9,
+        "ang": 0.37
+      },
+      {
+        "nome": "Padaria PoliPães",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.9,
+        "ang": 0.76
+      },
+      {
+        "nome": "Praça Máximo Menghini",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.2,
+        "ang": 2.62
+      },
+      {
+        "nome": "Praça Alexandre Santoro",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.5,
+        "ang": 2.39
+      },
+      {
+        "nome": "Fish King",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.9,
+        "ang": 0.86
+      },
+      {
+        "nome": "Posto Ipiranga",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.7,
+        "ang": 1.36
+      },
+      {
+        "nome": "Posto Cincão",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.4,
+        "ang": 0.24
+      },
+      {
+        "nome": "Auto Posto Leblon",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.9,
+        "ang": 0.21
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 1.1,
+        "ang": 1.17
+      }
+    ]
+  }
 }

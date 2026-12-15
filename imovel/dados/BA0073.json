@@ -12,7 +12,8 @@
   },
   "atualizadoEm": "2026-08-12",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": null,
@@ -96,5 +97,22 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Taquara do Reino, em Ibiporã/PR. Num raio de 1,5 km há 1 farmácia ou clínica. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.15885,
+      "lng": -51.02265,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "UBS - Unidade Básica de Saúde - Prefº Mauro José Pierro",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.2,
+        "ang": 2.26
+      }
+    ]
+  }
 }

@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-09-24",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 189000,
@@ -166,5 +167,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Maria Celina, em Londrina/PR. Num raio de 1,5 km há 5 escolas, 5 farmácias e clínicas, 6 mercados e padarias e 6 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.26565,
+      "lng": -51.19306,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "CMEI Irmã Maria Nívea",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": 2.9
+      },
+      {
+        "nome": "Escola Municipal Américo Sabino Coimbra",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1,
+        "ang": -3.1
+      },
+      {
+        "nome": "Colégio Estadual Cívico-Militar Vista Bela",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1,
+        "ang": 3.11
+      },
+      {
+        "nome": "Unidade Básica de Saúde Doutor José Guidugli",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": 3.11
+      },
+      {
+        "nome": "Unidade Básica de Saúde Doutor  Bruno Piancastelli Filho",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": -0.16
+      },
+      {
+        "nome": "Farmácia Super Popular",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": -3.12
+      },
+      {
+        "nome": "W Brasil",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.5,
+        "ang": 2.83
+      },
+      {
+        "nome": "Panificadora Roma",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": -2.44
+      },
+      {
+        "nome": "Oba Oba Queijos e Iogurtes",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1,
+        "ang": -0.53
+      },
+      {
+        "nome": "Praça Rosa Bergamin",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.2,
+        "ang": 0.94
+      },
+      {
+        "nome": "Praça Raymundo Ramos da Costa Almeida",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.5,
+        "ang": 1.52
+      },
+      {
+        "nome": "Pizzaria D'Leari",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": -3.1
+      },
+      {
+        "nome": "Posto Delta",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.2,
+        "ang": -2.63
+      },
+      {
+        "nome": "Posto Ipiranga",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.9,
+        "ang": -0.26
+      },
+      {
+        "nome": "Auto Posto Santiago",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2,
+        "ang": 1.31
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.5,
+        "ang": -0.13
+      }
+    ]
+  }
 }

@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-11-17",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 330000,
@@ -326,5 +327,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Jardim Pacaembu, em Londrina/PR. Num raio de 1,5 km há 3 escolas, 4 farmácias e clínicas, 3 mercados e padarias e 9 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.27922,
+      "lng": -51.14696,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Cívico-Militar Monsenhor Josemaria Escriva",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": -2.88
+      },
+      {
+        "nome": "Escola Municipal Haydee Colli Monteiro",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.1,
+        "ang": 3.1
+      },
+      {
+        "nome": "Espemel - Escola Profissional e Social do Menor de Londrina.",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 1.4,
+        "ang": 1.04
+      },
+      {
+        "nome": "Unidade Básica de Saúde Doutor Roberto Schnitzler",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": 0.96
+      },
+      {
+        "nome": "Unidade Básica de Saúde João Batista de Oliveira Filho",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": -2.95
+      },
+      {
+        "nome": "Farmácia São João",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.9,
+        "ang": 2.82
+      },
+      {
+        "nome": "Matinal",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.4,
+        "ang": -0.09
+      },
+      {
+        "nome": "Max Atacadista",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.8,
+        "ang": 2.06
+      },
+      {
+        "nome": "Londrina Norte Shopping",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.9,
+        "ang": 2.2
+      },
+      {
+        "nome": "Praça Norte Farid Libos",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 0.56
+      },
+      {
+        "nome": "Restaurante Cozinha Brasil",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": 2.72
+      },
+      {
+        "nome": "Praça Comunitária",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.7,
+        "ang": -2.16
+      },
+      {
+        "nome": "Shell",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.3,
+        "ang": 2.42
+      },
+      {
+        "nome": "Posto Herrera",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1,
+        "ang": 2.73
+      },
+      {
+        "nome": "Posto Cid",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.2,
+        "ang": -1.88
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.5,
+        "ang": 0.63
+      }
+    ]
+  }
 }

@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-09-23",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 495000,
@@ -262,5 +263,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "São Vicente, em Londrina/PR. Num raio de 1,5 km há 7 escolas, 11 farmácias e clínicas, 7 mercados e padarias e 14 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.30266,
+      "lng": -51.17429,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Marista de Londrina",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": -3.05
+      },
+      {
+        "nome": "SESI",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": 2.87
+      },
+      {
+        "nome": "IFPR - Instituto Federal do Paraná",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": 1.84
+      },
+      {
+        "nome": "UPA Centro-Oeste (FECHADA)",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": -2.24
+      },
+      {
+        "nome": "Unidade Básica de Saúde Luiz Maques de Mendonça",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": -0.46
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": 1.02
+      },
+      {
+        "nome": "Atacadão",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.2,
+        "ang": -2.88
+      },
+      {
+        "nome": "Super Muffato Quintino",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.4,
+        "ang": 0.5
+      },
+      {
+        "nome": "Viscardi",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.6,
+        "ang": 0.52
+      },
+      {
+        "nome": "Bollogna",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": -2.67
+      },
+      {
+        "nome": "Praça Francisca Rodrigues do Amaral",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.5,
+        "ang": -1.82
+      },
+      {
+        "nome": "Pizza Club",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.5,
+        "ang": 0.45
+      },
+      {
+        "nome": "Posto Shangri-lá",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.1,
+        "ang": -1.11
+      },
+      {
+        "nome": "Sicredi",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.5,
+        "ang": -2.92
+      },
+      {
+        "nome": "Auto Posto Rio Araguaia",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.5,
+        "ang": -1.35
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.8,
+        "ang": -0.05
+      }
+    ]
+  }
 }

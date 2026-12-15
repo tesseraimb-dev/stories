@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-08-03",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 1900000,
@@ -172,5 +173,126 @@
     "whatsapp": "5543999877766"
   },
   "planta": null,
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Abussafe, em Londrina/PR. Num raio de 1,5 km há 10 escolas, 7 farmácias e clínicas, 8 mercados e padarias e 12 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.31825,
+      "lng": -51.10982,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Municipal Maria  Shirley Barnabé Lyra",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": -2.29
+      },
+      {
+        "nome": "Escola Municipal Francisco Perreira de Almeida Júnior",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": 1.54
+      },
+      {
+        "nome": "Escola Municipal Maestro Roberto Pereira Panico",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": 2.58
+      },
+      {
+        "nome": "Unidade Básica de Saúde Doutor Paulo Roberto Moita da Silva",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": 2.18
+      },
+      {
+        "nome": "DrogaMais",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.7,
+        "ang": 2.23
+      },
+      {
+        "nome": "Associados",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": -2.72
+      },
+      {
+        "nome": "Tonhão Maxi Supermercados",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": -2.79
+      },
+      {
+        "nome": "Santarém Supermercados",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": 2.51
+      },
+      {
+        "nome": "Mercado Rissi",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": 2.11
+      },
+      {
+        "nome": "Restaurante Expresso",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": -3.11
+      },
+      {
+        "nome": "Fadd",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": -2.78
+      },
+      {
+        "nome": "Baroni Pizzaria",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.7,
+        "ang": -2.61
+      },
+      {
+        "nome": "Sicoob",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 2,
+        "ang": 2.75
+      },
+      {
+        "nome": "Posto Ipiranga",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2.1,
+        "ang": 2.84
+      },
+      {
+        "nome": "Posto Cid",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2.3,
+        "ang": -2.81
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.4,
+        "ang": -2.99
+      }
+    ]
+  }
 }

@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2024-09-16",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 5000000,
@@ -293,5 +294,110 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Esperança, em Londrina/PR. Num raio de 1,5 km há 2 escolas e 1 mercado ou padaria. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.34784,
+      "lng": -51.20931,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "St. James International School",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.1,
+        "ang": 0.25
+      },
+      {
+        "nome": "Fazenda Escola B",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": -1.78
+      },
+      {
+        "nome": "Fazenda Escola A",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 1.7,
+        "ang": -1.53
+      },
+      {
+        "nome": "HO Londrina - Hospital de Olhos",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 2.1,
+        "ang": -0.2
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 2.2,
+        "ang": -0.31
+      },
+      {
+        "nome": "Panvel",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 2.2,
+        "ang": -0.26
+      },
+      {
+        "nome": "Sagrado Boulangerie",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.8,
+        "ang": 0.31
+      },
+      {
+        "nome": "Padaria Santa Ana",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 2.2,
+        "ang": -0.28
+      },
+      {
+        "nome": "Carrefour",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 2.4,
+        "ang": -0.31
+      },
+      {
+        "nome": "Parque",
+        "tipo": "lazer",
+        "km": 1.9,
+        "ang": -0.38
+      },
+      {
+        "nome": "Área de Lazer - Alphaville Londrina 2",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 2.4,
+        "ang": 0.42
+      },
+      {
+        "nome": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2,
+        "ang": 1.48
+      },
+      {
+        "nome": "Posto Herrera",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2.2,
+        "ang": -2.19
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.3,
+        "ang": 0.61
+      }
+    ]
+  }
 }

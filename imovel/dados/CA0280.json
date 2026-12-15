@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-09-21",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 1100000,
@@ -360,5 +361,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "86200000, em Ibiporã/PR. Num raio de 1,5 km há 8 escolas, 30 farmácias e clínicas, 15 mercados e padarias e 18 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.27102,
+      "lng": -51.05237,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Olavo Bilac",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": -2.2
+      },
+      {
+        "nome": "Centro Tecnológico do Trabalhador",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": 0.01
+      },
+      {
+        "nome": "CEEBJA Engenheiro Francisco Gutierrez Beltrão",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": -0.49
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.1,
+        "ang": 0.61
+      },
+      {
+        "nome": "Biogeo - Farmácia de Manipulação",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.2,
+        "ang": -0.22
+      },
+      {
+        "nome": "Farmácia Vale Verde",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": -0.28
+      },
+      {
+        "nome": "Almeida Mercado",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.1,
+        "ang": -0.01
+      },
+      {
+        "nome": "Alvorada Casa de Canes - Mercado - Açougue - Sacolão",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 2.44
+      },
+      {
+        "nome": "Bakoffe Padaria e Cafeteria",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.4,
+        "ang": -1.11
+      },
+      {
+        "nome": "Praça Diogo Moya Garcia",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": -0.26
+      },
+      {
+        "nome": "Bentô Sushi",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 3.05
+      },
+      {
+        "nome": "Restaurante Frago Frito",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 1.9
+      },
+      {
+        "nome": "Auto Posto Ortec",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.2,
+        "ang": -0.36
+      },
+      {
+        "nome": "Sicredi",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.3,
+        "ang": -0.37
+      },
+      {
+        "nome": "Agência dos Correios Franqueada",
+        "categoria": "Correios",
+        "tipo": "servicos",
+        "km": 0.3,
+        "ang": -0.26
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.2,
+        "ang": -0.29
+      }
+    ]
+  }
 }

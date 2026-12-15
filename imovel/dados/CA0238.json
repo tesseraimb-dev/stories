@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-07-29",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": null,
@@ -359,5 +360,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Quebec, em Londrina/PR. Num raio de 1,5 km há 10 escolas, 15 farmácias e clínicas, 12 mercados e padarias e 24 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.3167,
+      "lng": -51.17381,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "UNIFIL - Centro Universitário Filadélfia",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.2,
+        "ang": 0.75
+      },
+      {
+        "nome": "Colégio Londrinense",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": 0.21
+      },
+      {
+        "nome": "Funtel - Fundação do Ensino Técnico de Londrina",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": 0.56
+      },
+      {
+        "nome": "Clínica Santez - Dermatologia e estética",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": -2.69
+      },
+      {
+        "nome": "Uroclinica",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": 0.53
+      },
+      {
+        "nome": "Unimed",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": -2.36
+      },
+      {
+        "nome": "Pátio San Miguel",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.8,
+        "ang": -0.01
+      },
+      {
+        "nome": "Amigão Supermercados",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1,
+        "ang": -2.08
+      },
+      {
+        "nome": "Pão Puro",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 1,
+        "ang": -0.14
+      },
+      {
+        "nome": "Pizza 10",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": -0.5
+      },
+      {
+        "nome": "Relva Verde Produtos Naturais",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.5,
+        "ang": -2.41
+      },
+      {
+        "nome": "Sips Café",
+        "categoria": "Café",
+        "tipo": "lazer",
+        "km": 0.5,
+        "ang": -0.84
+      },
+      {
+        "nome": "Shell",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.5,
+        "ang": -0.65
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.7,
+        "ang": -2.24
+      },
+      {
+        "nome": "Auto Posto Ecos",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.9,
+        "ang": 0.85
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 1.1,
+        "ang": -0.68
+      }
+    ]
+  }
 }

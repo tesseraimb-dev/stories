@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-07-30",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": null,
@@ -275,5 +276,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Gleba Fazenda Palhano, em Londrina/PR. Num raio de 1,5 km há 7 escolas, 5 farmácias e clínicas, 12 mercados e padarias e 4 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.33305,
+      "lng": -51.18086,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Faculdade Teológica Sul Americana",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": 2.73
+      },
+      {
+        "nome": "Escola Municipal Norman Prochet",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1,
+        "ang": -0.23
+      },
+      {
+        "nome": "Colégio Universitário",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.2,
+        "ang": -0.91
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": -0.65
+      },
+      {
+        "nome": "Unidade Básica de Saúde Pastor Ivo Luiz de Souza",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.9,
+        "ang": -0.26
+      },
+      {
+        "nome": "Hospital Araucária de Londrina",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 1.2,
+        "ang": -1.72
+      },
+      {
+        "nome": "Panetteria Palhano",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": -0.08
+      },
+      {
+        "nome": "Via Palhano Galeria",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 0.51
+      },
+      {
+        "nome": "Super Muffato Aurora",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.6,
+        "ang": -1
+      },
+      {
+        "nome": "Café Mojo",
+        "categoria": "Café",
+        "tipo": "lazer",
+        "km": 0.7,
+        "ang": -1.06
+      },
+      {
+        "nome": "Praça dos Pioneiros",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.8,
+        "ang": -2
+      },
+      {
+        "nome": "Praça Virgílio Magro",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1,
+        "ang": 0.44
+      },
+      {
+        "nome": "Auto Posto Palhano",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": -0.69
+      },
+      {
+        "nome": "Shell",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.8,
+        "ang": 2.19
+      },
+      {
+        "nome": "Agência dos Correios Catuaí",
+        "categoria": "Correios",
+        "tipo": "servicos",
+        "km": 1.1,
+        "ang": 2.07
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.6,
+        "ang": -2.72
+      }
+    ]
+  }
 }

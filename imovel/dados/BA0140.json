@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-06-23",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 395000,
@@ -90,5 +91,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Santa Rita 3, em Londrina/PR. Num raio de 1,5 km há 9 escolas, 7 farmácias e clínicas, 7 mercados e padarias e 7 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.28625,
+      "lng": -51.19944,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Cívico-Militar Tsuru Oguido",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.2,
+        "ang": -2.79
+      },
+      {
+        "nome": "Colégio Estadual Polivalente",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": 2.27
+      },
+      {
+        "nome": "Escola Estadual Professor Cássio Leite Machado",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": -0.7
+      },
+      {
+        "nome": "Pronto Atendimento Leonor",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": 1.52
+      },
+      {
+        "nome": "Unidade Básica de Saúde Doutor Edgard Bezerra Valente",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": -0.7
+      },
+      {
+        "nome": "Unidade Básica de Saúde Municipal Herbert de Souza - Betinho",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": 2.46
+      },
+      {
+        "nome": "Supermercado Santarém",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 1.99
+      },
+      {
+        "nome": "Supermercado Super Golff",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": -0.92
+      },
+      {
+        "nome": "Tonhão Max Supermercados",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": -1.97
+      },
+      {
+        "nome": "Praça do CÈU",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.5,
+        "ang": 2.42
+      },
+      {
+        "nome": "Praça Ulisses Xavier da Silva",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.8,
+        "ang": 0.15
+      },
+      {
+        "nome": "KINO Restaurante",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.9,
+        "ang": -0.41
+      },
+      {
+        "nome": "Petrofive",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.9,
+        "ang": 1.58
+      },
+      {
+        "nome": "Posto Herrera",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.2,
+        "ang": 1.55
+      },
+      {
+        "nome": "Auto Posto Santiago",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.2,
+        "ang": -0.29
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 1.6,
+        "ang": -0.95
+      }
+    ]
+  }
 }

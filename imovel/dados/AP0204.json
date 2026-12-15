@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-08-26",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 638000,
@@ -223,5 +224,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Jardins Eco Resort & Residence, em Londrina/PR. Num raio de 1,5 km há 9 escolas, 7 farmácias e clínicas, 11 mercados e padarias e 7 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.32916,
+      "lng": -51.18177,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Faculdade Arthur Thomas",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": -1.34
+      },
+      {
+        "nome": "Faculdade Teológica Sul Americana",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": 2.24
+      },
+      {
+        "nome": "Colégio Universitário",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1,
+        "ang": -0.57
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": 0.43
+      },
+      {
+        "nome": "Hospital Araucária de Londrina",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.7,
+        "ang": -1.68
+      },
+      {
+        "nome": "Unidade Básica de Saúde Pastor Ivo Luiz de Souza",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1,
+        "ang": 0.21
+      },
+      {
+        "nome": "Super Muffato Aurora",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.4,
+        "ang": -0.11
+      },
+      {
+        "nome": "Aurora Shopping Londrina",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.4,
+        "ang": -0.08
+      },
+      {
+        "nome": "Panetteria Palhano",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.6,
+        "ang": 0.8
+      },
+      {
+        "nome": "Praça dos Pioneiros",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": -2.26
+      },
+      {
+        "nome": "Café Mojo",
+        "categoria": "Café",
+        "tipo": "lazer",
+        "km": 0.5,
+        "ang": -0.4
+      },
+      {
+        "nome": "Parque Igapó 2",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.8,
+        "ang": -0.1
+      },
+      {
+        "nome": "Auto Posto Palhano",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": 0.43
+      },
+      {
+        "nome": "Shell",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.2,
+        "ang": 1.91
+      },
+      {
+        "nome": "Agência dos Correios Catuaí",
+        "categoria": "Correios",
+        "tipo": "servicos",
+        "km": 1.4,
+        "ang": 1.87
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.5,
+        "ang": 0.03
+      }
+    ]
+  }
 }

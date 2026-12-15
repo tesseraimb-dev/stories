@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-10-17",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 338000,
@@ -197,5 +198,90 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Conjunto Habitacional Jamile Dequech, em Londrina/PR. Num raio de 1,5 km há 4 escolas, 2 farmácias e clínicas e 1 opção de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.39059,
+      "lng": -51.13882,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Municipal Irene Aparecida da Silva",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.1,
+        "ang": 1.02
+      },
+      {
+        "nome": "Colégio Estadual Professor Carlos Augusto Mungo Genez",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": -0.96
+      },
+      {
+        "nome": "Escola Municipal Professora Tereza Canhadas Bertan",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1,
+        "ang": -0.38
+      },
+      {
+        "nome": "Unidade Básica de Saúde João Turetta",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": -0.94
+      },
+      {
+        "nome": "Unidade Básica de Saúde Orlando Cestari",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1.1,
+        "ang": -0.44
+      },
+      {
+        "nome": "Farmácia Formigão",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 1.8,
+        "ang": -1.42
+      },
+      {
+        "nome": "Supermercados Superhora",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 2,
+        "ang": -1.36
+      },
+      {
+        "nome": "Parque",
+        "tipo": "lazer",
+        "km": 1,
+        "ang": -1.18
+      },
+      {
+        "nome": "Sabo Sul Restaurante",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 2,
+        "ang": -1.36
+      },
+      {
+        "nome": "Posto Ouro Branco",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2.3,
+        "ang": -1.62
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.8,
+        "ang": -0.23
+      }
+    ]
+  }
 }

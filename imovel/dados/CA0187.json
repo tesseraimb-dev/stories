@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-01-29",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 745000,
@@ -71,5 +72,126 @@
     "whatsapp": "5543999877766"
   },
   "planta": null,
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Paraíso, em Ibiporã/PR. Num raio de 1,5 km há 9 escolas, 29 farmácias e clínicas, 16 mercados e padarias e 23 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.26387,
+      "lng": -51.04775,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "CEEBJA Engenheiro Francisco Gutierrez Beltrão",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": 1.26
+      },
+      {
+        "nome": "Colégio Estadual Teothônio Brandão Vilela",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": -1.82
+      },
+      {
+        "nome": "Centro Tecnológico do Trabalhador",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": 1.45
+      },
+      {
+        "nome": "Clínica e Cirurgia Geral - Doutor Walter Hugo Barreto de Pinho Tavares",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": 1.94
+      },
+      {
+        "nome": "Clínica Movimente",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": 1.79
+      },
+      {
+        "nome": "Neocardio - Clínica de Cardiologia",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": 1.82
+      },
+      {
+        "nome": "In Natura Produtos Naturais",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.4,
+        "ang": 1.54
+      },
+      {
+        "nome": "Almeida Supermercados",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.4,
+        "ang": -2.94
+      },
+      {
+        "nome": "Bakoffe Padaria e Cafeteria",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.6,
+        "ang": 2.16
+      },
+      {
+        "nome": "Lá Em Minas Restaurante",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 1.07
+      },
+      {
+        "nome": "Praça Pio XII",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.5,
+        "ang": 1.54
+      },
+      {
+        "nome": "Pizza House - Casa D'Itália Pizzaria",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.5,
+        "ang": 2.43
+      },
+      {
+        "nome": "Auto Posto San Domingo",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.3,
+        "ang": -3.12
+      },
+      {
+        "nome": "Agência de Correios de Ibiporã",
+        "categoria": "Correios",
+        "tipo": "servicos",
+        "km": 0.5,
+        "ang": 1.05
+      },
+      {
+        "nome": "Banco do Brasil",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.6,
+        "ang": 1.07
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.3,
+        "ang": 0.47
+      }
+    ]
+  }
 }

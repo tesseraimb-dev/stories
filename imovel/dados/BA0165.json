@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-11-05",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": null,
@@ -104,5 +105,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Tarobá, em Londrina/PR. Num raio de 1,5 km há 6 escolas, 7 farmácias e clínicas, 2 mercados e padarias e 10 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.36709,
+      "lng": -51.14661,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Professora Cléia Godoy Fabrini Silva",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.2,
+        "ang": -2.44
+      },
+      {
+        "nome": "Colégio Estadual Albino Feijó Sanches",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": 0.12
+      },
+      {
+        "nome": "Escola Municipal Mábio Gonçalves Palhano",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": -1.46
+      },
+      {
+        "nome": "Hospital Zona Sul",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": -1
+      },
+      {
+        "nome": "Pronto Socorro",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": -1.05
+      },
+      {
+        "nome": "Unidade Básica de Saúde Doutor Luiz Carlos Jeolás",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": -1.28
+      },
+      {
+        "nome": "Super Muffato",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.8,
+        "ang": -2.22
+      },
+      {
+        "nome": "Supermercados Superhora",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.4,
+        "ang": 0.53
+      },
+      {
+        "nome": "Supermercados Tonhão Maxi",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 2,
+        "ang": -1.5
+      },
+      {
+        "nome": "Restaurante Bom Gosto",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": -0.82
+      },
+      {
+        "nome": "Praça das Flôres",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.8,
+        "ang": -1.35
+      },
+      {
+        "nome": "Praça João Nervatin",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1,
+        "ang": -0.01
+      },
+      {
+        "nome": "Ipiranga",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": 0.13
+      },
+      {
+        "nome": "Posto Ouro Branco",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.8,
+        "ang": 0.41
+      },
+      {
+        "nome": "Auto Posto Via Expressa",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.2,
+        "ang": -1.9
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.4,
+        "ang": -1.19
+      }
+    ]
+  }
 }

@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-10-17",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": null,
@@ -144,5 +145,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Parque Industrial José Belinati, em Londrina/PR. Num raio de 1,5 km há 8 escolas, 10 farmácias e clínicas, 4 mercados e padarias e 11 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.26624,
+      "lng": -51.15531,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Municipal Helvio Esteves, Professor",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": -2.05
+      },
+      {
+        "nome": "Senac Londrina Norte",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": -1.42
+      },
+      {
+        "nome": "Colégio Estadual Lúcia Barros Lisboa",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.2,
+        "ang": -2.52
+      },
+      {
+        "nome": "Hospital Zona Norte",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": -1.39
+      },
+      {
+        "nome": "Farmácia Roberto",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.9,
+        "ang": -1.28
+      },
+      {
+        "nome": "Panvel",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.9,
+        "ang": -2.1
+      },
+      {
+        "nome": "Super Muffato",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": -2.08
+      },
+      {
+        "nome": "Assaí Atacadista",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.8,
+        "ang": -2.18
+      },
+      {
+        "nome": "Shopping Saul Elkind",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 1,
+        "ang": -1.64
+      },
+      {
+        "nome": "Praça Maria Massarutti de Oliveira",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.5,
+        "ang": -1.57
+      },
+      {
+        "nome": "Parque do Lago Norte",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": 1.18
+      },
+      {
+        "nome": "Parque Lago Cabrinha",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.7,
+        "ang": 0.04
+      },
+      {
+        "nome": "Posto Cid",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.6,
+        "ang": 0.56
+      },
+      {
+        "nome": "Auto Posto Leblon",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.9,
+        "ang": -1.92
+      },
+      {
+        "nome": "Posto Cincão",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1,
+        "ang": -1.58
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.5,
+        "ang": -1.23
+      }
+    ]
+  }
 }

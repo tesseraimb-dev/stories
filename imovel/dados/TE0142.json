@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-06-08",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 150000,
@@ -74,5 +75,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Semprebom, em Ibiporã/PR. Num raio de 1,5 km há 7 escolas, 22 farmácias e clínicas, 8 mercados e padarias e 16 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.27494,
+      "lng": -51.03946,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Municipal Aldivina Moreira de Paula",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": 2.97
+      },
+      {
+        "nome": "CAIC - Centro de Atenção Integral a Criança e ao Adolescente",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": -0.14
+      },
+      {
+        "nome": "Colégio Estadual Antônio Iglesias",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": 2.9
+      },
+      {
+        "nome": "Farmacia Vale Verde",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.7,
+        "ang": -2.18
+      },
+      {
+        "nome": "Farmácia Nissei",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": -2.26
+      },
+      {
+        "nome": "Farmácia Nossa Senhora Aparecida",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": -2.3
+      },
+      {
+        "nome": "Supermercado Supersul",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": -2.16
+      },
+      {
+        "nome": "Panificadora e Confeitaria Cia do Pão",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.8,
+        "ang": -2.29
+      },
+      {
+        "nome": "Shopping Terra Bonita",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 1.1,
+        "ang": -2.56
+      },
+      {
+        "nome": "Praça Eugênio Esperandio",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": -2.32
+      },
+      {
+        "nome": "Ginásio de Esportes Fioravante Pedro Scolari",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": 3.12
+      },
+      {
+        "nome": "S.E.R.I - Sociedade Esportiva de Ibiporã",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": -2.23
+      },
+      {
+        "nome": "Auto Posto San Domingos",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.5,
+        "ang": -0.73
+      },
+      {
+        "nome": "Auto Posto Ibiporã",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.8,
+        "ang": -2.18
+      },
+      {
+        "nome": "Banco do Brasil",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.9,
+        "ang": -2.24
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 1,
+        "ang": 0.05
+      }
+    ]
+  }
 }

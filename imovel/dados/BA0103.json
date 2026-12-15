@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-01-12",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 3500000,
@@ -72,5 +73,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Coliseu, em Londrina/PR. Num raio de 1,5 km há 5 escolas, 9 farmácias e clínicas, 4 mercados e padarias e 10 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.28684,
+      "lng": -51.18041,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Padre Wistremundo Roberto Perez Garcia",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": -0.72
+      },
+      {
+        "nome": "CEI Haydee Colli Monteiro",
+        "categoria": "Escola de educação infantil",
+        "tipo": "educacao",
+        "km": 1.1,
+        "ang": 1.93
+      },
+      {
+        "nome": "CEI Irmãs de Betânia",
+        "categoria": "Escola de educação infantil",
+        "tipo": "educacao",
+        "km": 1.1,
+        "ang": 2.47
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": -0.29
+      },
+      {
+        "nome": "Farmácias Fidelidade",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": -2.59
+      },
+      {
+        "nome": "Unidade Básica de Saúde Municipal  Doutor Anísio Figueiredo",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": 1.54
+      },
+      {
+        "nome": "Super Golff",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": -2.56
+      },
+      {
+        "nome": "Supermercado Viscardi",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.1,
+        "ang": -0.67
+      },
+      {
+        "nome": "Supermercado Souza",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.1,
+        "ang": 3.01
+      },
+      {
+        "nome": "Pizzaria Piu Bella",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.8,
+        "ang": -0.46
+      },
+      {
+        "nome": "Brasão Pizza",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.9,
+        "ang": -2.59
+      },
+      {
+        "nome": "Academia só Mulher",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 1,
+        "ang": -2.65
+      },
+      {
+        "nome": "Ipiranga",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.7,
+        "ang": 1.14
+      },
+      {
+        "nome": "Auto Posto Santiago",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.9,
+        "ang": -2.64
+      },
+      {
+        "nome": "BR;Petrobras",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1,
+        "ang": 0.63
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 1,
+        "ang": 1.08
+      }
+    ]
+  }
 }

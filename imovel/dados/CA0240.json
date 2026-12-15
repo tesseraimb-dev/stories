@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-07-29",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 630000,
@@ -227,5 +228,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Bandeirantes, em Londrina/PR. Num raio de 1,5 km há 7 escolas, 4 farmácias e clínicas, 2 mercados e padarias e 8 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.30338,
+      "lng": -51.20447,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colegio Estadual Professor Kazuco Ohara",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.2,
+        "ang": 2.45
+      },
+      {
+        "nome": "Colégio Estadual Antônio de Moraes Barros",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": -0.69
+      },
+      {
+        "nome": "Pontifícia Universidade Católica do Paraná",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": -2.43
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": -0.05
+      },
+      {
+        "nome": "Unidade Básica de Saúde Municipal Carlos Augusto Mungo Genez",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1.2,
+        "ang": 0.6
+      },
+      {
+        "nome": "UPA Sabará",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 1.4,
+        "ang": 1.98
+      },
+      {
+        "nome": "Supermercado Maffei",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.1,
+        "ang": 0.9
+      },
+      {
+        "nome": "Assaí Atacadista",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.5,
+        "ang": -2.11
+      },
+      {
+        "nome": "Almeida Supermercados",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.6,
+        "ang": -0.14
+      },
+      {
+        "nome": "Praça Isaac Newton",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.8,
+        "ang": 0.58
+      },
+      {
+        "nome": "Restaurante Pinheiros",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 1.1,
+        "ang": 0.92
+      },
+      {
+        "nome": "Restaurante Cozinha Paraense",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 1.4,
+        "ang": 0.25
+      },
+      {
+        "nome": "Ipiranga",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.6,
+        "ang": 0.48
+      },
+      {
+        "nome": "Posto Birigui",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.7,
+        "ang": -1.35
+      },
+      {
+        "nome": "Posto Herrera",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.9,
+        "ang": -0.9
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.8,
+        "ang": 1.59
+      }
+    ]
+  }
 }

@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-09-28",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 1600000,
@@ -153,5 +154,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Vila Martins, em Ibiporã/PR. Num raio de 1,5 km há 9 escolas, 30 farmácias e clínicas, 15 mercados e padarias e 18 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.27291,
+      "lng": -51.05715,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Rotary Club, E M-EF",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": -1.85
+      },
+      {
+        "nome": "Colégio Estadual Olavo Bilac",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": -0.98
+      },
+      {
+        "nome": "Colégio Santa Marta",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": -2.77
+      },
+      {
+        "nome": "Drogamais",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": 2.55
+      },
+      {
+        "nome": "Pronto Socorro (Hospital Cristo Rei)",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": -1.19
+      },
+      {
+        "nome": "Cirurgia Plástica",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": -3.04
+      },
+      {
+        "nome": "Alvorada Casa de Canes - Mercado - Açougue - Sacolão",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.2,
+        "ang": 0.07
+      },
+      {
+        "nome": "Supersul",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": -2.38
+      },
+      {
+        "nome": "Almeida Mercado",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.6,
+        "ang": -0.37
+      },
+      {
+        "nome": "Praça Jacob Casagrande",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.2,
+        "ang": -2.44
+      },
+      {
+        "nome": "Bentô Sushi",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": -0.69
+      },
+      {
+        "nome": "Restaurante Frago Frito",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": 0.22
+      },
+      {
+        "nome": "Auto Posto Zapa",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.2,
+        "ang": 0.81
+      },
+      {
+        "nome": "Auto Posto Castelo Branco",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.5,
+        "ang": 2.32
+      },
+      {
+        "nome": "Auto Posto Souza Naves",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.7,
+        "ang": -1.22
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.1,
+        "ang": 1.32
+      }
+    ]
+  }
 }

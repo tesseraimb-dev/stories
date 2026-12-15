@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2024-10-03",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": null,
@@ -99,5 +100,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Nossa Senhora de Lourdes, em Londrina/PR. Num raio de 1,5 km há 10 escolas, 17 farmácias e clínicas, 15 mercados e padarias e 12 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.31857,
+      "lng": -51.14443,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Machado de Assis",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": 2.05
+      },
+      {
+        "nome": "SEST SENAT",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": -0.99
+      },
+      {
+        "nome": "CIEE - Centro de Integração Empresa-Escola",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 1,
+        "ang": -2.63
+      },
+      {
+        "nome": "Farmácia Nissei",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": 2.83
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": -3.03
+      },
+      {
+        "nome": "Unidade Básica de Saúde Fraternidade",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1.1,
+        "ang": -1.8
+      },
+      {
+        "nome": "Boulevard Londrina Shopping",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": -1.92
+      },
+      {
+        "nome": "Supermercados Viscardi",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.9,
+        "ang": -2.58
+      },
+      {
+        "nome": "Padaria do Café",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 1,
+        "ang": 0.62
+      },
+      {
+        "nome": "Praça Amadeu Medeiros Pullin",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": 1.93
+      },
+      {
+        "nome": "Praça Concepcion del Paraguay",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.8,
+        "ang": 0.72
+      },
+      {
+        "nome": "Praça Fadel Jabur",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.9,
+        "ang": 1.52
+      },
+      {
+        "nome": "Auto Posto Lotus",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.9,
+        "ang": -2.48
+      },
+      {
+        "nome": "Shell",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.1,
+        "ang": 2.99
+      },
+      {
+        "nome": "BR",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.1,
+        "ang": 3.11
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 1.2,
+        "ang": -2.09
+      }
+    ]
+  }
 }

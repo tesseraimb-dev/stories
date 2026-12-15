@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2024-08-20",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 640000,
@@ -110,5 +111,76 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Cidade Industrial II, em Londrina/PR. Num raio de 1,5 km há 1 opção de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.26744,
+      "lng": -51.11474,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Municipal Professora Áurea Alvim Toffoli",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.6,
+        "ang": 1.56
+      },
+      {
+        "nome": "Centro Municipal de Educação Infantil Francisco Quesada Ortega",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.7,
+        "ang": 1.44
+      },
+      {
+        "nome": "Escola Municipal Pedro Vergara Correa",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 2,
+        "ang": 2.32
+      },
+      {
+        "nome": "Unidade Básica de Sáúde Pastor Teixeira Lemes",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1.7,
+        "ang": 2.27
+      },
+      {
+        "nome": "Droga Mais",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 2.2,
+        "ang": 1.94
+      },
+      {
+        "nome": "Unidade Básica de Saúde Irmã Maria Osvalda Kneer",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 2.2,
+        "ang": 1.91
+      },
+      {
+        "nome": "Shopping",
+        "tipo": "compras",
+        "km": 1.7,
+        "ang": 2.27
+      },
+      {
+        "nome": "Conjunto Habitacional José Maurício Barroso",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1.4,
+        "ang": 1.44
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 1.9,
+        "ang": 1.77
+      }
+    ]
+  }
 }

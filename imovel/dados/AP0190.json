@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-08-07",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 350000,
@@ -196,5 +197,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Residencial Incanto, em Ibiporã/PR. Num raio de 1,5 km há 5 escolas, 9 farmácias e clínicas, 6 mercados e padarias e 7 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.25429,
+      "lng": -51.05089,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Teothônio Brandão Vilela",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": 1.18
+      },
+      {
+        "nome": "Escola Municipal Professora Maria Inês Rodrigues de Mello",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": 1.38
+      },
+      {
+        "nome": "Colégio Estadual Cívico-Militar Basílio de Lucca",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1,
+        "ang": 2.48
+      },
+      {
+        "nome": "Unidade Basica de Saúde Doutor Antonio Carlos Gomes",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1,
+        "ang": 2.73
+      },
+      {
+        "nome": "UPA 24 horas",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1.2,
+        "ang": 2.21
+      },
+      {
+        "nome": "Clínica e Cirurgia Geral - Doutor Walter Hugo Barreto de Pinho Tavares",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1.4,
+        "ang": 1.43
+      },
+      {
+        "nome": "Chaves Atacarejo",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 1.43
+      },
+      {
+        "nome": "Panificadora Suprema",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 1.39
+      },
+      {
+        "nome": "Almeida Supermercados",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1,
+        "ang": 1.6
+      },
+      {
+        "nome": "Praça Jardim Cinquentenário",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": -2.66
+      },
+      {
+        "nome": "Praça Jardim Canaã",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": -1.46
+      },
+      {
+        "nome": "Ginásio Municipal Gnnan",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": 1.31
+      },
+      {
+        "nome": "Auto Posto San Domingo",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.1,
+        "ang": 1.55
+      },
+      {
+        "nome": "Auto Posto Souza Naves",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.4,
+        "ang": 1.85
+      },
+      {
+        "nome": "Agência de Correios de Ibiporã",
+        "categoria": "Correios",
+        "tipo": "servicos",
+        "km": 1.6,
+        "ang": 1.21
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.4,
+        "ang": 1.48
+      }
+    ]
+  }
 }

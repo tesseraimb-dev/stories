@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-09-04",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 160000,
@@ -215,5 +216,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Vila Nelo, em Ibiporã/PR. Num raio de 1,5 km há 6 escolas, 22 farmácias e clínicas, 9 mercados e padarias e 15 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.26628,
+      "lng": -51.03723,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Municipal Prefeito Mário de Menezes",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.2,
+        "ang": -0.1
+      },
+      {
+        "nome": "Colégio Estadual Unidade Polo Karoline Verri Alves e Luan Augusto da Silva",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": -1.85
+      },
+      {
+        "nome": "CEEBJA Engenheiro Francisco Gutierrez Beltrão",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": 2.93
+      },
+      {
+        "nome": "Farmácia Nissei",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": 2.72
+      },
+      {
+        "nome": "Farmácia Nossa Senhora Aparecida",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": 2.7
+      },
+      {
+        "nome": "Hospital Santa Terezinha",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": 2.86
+      },
+      {
+        "nome": "Supermercado Supersul",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.8,
+        "ang": 2.78
+      },
+      {
+        "nome": "Panificadora e Confeitaria Cia do Pão",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.8,
+        "ang": 2.68
+      },
+      {
+        "nome": "In Natura Produtos Naturais",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.1,
+        "ang": 3.01
+      },
+      {
+        "nome": "Bom Bife",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": -2.15
+      },
+      {
+        "nome": "Praça Enedino Mariano da Silva",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": -2.04
+      },
+      {
+        "nome": "Bola Brasil",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.7,
+        "ang": -2.05
+      },
+      {
+        "nome": "Auto Posto Florida (Petrobras)",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.1,
+        "ang": -1.75
+      },
+      {
+        "nome": "Auto Posto San Domingos",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.6,
+        "ang": 1.32
+      },
+      {
+        "nome": "Banco do Brasil",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.8,
+        "ang": 2.78
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.7,
+        "ang": 2.85
+      }
+    ]
+  }
 }

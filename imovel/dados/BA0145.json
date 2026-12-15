@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-07-27",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 850000,
@@ -67,5 +68,125 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Fraternidade, em Londrina/PR. Num raio de 1,5 km há 9 escolas, 9 farmácias e clínicas, 13 mercados e padarias e 6 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.30959,
+      "lng": -51.14458,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Centro Municipal de Educação Infantil Abdias do Nascimento",
+        "categoria": "Escola de educação infantil",
+        "tipo": "educacao",
+        "km": 0.2,
+        "ang": -0.73
+      },
+      {
+        "nome": "Centro Municipal de Educação Infantil Malvina Poppi Pedrialli",
+        "categoria": "Escola de educação infantil",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": -1.65
+      },
+      {
+        "nome": "Colégio Estadual Ana Molina Garcia",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": -0.59
+      },
+      {
+        "nome": "Unidade Básica de Saúde Fraternidade",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.2,
+        "ang": -2.86
+      },
+      {
+        "nome": "Unidade Básica de Saúde Iosio Antonio Ueno",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": -0.38
+      },
+      {
+        "nome": "Maternidade Municipal Lucilla Ballalai",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.7,
+        "ang": 3.09
+      },
+      {
+        "nome": "Boulevard Londrina Shopping",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.4,
+        "ang": 2.22
+      },
+      {
+        "nome": "Panificadora Três Marcos",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": -1.34
+      },
+      {
+        "nome": "Hiper Condor Londrina",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.9,
+        "ang": -2.95
+      },
+      {
+        "nome": "Praça dos Viajantes",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.7,
+        "ang": 3.12
+      },
+      {
+        "nome": "Pizzaria Fornelli",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 1.2,
+        "ang": 2.48
+      },
+      {
+        "nome": "Ao Tempero Caseiro",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 1.3,
+        "ang": 2.88
+      },
+      {
+        "nome": "Correios",
+        "tipo": "servicos",
+        "km": 0.6,
+        "ang": -3.04
+      },
+      {
+        "nome": "Ipiranga",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.8,
+        "ang": 2.99
+      },
+      {
+        "nome": "Herrera",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.1,
+        "ang": 2.78
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.8,
+        "ang": 3.03
+      }
+    ]
+  }
 }

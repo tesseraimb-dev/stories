@@ -15,7 +15,8 @@
   },
   "atualizadoEm": "2026-12-01",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 4600000,
@@ -310,5 +311,42 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Parque Industrial, em Cambé/PR. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.25958,
+      "lng": -51.25261,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Cívico-Militar Antônio Raminelli",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.6,
+        "ang": 1.67
+      },
+      {
+        "nome": "Ponto do pão",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 1.8,
+        "ang": 1.95
+      },
+      {
+        "nome": "Jeliana",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 2.3,
+        "ang": 2.18
+      },
+      {
+        "nome": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.3,
+        "ang": 1.35
+      }
+    ]
+  }
 }

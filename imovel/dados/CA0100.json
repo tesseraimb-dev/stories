@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2023-12-21",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 190000,
@@ -77,5 +78,36 @@
     "whatsapp": "5543999877766"
   },
   "planta": null,
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Centro, em Jataizinho/PR. Num raio de 1,5 km há 1 opção de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.28334,
+      "lng": -50.95577,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Água Branca - Restaurante & Centro de Eventos",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": 0
+      },
+      {
+        "nome": "Restaurante e Lanchonete Catarina III",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 2,
+        "ang": -2.21
+      },
+      {
+        "nome": "Auto Posto Euro",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.9,
+        "ang": -2.21
+      }
+    ]
+  }
 }

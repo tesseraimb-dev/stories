@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2024-10-23",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 750000,
@@ -176,5 +177,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Itamarati, em Ibiporã/PR. Num raio de 1,5 km há 7 escolas, 8 farmácias e clínicas, 6 mercados e padarias e 7 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.27441,
+      "lng": -51.06549,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Santa Marta",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": -1.3
+      },
+      {
+        "nome": "Escola Municipal Profª. Alice Roma Bott Schmitt",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": 2.5
+      },
+      {
+        "nome": "Centro de Educação Infantil Padre Cláudio Romano",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": 2.79
+      },
+      {
+        "nome": "Cirurgia Plástica",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": -0.76
+      },
+      {
+        "nome": "Drogamais",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": 0.04
+      },
+      {
+        "nome": "Pronto Socorro (Hospital Cristo Rei)",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 1.1,
+        "ang": -0.5
+      },
+      {
+        "nome": "Super Muffato",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.5,
+        "ang": 0.02
+      },
+      {
+        "nome": "Alvorada Casa de Canes - Mercado - Açougue - Sacolão",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.1,
+        "ang": -0.14
+      },
+      {
+        "nome": "Almeida Mercado",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.4,
+        "ang": -0.27
+      },
+      {
+        "nome": "Praça Jacob Casagrande",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.7,
+        "ang": -0.45
+      },
+      {
+        "nome": "Praça Jardim San Rafael",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1.1,
+        "ang": 2.73
+      },
+      {
+        "nome": "Bentô Sushi",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 1.1,
+        "ang": -0.32
+      },
+      {
+        "nome": "Auto Posto Castelo Branco",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.6,
+        "ang": 0.31
+      },
+      {
+        "nome": "Auto Posto Zapa",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1,
+        "ang": -0.05
+      },
+      {
+        "nome": "Auto Posto Souza Naves",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.4,
+        "ang": -0.67
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.2,
+        "ang": 3.07
+      }
+    ]
+  }
 }

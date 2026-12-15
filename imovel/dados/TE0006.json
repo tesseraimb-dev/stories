@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2023-10-02",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 170000,
@@ -66,5 +67,63 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Parque Industrial, em Ibiporã/PR. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.2893,
+      "lng": -51.08922,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Municipal Professora Vanildes Gonçalves Nalin E.I.E.F",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.5,
+        "ang": -0.11
+      },
+      {
+        "nome": "Colégio Estadual do Jardim San Rafael",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 2,
+        "ang": -0.55
+      },
+      {
+        "nome": "Escola Municipal Profª. Alice Roma Bott Schmitt",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 2.2,
+        "ang": -0.59
+      },
+      {
+        "nome": "Associação Cultural e Esportiva de Ibiporã (Acei)",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 1.8,
+        "ang": -0.04
+      },
+      {
+        "nome": "Praça Jardim San Rafael",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1.9,
+        "ang": -0.7
+      },
+      {
+        "nome": "Auto Posto Ceasa",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.1,
+        "ang": 2.68
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.4,
+        "ang": 2.09
+      }
+    ]
+  }
 }

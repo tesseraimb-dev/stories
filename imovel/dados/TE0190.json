@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-10-17",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 2200000,
@@ -67,5 +68,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Guanabara, em Londrina/PR. Num raio de 1,5 km há 7 escolas, 10 farmácias e clínicas, 9 mercados e padarias e 10 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.33317,
+      "lng": -51.17199,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Municipal Norman Prochet",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": -1.19
+      },
+      {
+        "nome": "Colégio Universitário",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1,
+        "ang": -1.71
+      },
+      {
+        "nome": "Colégio Estadual José de Anchieta",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.1,
+        "ang": -1.26
+      },
+      {
+        "nome": "Unidade Básica de Saúde Pastor Ivo Luiz de Souza",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.2,
+        "ang": -1.73
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": -2.73
+      },
+      {
+        "nome": "Hospital Otocentro",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 1.1,
+        "ang": -0.63
+      },
+      {
+        "nome": "Super Muffato",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 2.31
+      },
+      {
+        "nome": "Nelson Boulangerie",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.5,
+        "ang": 0.38
+      },
+      {
+        "nome": "Angeloni",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.6,
+        "ang": -2.13
+      },
+      {
+        "nome": "Praça Virgílio Magro",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": 1.52
+      },
+      {
+        "nome": "Parque Igapó 2",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": -1.97
+      },
+      {
+        "nome": "Somente Teste Delega Bar Gastronômico",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": 0.35
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": 0.41
+      },
+      {
+        "nome": "Auto Posto Palhano",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.7,
+        "ang": -2.73
+      },
+      {
+        "nome": "Auto Posto Ecos",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.2,
+        "ang": -1.21
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 1.4,
+        "ang": -0.61
+      }
+    ]
+  }
 }

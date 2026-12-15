@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-01-26",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 750000,
@@ -259,5 +260,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Pérola, em Ibiporã/PR. Num raio de 1,5 km há 8 escolas, 28 farmácias e clínicas, 14 mercados e padarias e 19 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.275,
+      "lng": -51.04645,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Municipal Aldivina Moreira de Paula",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.2,
+        "ang": 0.67
+      },
+      {
+        "nome": "Colégio Estadual Antônio Iglesias",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.2,
+        "ang": 2.16
+      },
+      {
+        "nome": "Centro Estadual de Educação Profissional Professora Eleuza Maria Alício Semprebom",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": 1.26
+      },
+      {
+        "nome": "Biogeo - Farmácia de Manipulação",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": -2.22
+      },
+      {
+        "nome": "Farmácia Vale Verde",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": -2.1
+      },
+      {
+        "nome": "Farmacia Nissei",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": -2
+      },
+      {
+        "nome": "Panificadora e Confeitaria Cia do Pão",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.6,
+        "ang": -1.25
+      },
+      {
+        "nome": "Supermercado Supersul",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": -1.28
+      },
+      {
+        "nome": "Almeida Mercado",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": -2.47
+      },
+      {
+        "nome": "Ginásio de Esportes Fioravante Pedro Scolari",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": 0.08
+      },
+      {
+        "nome": "Praça Prefeito Ciro Ibira de Barros",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": -1.3
+      },
+      {
+        "nome": "Praça Eugênio Esperandio",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.5,
+        "ang": -0.99
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.6,
+        "ang": -1.95
+      },
+      {
+        "nome": "Sicredi",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.6,
+        "ang": -2.07
+      },
+      {
+        "nome": "Agência dos Correios Franqueada",
+        "categoria": "Correios",
+        "tipo": "servicos",
+        "km": 0.6,
+        "ang": -2.11
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.6,
+        "ang": -1.6
+      }
+    ]
+  }
 }

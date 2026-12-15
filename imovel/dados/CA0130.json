@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2024-09-24",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 300000,
@@ -215,5 +216,119 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Cambé, em Cambé/PR. Num raio de 1,5 km há 10 escolas, 8 farmácias e clínicas, 7 mercados e padarias e 13 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.27626,
+      "lng": -51.27928,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Olavo Bilac",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.1,
+        "ang": 0.77
+      },
+      {
+        "nome": "Colégio Estadual Cívico-Militar Érico Veríssimo",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": -2.84
+      },
+      {
+        "nome": "Instituto Nossa Senhora Auxiliadora",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1,
+        "ang": 2.06
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": 1.76
+      },
+      {
+        "nome": "Panvel",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": 1.89
+      },
+      {
+        "nome": "Hospital São Francisco Instituto Vida",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": 1.48
+      },
+      {
+        "nome": "Pop Shop",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.2,
+        "ang": 2.73
+      },
+      {
+        "nome": "Super Golff",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.6,
+        "ang": -3
+      },
+      {
+        "nome": "Supermercado Super Golf",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.9,
+        "ang": 1.54
+      },
+      {
+        "nome": "Praça Vila Mesquita",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 1.57
+      },
+      {
+        "nome": "Master Pizzas e Lanches",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 1.42
+      },
+      {
+        "nome": "Praça Santo Antônio",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": 1.88
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.1,
+        "ang": 1.35
+      },
+      {
+        "nome": "Ipiranga",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.7,
+        "ang": 0.08
+      },
+      {
+        "nome": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.2,
+        "ang": 0.17
+      }
+    ]
+  }
 }

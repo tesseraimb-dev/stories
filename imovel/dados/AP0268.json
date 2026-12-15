@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-11-25",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": null,
@@ -226,5 +227,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Shangri-lá, em Londrina/PR. Num raio de 1,5 km há 10 escolas, 9 farmácias e clínicas, 8 mercados e padarias e 10 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.29763,
+      "lng": -51.18351,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "CEI Haydee Colli Monteiro",
+        "categoria": "Escola de educação infantil",
+        "tipo": "educacao",
+        "km": 0.2,
+        "ang": -2.01
+      },
+      {
+        "nome": "Colégio Estadual Sagrada Família",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": -0.11
+      },
+      {
+        "nome": "Colégio Marista de Londrina",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": 0.95
+      },
+      {
+        "nome": "Nissei",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": 1
+      },
+      {
+        "nome": "Unidade Básica de Saúde Municipal  Doutor Anísio Figueiredo",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": -0.82
+      },
+      {
+        "nome": "UPA Centro-Oeste (FECHADA)",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": 0.13
+      },
+      {
+        "nome": "Shopping Com-Tour",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.5,
+        "ang": 2.16
+      },
+      {
+        "nome": "Almeida Supermercados",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": 2.53
+      },
+      {
+        "nome": "Armazém da Moda",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": 2.58
+      },
+      {
+        "nome": "Praça Marcelo Gama",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.5,
+        "ang": -3.14
+      },
+      {
+        "nome": "Praça Avelino Vieira",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": 2.34
+      },
+      {
+        "nome": "Praça Raymundo Rurães",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.7,
+        "ang": 0.11
+      },
+      {
+        "nome": "Itaú",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": 1.75
+      },
+      {
+        "nome": "Bradesco",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": 1.99
+      },
+      {
+        "nome": "Posto Com - Tur",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": 2.13
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.6,
+        "ang": 0.24
+      }
+    ]
+  }
 }
