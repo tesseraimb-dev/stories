@@ -1,0 +1,72 @@
+{
+  "codigo": "TE0077",
+  "origem": "https://www.tessera.imb.br/imovel/terreno-ibipora-300-m/TE0077-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Terreno",
+  "titulo": "Terreno de 300 m² no Parque Guará",
+  "tituloSite": "Terreno à venda, 300 m² por R$ 150.000,00 - Parque Guará - Ibiporã/PR",
+  "endereco": {
+    "bairro": "Parque Guará",
+    "cidade": "Ibiporã",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2024-08-26",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 150000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 300,
+    "unidade": "m²",
+    "rotuloArea": "Área do terreno",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Terreno a venda em Ibiporã PR",
+    "Área total: 300m²",
+    "Localização com fácil acesso a Av dos Estudantes e marginal com fácil acesso a Londrina"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2Zb645cwQ8MyswrQJrhszCe4IOs55KJ6VbH18j55ePy-NjNY93Gw7gu-v-WC1CF6qBER84bL0tOe95BbwG2Upy9MlF0lByDiVnhHql3fVJF01hpgU5A1FjmfsCt1nJs0H64Juz9oRe2fq7AUQF1QPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2FA+e1D4jAaoO4fXb+XhAel46Or3cqZthyb94rE4o-54sznWeLH87kj4Zb6MF+e6pBvcecDM2pmPNJ6GCbWb6e6Hl0J-TaFnmTgUbFeXGoPggY9oRxc1AXoYJ6l72YS9xGJD+rfihK+SPD4E1cGOLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu05XgPQr-DgCsJVDTZmcmCKJgN2I5Yiwi2mGx7Dp75Hn9cynDNWO6Z8Z6afrJVmo7oo1auYrFnwod8Y-YRzHTZuhBFZzswi7oRmRTZ5sQDtO0zwoqRly5lqlAoOAzwQLxCeaU6vAmnfcTZLpLnFaOLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

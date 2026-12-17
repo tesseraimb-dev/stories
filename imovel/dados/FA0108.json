@@ -1,0 +1,68 @@
+{
+  "codigo": "FA0108",
+  "origem": "https://www.tessera.imb.br/imovel/fazenda-teodoro-sampaio-600-alqueires-paulista/FA0108-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Fazenda",
+  "titulo": "Fazenda de 600 alqueires no Centro de Teodoro Sampaio",
+  "tituloSite": "Fazenda à venda, 600 alqueires paulistas por R$ 70.000.000 - Teodoro Sampaio/SP",
+  "endereco": {
+    "bairro": "Centro",
+    "cidade": "Teodoro Sampaio",
+    "uf": "SP"
+  },
+  "atualizadoEm": "2025-07-28",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 70000000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 600,
+    "unidade": "alqueire",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Ótima fazenda a venda em Teodoro Sampaio/SP",
+    "Área agricultável: 500 alqueires",
+    "Área de mata: 100 alqueires (20%)",
+    "Arrendada por 31 toneladas por alqueire"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income",
+      "Water",
+      "Electric energy",
+      "Sugar cane"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0M59shPwQcsksFAepqxrTC41Jqa68qC90i--LyGhOzm4uDZVuPF-4Ywz56tMgXprP9gePgVHR11S9QkQgewW6vRFV1ekSKP9kzzcoVUGjIN5QgInAhW+X6ycMadx08R9Sa6J+mCiCWcHPHDLFFxLLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

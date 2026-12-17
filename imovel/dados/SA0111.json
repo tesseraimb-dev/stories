@@ -1,0 +1,216 @@
+{
+  "codigo": "SA0111",
+  "origem": "https://www.tessera.imb.br/imovel/sala-londrina-89-m/SA0111-TFZA",
+  "finalidade": [
+    "Locação"
+  ],
+  "tipo": "Sala comercial",
+  "titulo": "Sala comercial de 89,2 m² no Centro de Londrina",
+  "tituloSite": "SALA COMERCIAL PARA LOCAÇÃO – RUA MINAS GERAIS",
+  "endereco": {
+    "bairro": "Centro",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-07-31",
+  "fontes": {
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
+  },
+  "valores": {
+    "venda": null,
+    "locacao": 10000,
+    "condominio": null,
+    "iptuAnual": 7236.960000000001
+  },
+  "medidas": {
+    "areaPrivativa": 89.2,
+    "areaTotal": null,
+    "unidade": "m²",
+    "rotuloArea": "Área útil",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 1,
+    "vagas": 0
+  },
+  "descricao": [
+    "SALA COMERCIAL PARA LOCAÇÃO RUA MINAS GERAIS",
+    "Excelente oportunidade para instalar sua empresa em uma localização estratégica, com estrutura funcional e pronta para receber diversos tipos de negócios.",
+    "A sala comercial possui 89,20 m² de área privativa, oferecendo um ambiente amplo e bem distribuído para escritórios, consultórios, lojas, prestadores de serviços e outras atividades comerciais.",
+    "Características do imóvel:",
+    "Área privativa de 89,20 m²;",
+    "Sala principal ampla;",
+    "Copa;",
+    "Banheiro com acessibilidade;",
+    "Portão eletrônico.",
+    "Valores:",
+    "Aluguel: R$ 10.000,00",
+    "IPTU: R$ 603,08"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Breakfast nook"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2R66YtL9zRnoNEnXrHhvzKJ-KWXuMuQpWqK-ZjcorH6y8z4Bd3wlooZ4K7ySH-3jJdVfNgqb2ByTPZNThjweZaDBXlblCWhtEKXSrJsZFh-4Cw1ziBLz3y3A8Kg7EYwxQSJD7aJgSOdFprtIgVXKLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1g4idNjzxAXrZodQKK7jTuA1cCFyfjG9xyR-ZDupJrp2d6jUuWDwYcP6vPxL0yj7Kh-bPI2PV4oY-gqQQO1R7aAB2prhgeXiWLPEKJ4GkFb41o8qAULzwrnVLON9Hwz9Bi0KM3bsAvRZ-H7LFd9ErMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu19Yy-Vnww4niJIdWOKxsTC+x5Sk3I7BiG6K6pTr4rj-yc-9Zd-68LwlwJT3CVq8nKU+fMIOKE5yW+RociW6VJjeDSdw+2WorxjPQOsXamN4hg8RvwpM4l+2UJn0z1chh3mvVNP7mxDcQY3NI0xdKLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3pO+sgyxUgGs5s8QqSfkROr6dTN7taInhWx8b3okZTC5dzvYOXjx6447eu2T16DiYhheeEXbXloP7ReaRXDTY2mM3l8pSuBqUriHrxMaHRQg1sbrjht-ka-BMGXqQ5h5gH1CK7E9i6zafzlW3p1QPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3Za2tZXuBwhrPcAc7uXsTabhYmxwvqLshmT4sOIh4LC+e3PVtbpxtoH8fPeNg+vs7dcYuIJFFwgau9nSyDoZ5ysH3pcvgHRjFzWSKdYf3F43Q8+k1Jw1gCBBaGlqU4S8BaiJvbvliKTQf-kIQxtNLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 5",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Centro, em Londrina/PR. Num raio de 1,5 km há 16 escolas, 22 farmácias e clínicas, 17 mercados e padarias e 27 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.31387,
+      "lng": -51.16208,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Sesc Londrina",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": -1.97
+      },
+      {
+        "nome": "Senac",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": 1.32
+      },
+      {
+        "nome": "UNIFIL - Centro Universitário Filadélfia",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": 2.61
+      },
+      {
+        "nome": "Panvel",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": 2.41
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": 3.1
+      },
+      {
+        "nome": "Vale Verde",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": -1.9
+      },
+      {
+        "nome": "Pão Puro",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 2.4
+      },
+      {
+        "nome": "Empório Santo Pão",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 1.01
+      },
+      {
+        "nome": "Pátio San Miguel",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.5,
+        "ang": 2.45
+      },
+      {
+        "nome": "Body by Brazil",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": 1.9
+      },
+      {
+        "nome": "Bar",
+        "categoria": "Café",
+        "tipo": "lazer",
+        "km": 0.2,
+        "ang": -2.85
+      },
+      {
+        "nome": "Charcoal Steakhouse",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 3
+      },
+      {
+        "nome": "Shell",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.1,
+        "ang": -0.76
+      },
+      {
+        "nome": "China Construction Bank",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": 3.01
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": -1.89
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.5,
+        "ang": -0.42
+      }
+    ]
+  }
+}

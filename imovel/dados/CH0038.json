@@ -1,0 +1,108 @@
+{
+  "codigo": "CH0038",
+  "origem": "https://www.tessera.imb.br/imovel/chacara-alvorada-do-sul-2-quartos-900-m/CH0038-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Chácara",
+  "titulo": "Chácara de 900 m² no Recanto dos Coqueiros",
+  "tituloSite": "Chácara com 2 dormitórios à venda, por R$ 640.000 - Alvorada do Sul/PR",
+  "endereco": {
+    "bairro": "Recanto dos Coqueiros",
+    "cidade": "Alvorada do Sul",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-09-28",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 640000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 121,
+    "areaTotal": 900,
+    "unidade": "m²",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 2,
+    "suites": 0,
+    "banheiros": 1,
+    "vagas": 0
+  },
+  "descricao": [
+    "EXCELENTE CHÁCARA À VENDA EM ALVORADA NO SUL, NO CONDOMÍNIO RECANTO DO TUCUNARÉ",
+    [
+      "900m2 de terreno, inteira murada e com paver",
+      "121m2 de construção, com área para barco",
+      "1 rua acima da margem do represa, não correndo risco de alagamentos",
+      "2 quartos",
+      "1 banheiro interno",
+      "Sala",
+      "Cozinha com planejados",
+      "Área externa com churrasqueira, piscina e 2 banheiros"
+    ],
+    "A água é a vontade, e como o condomínio utiliza um cantinho da propriedade para a torre de internet, o proprietário recebe um auxílio de 200$ por mês e não paga internet.",
+    "Valor: R$640.000,00"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Condomínio fechado",
+      "Income",
+      "Churrasqueira",
+      "Piscina"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxk4181qyBY4w+0zUYC-4Hfb5r3J-IijsxyfwouKuJD8hNn1fZ7m85sa16v5EgCQ6ZNOVNcuEHlYXcxzTBDXVbuNOj1tgTapqnT3YZ9nHjBn+xh3tw5zyEOSR8S0xlAQggSbBsndmy2tVJLhCgREG9hHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0t5-N51uBk8its7Rp77sTurwsCwxo6ZjAGoo6P8gejmiJ7+TfrQ+KoQyqTtD3fphL47YoQAHGtkYMB0RC3LcLCLO2MPoheV-nn-UZhaRzYL4i4V1SB91gGcXMLz-V893i6OD--A9DO8EbzGLVAFJLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2dj8dJu5gsYuJUVd6aylwurx5Wk3ueVtUa498zN+pDDxcfxVv-Py7Af+-PVQ13zgoM7R4QtA0NEYrRHbAa6b4OYIWVvmRy1uRrySpdDEnd43AgjlxNd1gWaAd2Sz1cpwjyGD+L3p36MHIe9OllgErMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0U7iIpvvzVhy-gDTZSGvyff7obK9dOhjV+546zS76L2x53NfcLskZAv6o7YMFOroaRDfIQ3LVtFYth7bETGZ53YAEFpuCDWnmqcSpJWfGd0+gYsoRgM+n2Gb5mj-EQ-4nqAL83dpX6mZ5jKBhkDMLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0xCj-hh3k0zvuwzeb6EuTei4ZXN342QnkGM04jhjZLe+uSmQZ3Yx9wuj6-vEm6CiP5BF9UsKk9GRbBQeTLrBZWwNlh+g2eRv3uTSKBmSC9L+V4ejQl8w1ygBbPpx2No2SyUAMnbmizcS6bYXGdTQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 5",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxY2j-dc7wogrJUpXJacujSA192Q6NS3pVWv3sLYtonj9Mr+Q+zSy9EC9J-cF0O2j44gacZ9MRgpdfl-VEP7e9i6IkVumhy9rVvoYJ5EGzMM2AAytDdW5nKzeqOK8gNtxhCrVcjqhDSXQprbHFhVTbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 6",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3Zf7dd+4TU9q+1Gfrm+5XLaxqW23tGi6XXJ4q7Rvbb97+j8BJb-9bk407TNKkf374Vhe4YHL353e8ZTWRbje7-eIHNg+DSUvEzIE5pmYWNW+xwKrkdP7gGfVrny5U4wgyygAM7KjQmwFYXhL0INDrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 7",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

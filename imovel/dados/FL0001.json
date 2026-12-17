@@ -1,0 +1,246 @@
+{
+  "codigo": "FL0001",
+  "origem": "https://www.tessera.imb.br/imovel/flat-londrina-12-quartos-30-m/FL0001-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Flat",
+  "titulo": "Flat com 12 quartos no Ouro Verde",
+  "tituloSite": "Prédio Residencial à Venda em Londrina/PR",
+  "endereco": {
+    "bairro": "Ouro Verde",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-07-20",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 2490000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null,
+    "aceitaPermuta": true
+  },
+  "medidas": {
+    "areaPrivativa": 30,
+    "areaTotal": 400,
+    "unidade": "m²",
+    "rotuloArea": "Área privativa",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 12,
+    "suites": 0,
+    "banheiros": 1,
+    "vagas": 12
+  },
+  "descricao": [
+    "Prédio Residencial à Venda em Londrina/PR",
+    "Excelente oportunidade para investidores que buscam renda imediata e patrimônio valorizado.",
+    "Prédio residencial novo, com 12 flats totalmente mobiliados, localizado no Jardim Ouro Verde, em Londrina/PR, próximo ao Autódromo.",
+    "O empreendimento encontra-se 100% locado, com contratos anuais vigentes, proporcionando renda imediata de aproximadamente R$ 15.000,00 por mês (0,6% ao mês).",
+    "Características do imóvel:",
+    [
+      "Área construída: 400 m²",
+      "12 flats completos e mobiliados",
+      "Imóvel novo",
+      "100% ocupado",
+      "Contratos de locação anuais",
+      "Imóvel quitado, sem ônus e pronto para transferência"
+    ],
+    "Cada unidade conta com:",
+    [
+      "Ar-condicionado",
+      "Smart TV",
+      "Cama e colchão",
+      "Guarda-roupas",
+      "Geladeira",
+      "Cooktop de 2 bocas",
+      "Micro-ondas",
+      "Instalação pronta para máquina de lavar"
+    ],
+    "Estrutura do condomínio:",
+    [
+      "Lavanderia coletiva com tanque e máquina de lavar nova",
+      "Sistema de monitoramento por câmeras",
+      "Cerca elétrica",
+      "Terreno ao lado já alugado para ampliação das vagas de estacionamento, se necessário;"
+    ],
+    "Aceita até 50% em permuta."
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0V70u9SxzY7v5MmdeDn4SO614a3zN6ajEmw1YL0oZDGy93eR+PG59k+zZfcNVr3qvZAT4Q9a314UOMmVB-3UZW9Yj16ohePlhXVb6NlclVZhB0cjh5L6WOicIH29wASgRuvIfXp8QqzV6v4CmtnNfhHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3Ze2fhj4yYPsds5BbrlkzCt992k5sejrkWn+sqJh7Td6ujAYOX-58U70PDXFEeTkZE1XZl2CVpebctdXEbvQLyRbT1qo2aUmULBRZBqfFJN5C8jnDRNnGGHf4iQ0A4P3XiOOqvlhS7WZp-YEwdQC89HR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtux1Y08g31jsAvPEXWbiDmSyG+a+fxM+r9G6MyJjt4arc-uX+fpfz55odyZ6sJQKO6-I1GP45aGsgRvRcXQT7WaTRZCZOjxuqvBjoQLsYH1Nu3BALsxxg53K+AaWPqwMg8Bb6ALbzmhePav64LlB1QPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "planta": {
+    "ilustrativa": true,
+    "gerada": true,
+    "peDireito": 2.7,
+    "comodos": [
+      {
+        "nome": "Estar e jantar",
+        "tipo": "social",
+        "x": 0,
+        "y": 0,
+        "w": 1.7,
+        "h": 2.6
+      },
+      {
+        "nome": "Cozinha",
+        "tipo": "servico",
+        "x": 0,
+        "y": 2.6,
+        "w": 1.7,
+        "h": 1.1
+      },
+      {
+        "nome": "Área de serviço",
+        "tipo": "servico",
+        "x": 0,
+        "y": 3.7,
+        "w": 0.9,
+        "h": 0.9
+      },
+      {
+        "nome": "Banho social",
+        "tipo": "banho",
+        "x": 0.9,
+        "y": 3.7,
+        "w": 0.8,
+        "h": 0.9
+      },
+      {
+        "nome": "Circulação",
+        "tipo": "circulacao",
+        "x": 1.7,
+        "y": 0,
+        "w": 2.9,
+        "h": 4.5
+      },
+      {
+        "nome": "Quarto 1",
+        "tipo": "intimo",
+        "x": 4.6,
+        "y": 0,
+        "w": 4.4,
+        "h": 0.4
+      },
+      {
+        "nome": "Quarto 2",
+        "tipo": "intimo",
+        "x": 4.6,
+        "y": 0.4,
+        "w": 4.4,
+        "h": 0.4
+      },
+      {
+        "nome": "Quarto 3",
+        "tipo": "intimo",
+        "x": 4.6,
+        "y": 0.8,
+        "w": 4.4,
+        "h": 0.4
+      },
+      {
+        "nome": "Quarto 4",
+        "tipo": "intimo",
+        "x": 4.6,
+        "y": 1.1,
+        "w": 4.4,
+        "h": 0.4
+      },
+      {
+        "nome": "Quarto 5",
+        "tipo": "intimo",
+        "x": 4.6,
+        "y": 1.5,
+        "w": 4.4,
+        "h": 0.4
+      },
+      {
+        "nome": "Quarto 6",
+        "tipo": "intimo",
+        "x": 4.6,
+        "y": 1.9,
+        "w": 4.4,
+        "h": 0.4
+      },
+      {
+        "nome": "Quarto 7",
+        "tipo": "intimo",
+        "x": 4.6,
+        "y": 2.3,
+        "w": 4.4,
+        "h": 0.4
+      },
+      {
+        "nome": "Quarto 8",
+        "tipo": "intimo",
+        "x": 4.6,
+        "y": 2.7,
+        "w": 4.4,
+        "h": 0.4
+      },
+      {
+        "nome": "Quarto 9",
+        "tipo": "intimo",
+        "x": 4.6,
+        "y": 3,
+        "w": 4.4,
+        "h": 0.4
+      },
+      {
+        "nome": "Quarto 10",
+        "tipo": "intimo",
+        "x": 4.6,
+        "y": 3.4,
+        "w": 4.4,
+        "h": 0.4
+      },
+      {
+        "nome": "Quarto 11",
+        "tipo": "intimo",
+        "x": 4.6,
+        "y": 3.8,
+        "w": 4.4,
+        "h": 0.4
+      },
+      {
+        "nome": "Quarto 12",
+        "tipo": "intimo",
+        "x": 4.6,
+        "y": 4.2,
+        "w": 4.4,
+        "h": 0.4
+      }
+    ]
+  },
+  "fotosRemotas": true
+}

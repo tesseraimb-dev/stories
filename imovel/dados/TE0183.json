@@ -1,0 +1,191 @@
+{
+  "codigo": "TE0183",
+  "origem": "https://www.tessera.imb.br/imovel/terreno-londrina-250-m/TE0183-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Terreno",
+  "titulo": "Terreno de 250 m² no Pioneiros",
+  "tituloSite": "Terreno à venda, 250 m² por R$ 200.000,00 - Pioneiros - Londrina/PR",
+  "endereco": {
+    "bairro": "Pioneiros",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-10-12",
+  "fontes": {
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
+  },
+  "valores": {
+    "venda": 200000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 250,
+    "unidade": "m²",
+    "rotuloArea": "Área do terreno",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Terreno à venda, 250 m² por R$ 200.000 - Pioneiros - Londrina/PR",
+    [
+      "Terreno plano",
+      "Zoneamento ZR-3"
+    ],
+    "Valor do Terreno - R$ 200.000,00"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Sewer",
+      "Water",
+      "Electric energy"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1x16eBI10o9tO0jBIP7sBSYwbq99fqa9F3N5Jr6sJrijujVWJnUxpgw6oWuKgeOsqRffuIoK154XNdKdAHacbjeBHN+-RKIlG-wfp9kdGML2l8VgTNL63uGbZ+cxlc-wQOfVKzDmBO1fabsW1B1QPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Pioneiros, em Londrina/PR. Num raio de 1,5 km há 8 escolas, 5 farmácias e clínicas, 9 mercados e padarias e 11 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.31469,
+      "lng": -51.1401,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "SEST SENAT",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.2,
+        "ang": -3.06
+      },
+      {
+        "nome": "Colégio Estadual Nossa Senhora de Lourdes",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": 1.27
+      },
+      {
+        "nome": "Centro Municipal de Educação Infantil Abdias do Nascimento",
+        "categoria": "Escola de educação infantil",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": -2.02
+      },
+      {
+        "nome": "Unidade Básica de Saúde Iosio Antonio Ueno",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": -1.49
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.9,
+        "ang": 2.68
+      },
+      {
+        "nome": "Unidade Básica de Saúde Doutor Eugênio Molin",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1,
+        "ang": -0.48
+      },
+      {
+        "nome": "Super Golff",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": -0.71
+      },
+      {
+        "nome": "Boulevard Londrina Shopping",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": -2.78
+      },
+      {
+        "nome": "Padaria do Café",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 1.1,
+        "ang": 1.21
+      },
+      {
+        "nome": "Praça Oswaldo Caldarelli",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": 1.52
+      },
+      {
+        "nome": "Praça Concepcion del Paraguay",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.9,
+        "ang": 1.44
+      },
+      {
+        "nome": "Praça Antônio Diniz do Faro Sobral",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1.2,
+        "ang": 1.3
+      },
+      {
+        "nome": "BR",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.9,
+        "ang": 2.59
+      },
+      {
+        "nome": "Posto Cid",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1,
+        "ang": -0.4
+      },
+      {
+        "nome": "Auto Posto Lotus",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.1,
+        "ang": -3.05
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 1.3,
+        "ang": -2.77
+      }
+    ]
+  }
+}

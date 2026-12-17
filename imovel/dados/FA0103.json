@@ -1,0 +1,93 @@
+{
+  "codigo": "FA0103",
+  "origem": "https://www.tessera.imb.br/imovel/fazenda-nova-andradina-4-hectares/FA0103-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Fazenda",
+  "titulo": "Fazenda de 3,63 m² no Centro de Nova Andradina",
+  "tituloSite": "Fazenda de 4 hectares Centro - Nova Andradina, à venda por R$ 156.000.000",
+  "endereco": {
+    "bairro": "Centro",
+    "cidade": "Nova Andradina",
+    "uf": "MS"
+  },
+  "atualizadoEm": "2025-07-22",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 156000000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 3.63,
+    "unidade": "m²",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "EXCELENTE FAZENDA A VENDA",
+    "ÁREA TOTAL: 3.630 HECTARES.",
+    "ATUALMENTE EM PASTO, PORÉM OS VIZINHOS JA ESTÃO EM LAVOURA, ESTA LOCALIZADA EM REGIÃO DE SOJA.",
+    "ALTITUDE: ACIMA DE 450",
+    "POSSIBILIDADE DE ABERTURA DE PLANTIO: 2.420 HECTARES",
+    "BENFEITORIAS: CASAS , BARRACÃO, CURRAL",
+    "LOCALIZADA ENTRE CASA VERDE E NOVA ANDRADINA , NA BR 267.",
+    "DISTÂNCIA DO ASFALTO: 10 KM",
+    "FAZENDA RICA EM ÁGUA",
+    "ARGILA: DE 20% A 26%"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income",
+      "Water",
+      "Electric energy",
+      "Grains",
+      "Pasture",
+      "Livestock",
+      "Main house",
+      "Settler house",
+      "Internal road",
+      "Shed",
+      "Hose",
+      "Machinery garage",
+      "Local reservation"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1t5wOJK904Qw+xFRaegt3id7KWY9vG393SooprhtZPW+sevVcTakq1giqTcPgGbivJcHvEIHUAhSOJxdTzuA4GOB0RggWiGnBn3batfXWBJ+Rwyqy4V7VmUb6D38XF13xD0Vdr0simtdPjfWWMCHrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0dqyPA23044l88HZo2SszLY-Nuxxsugjm6o+cv85K3nzOyveZ+G75k77K7rIwetkIJkYuUJDGA8X8VgQiG7c42YI2BMqBizmRTHFZJaZndQwlo5yhVLnHahfcmrxwFvwn+LWs-S8gzSU4r6IAN+FrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtux1W9uA1vDwil9s1Q62Ftzmkz9mv2-HJqEW04bD6lO3Azpv-d+ry2IYZ4J79PlejsIFAfPYQYhxhVdYkWS3sWKagEkVppBK1gV6RRbEXdEhK2QMVoRFyymGzTIK08Qc2ihiGG+zBhCHSZ7zcX0R7C+1HR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

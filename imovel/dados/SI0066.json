@@ -1,0 +1,102 @@
+{
+  "codigo": "SI0066",
+  "origem": "https://www.tessera.imb.br/imovel/sitio-janiopolis-20-alqueires-paulista/SI0066-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Sítio",
+  "titulo": "Sítio de 20 alqueires em Janiópolis",
+  "tituloSite": "Sítio à venda, 20 alqueires por R$ 5.520.000,00 - Zona Rural - Janiópolis/PR",
+  "endereco": {
+    "bairro": "Zona Rural",
+    "cidade": "Janiópolis",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-12-07",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 5520000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 20,
+    "unidade": "alqueire",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "SÍTIO À VENDA EM JANIÓPOLIS/PR",
+    [
+      "Área total: 20 alqueires",
+      "Área aproveitável: 19 alqueires",
+      "Solo (0-5cm)"
+    ],
+    "Argila: 43.3g/kg",
+    "Areia: 28.5g/kg",
+    "Silte: 28.2g/kg",
+    "pH: 5.6pH",
+    "Carbono orgânico: 34.4g/kg",
+    [
+      "Precipitação (30 dias) -Total: 188.2 mm | Média diária: 6.1 mm",
+      "Embargos IBAMA (Nenhum)",
+      "Desmatamento (PRODES/INPE) - Sem apontamentos após 31/07/2019"
+    ],
+    "Valor R$: 5.520.000,00 (40.000 scs)",
+    "Baseado no valor da saca da soja no dia 07/dez/2026 R$138,00."
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu39Ojuoz+jUYgMMpZo7ihACj5Y6s-O+YqkLO6rfomZbZ+NrEZ4LRyJsO+L6oF1ivnpBZG-MIa2R0WMkkVSvoW5+mHlVdoDCwhR36UIB+WlVH0VEqwA4OnlCccZGb7l4P1Hu3U+jh8BnWQK7CBkAMCdpHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2M-0Psx-xB7g+EWR4KwkQW9grym38qiik21-8rEu7XjzIb0XM3d9It63-HpMkO+g6Bsb-keImNdVdt5dRrmXqWgMGYPqBOlvFrPcqJ3E2h14Rxoz0pK23aARLjw9VwSxgX+UdyH8wyUaZC8RGZTErMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1Y9iPtR4A4kkpAbf7Slvy2I85i5xPDB6WKP2MKKtrD-38iuc+369JEB3pb4Aln2roleYsMdImJlf+1cdTfveqGGMSgPhSLXox3yY+p3TGxExBwCqR1XngS8A6OF0mEb2QqPIP-FoAyqaKbIX1hDQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2Zi7e5o2DxnlJE2ZvqmpTLag9uU7d6ugkSw6rXnv7+Aj8fzR+eBxo8c+orxV3CvifV6Sdp2MX53aNRDGxnVUt+5J0ZyvQKoj1iSUrIYH0B87V4ttTxJ73LmDIPx01U-xz2uTvqHtCuDbIrEHmJlQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0VQy-tFxhoxgpRAQYWYug+hht-R6oi9pW6MwZn7muz-3siuGezX660PyK3aM3vwjopLR-gQEXBiN89-FS3IZ6e8G3RTnGaDlnzMd59JakRO9TY0ziBQ9XXgRbqr+2UB+ga9VcSH+yqjbZ7gIUZlQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 5",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtux1+gdht+g4Os9YIUa+VkgOCgpeRvsmdkW3JpJrxme7m9p3UYeCP0Y429q3vHGOBja11d8EGF10meLUqdBPIUKyiYChuvGbXpR72baFbQW8Egl9tkRN8-AupTZ7z+EcUxT66WvWDtwCgUorYKGxCFrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 6",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

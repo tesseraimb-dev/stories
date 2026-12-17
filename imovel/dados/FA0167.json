@@ -1,0 +1,69 @@
+{
+  "codigo": "FA0167",
+  "origem": "https://www.tessera.imb.br/imovel/fazenda-maria-helena-90-alqueires-paulista/FA0167-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Fazenda",
+  "titulo": "Fazenda de 90 alqueires em Maria Helena",
+  "tituloSite": "Fazenda à venda, 90 alqueires por R$ 15.000.000,00 - Zona Rural - Maria Helena/PR",
+  "endereco": {
+    "bairro": "Zona Rural",
+    "cidade": "Maria Helena",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-12-10",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 15000000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 90,
+    "unidade": "alqueire",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "FAZENDA À VENDA EM MARIA HELENA/PR",
+    [
+      "Área total: 90 alqueires",
+      "Área aproveitável: 70 alqueires",
+      "Área de mata/app: 20 alqueires",
+      "Beira de Pista"
+    ],
+    "Valor R$: 15.000.000,00"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0RY-NBZ3jkwrsA0Yeazvza34K+54fqS6W+49ZbOsrWH2ujfYJiA+YoezYHrNnmQ4otjStMsDkYmbu92Rxz7YKaeGnp-shvR9kbJbqJ6Y0hJhgFpnzRV3maeT4K3yX0zxn75Gd3B8A2tVo3FDUwHGrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

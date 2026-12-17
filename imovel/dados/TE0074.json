@@ -1,0 +1,84 @@
+{
+  "codigo": "TE0074",
+  "origem": "https://www.tessera.imb.br/imovel/terreno-ibipora-37-500-m/TE0074-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Terreno",
+  "titulo": "Terreno de 37.500 m² no José Pires de Godoy",
+  "tituloSite": "Terreno à venda, 37500 m² por R$ 15.000.000,00 - José Pires de Godoy - Ibiporã/PR",
+  "endereco": {
+    "bairro": "José Pires de Godoy",
+    "cidade": "Ibiporã",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-10-05",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 15000000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 37500,
+    "unidade": "m²",
+    "rotuloArea": "Área do terreno",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Terreno próximo ao Centro da cidade em Ibiporã-PR",
+    "Localização Privilegiada:",
+    [
+      "Proximidade com o Centro: Apenas 3 minutos de distância do centro da cidade, garantindo acesso rápido a todos os serviços urbanos e comodidades."
+    ],
+    "Educação: Nas imediações, você encontrará diversas opções de escolas",
+    "Comércio: O supermercado Tonhão está nas proximidades, oferecendo conveniência e acesso a uma ampla gama de produtos e serviços.",
+    "Autoescola: Praticidade adicional com uma autoescola nas redondezas.",
+    "Atividades Comerciais: A região conta com uma variedade de estabelecimentos comerciais, garantindo todas as comodidades ao seu alcance.",
+    "Este terreno oferece um potencial imenso para quem busca investir ou construir em uma localização que une conforto, praticidade e alta valorização. Com uma área extensa e uma localização estratégica, ele é perfeito para empreendimentos residenciais, comerciais ou até mesmo um projeto misto."
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Sewer",
+      "Water",
+      "Paving",
+      "Electric energy"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2Fd0OVy7xUsoMsSVe++gXKOjqufvtekskWKwaTQ5urL2vPlbpnByY8j-qG2JVGKtbJKffItbllYRvtYbk3FUrenFmRIgAWS-lrPUIlkR0Fw4xxoviVr3EDlXoawyV85-j+pUK--kBKWUI-nM2F1QPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3BG2uxn2gwGycEUZb7mhwOD-Iq4zfXBg12hvZD1u7Dq8+rNDPjz77A0-ZmrC2CetLA8Zf0kNngmP8sjYyvFYKbZInVSsz6DrGjHbaccXmtR3DEPvU1sx1q7AJaU2A8hywGGKfjB8nWxV7vAJQEENLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1pN2uth0SoMoMkCA6WOjQS3zqqU1-W+8W2k-qmMob372fTTR57lxZok94n8EFyjlIpaSsIZDXdGQuNHHDzXdoGpJFps-R6wjR+IYKsfGTEQzx0RgjwNnlKdb6mq9Hgt3XmUFdOFpiioapLgPQAFGrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

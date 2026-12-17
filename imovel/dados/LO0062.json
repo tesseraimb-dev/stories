@@ -1,0 +1,223 @@
+{
+  "codigo": "LO0062",
+  "origem": "https://www.tessera.imb.br/imovel/loja-ibipora-80-m/LO0062-TFZA",
+  "finalidade": [
+    "Locação"
+  ],
+  "tipo": "Loja",
+  "titulo": "Loja de 80 m² no Centro de Ibiporã",
+  "tituloSite": "Loja para alugar, 80 m² por R$ 3.500,00/mês - Centro - Ibiporã/PR",
+  "endereco": {
+    "bairro": "Centro",
+    "cidade": "Ibiporã",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-11-06",
+  "fontes": {
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
+  },
+  "valores": {
+    "venda": null,
+    "locacao": 3500,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 80,
+    "areaTotal": null,
+    "unidade": "m²",
+    "rotuloArea": "Área útil",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 1,
+    "vagas": 0
+  },
+  "descricao": [
+    "Loja para alugar no Centro em Ibiporã/PR, 80 m² por R$ 3.500/mês",
+    "Imóvel conta com:",
+    [
+      "Infraestrutura para sala de atendimento",
+      "Area: 80m",
+      "1 Banheiro",
+      "Área de serviço"
+    ],
+    "Valor de Locação R$ 3.500,00"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Floor ceramic tiles"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2ZQ1NI-6hE3ueUSZ5yHvxXe-aut38aurUWf-L36pa76xf2nV9X6l68e6bLTNQaSqqpeavcaamZfO-dIciOvGqqtAE9zjDiQ+xn8RoFsSXJY4SNjwUsK-geGbced+Ad1xgivJqiAo3KdHZ76P2FNDdZHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxt5iYtI9zoJj5VHcKC+pzC1j7Wf9ca49H6G-IrLgLHb-JmnTN3i2rsz6rarS3ebr79DeOsgDFhiOPNzdE27VbXcFyB-syaCnkDMYr96Bi9Z4AMVmQ9azWylfbSFxUYuhH6ZD+rlkHfTQJDeGkFRKLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2xf4N52z04RjeMFDLyJuBWw0aOaxMql9mGa07qLoa7wzO7FYv76lKAl15X3G0yLlL5bef06bXdTX7Z4HQ7taKu5InZfnmOlo2-1T7R+ZGpt-lwunzRrgVSrYq+y6Vx16jCCO+Pg8iSHb4-dUHN6OeJHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu215zdtVwDw6tugGZeWTkReb5qyk-M6+s3O45r7omazh6vjaTsKP2dkfi7KoKEbpgoBuedl6F1tBa8Nxck32fradB3NboXytnn7pEuUbemdr4BE-sBEJxUPgbJy9smYzh3CoBPLvhnSUfq-EH25eRbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0sizeAr2TgjyNtCDKKyknm-hZej+-yorG200szZpLfaiZzRcv+Gy5gzz5D9EF20jKJZaIV7LXlObLcgQCHyBYChbHl9-wOmokvxXbVgY29x5CAuny5hzliTepqt8XgL3AP0UK7nmDOQEIPoX19DQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 5",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3VV18Nv6gdgks08BIbj7XCh8Jmzye2WqxuU5rDJ5qvxid-ncvzv0JFu-Z+oOXChuqE4a-YhdkIpN-RCfiPSdZqsYXhj-ALWon2VXbJxHGFFgkQIqQ1Pz3C6TJib1GEXyxmkDujhtC6sbIrmKE0GT+VHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 6",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3p2wtlTyjA918cSQ5-ilnK3h5Ww2-OJsRSNprXI76HfjNjnc+H8k907iZHjMU6MjvE+e4YIFEQmZslxWDrGfIuFMFxXnWCGnHXXRalXRGwMwC5rwUZM+gHoVra25kwU5R+OF-OHqyG9Fab+MVplQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 7",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Centro, em Ibiporã/PR. Num raio de 1,5 km há 9 escolas, 29 farmácias e clínicas, 17 mercados e padarias e 21 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.26916,
+      "lng": -51.04788,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "CEEBJA Engenheiro Francisco Gutierrez Beltrão",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.2,
+        "ang": -0.65
+      },
+      {
+        "nome": "Centro Tecnológico do Trabalhador",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.2,
+        "ang": 1.1
+      },
+      {
+        "nome": "Colégio Estadual Olavo Bilac",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": -3.08
+      },
+      {
+        "nome": "Farmacias DrogaMais",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.1,
+        "ang": -2.45
+      },
+      {
+        "nome": "Farmácia Popular",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.1,
+        "ang": 2.32
+      },
+      {
+        "nome": "Drgarias - Ultra Popular",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.1,
+        "ang": 2.67
+      },
+      {
+        "nome": "Shopping Terra Bonita",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.1,
+        "ang": 2.77
+      },
+      {
+        "nome": "In Natura Produtos Naturais",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.2,
+        "ang": -1.42
+      },
+      {
+        "nome": "Bakoffe Padaria e Cafeteria",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": -2.76
+      },
+      {
+        "nome": "Praça Pio XII",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": -1.24
+      },
+      {
+        "nome": "Praça Diogo Moya Garcia",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.2,
+        "ang": 2.53
+      },
+      {
+        "nome": "Rafa's Pastelaria e Restaurante",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": -0.1
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.1,
+        "ang": 2.29
+      },
+      {
+        "nome": "Itaú",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.2,
+        "ang": -0.04
+      },
+      {
+        "nome": "Sicredi",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.2,
+        "ang": 2.63
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.1,
+        "ang": 0.03
+      }
+    ]
+  }
+}

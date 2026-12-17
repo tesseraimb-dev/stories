@@ -1,0 +1,210 @@
+{
+  "codigo": "LO0055",
+  "origem": "https://www.tessera.imb.br/imovel/loja-londrina-60-m/LO0055-TFZA",
+  "finalidade": [
+    "Locação"
+  ],
+  "tipo": "Loja",
+  "titulo": "Loja de 60 m² no Centro de Londrina",
+  "tituloSite": "Loja de 60 m² Centro - Londrina, aluguel por R$ 2.000/mês",
+  "endereco": {
+    "bairro": "Centro",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-09-30",
+  "fontes": {
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
+  },
+  "valores": {
+    "venda": null,
+    "locacao": 2000,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 60,
+    "unidade": "m²",
+    "rotuloArea": "Área útil",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 1,
+    "vagas": 0
+  },
+  "descricao": [
+    "SALA COMERCIAL PARA LOCAÇÃO AVENIDA PARANÁ | IBIPORÃ/PR",
+    [
+      "Localização estratégica na Avenida Paraná, em Ibiporã, ao lado de onde será instalado o Golfinho Supermercado, em uma região com grande potencial de fluxo e valorização comercial.",
+      "60 m² de área comercial",
+      "Copa",
+      "Depósito",
+      "1 banheiro",
+      "Excelente espaço para escritório, consultório, loja, empresa de serviços ou comércio",
+      "Localização de fácil acesso e grande visibilidade",
+      "Próxima a novo polo de atração comercial",
+      "Aluguel: R$ 2.000,00/mês"
+    ],
+    "Téssera Negócios Imobiliários",
+    "www.tessera.imb.br",
+    "43 99837-0005 | Ibiporã - PR",
+    "CRECI 8380J"
+  ],
+  "avisoDescricao": null,
+  "caracteristicas": {
+    "Imóvel": [
+      "Breakfast nook",
+      "Porcelanato"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2p66dxz4icYvdQWYrOVunWL3qmO2PfDoAGn3b-w5p757NuuR+bj6o0-8YrdMHjyn6c4WcM7OWRmYMAlRibGWpWgN11RhQutmGDXcbdJXjRsxBoNjBFh2HqwGKO00WIs4C2nK-fl+x7RfLr-HAlDTLdIAMZp7V9Z8AKpSRdyvwwV7purs3PTcKG1MI36iGwAF0wy6oK5APevm5PPedV-GacxP3wP61NeW6wcmvuVAupw6QEZovrFTQeShQjQiOM3eYWqW9tJnbxQxQ-KTeNPuBy6lYXCgqGoa0mEZwY+8b+Z-PW0afr0HLSWfGm4k7gT5qLxIstcILX0XTQXHyYubWBF1BHghaqZ7ha8LGrCuUAAF16Lic4v+yQ1J15IuJZCp3H9mdauOl+DH4HawRZLbcT9yWU0tbQ=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1Z8wst37BFlqvI6B6bumSaw46eFupKBkX+05pCIvLXW5ePhAvuF0IkQ64jhA0Tzj-9LY8QIKBh9YsxzYCuzU9ncMHcA-xqPq0-kX6NYGXJl2CoUoQcJ+lW7BJmS+10x3yWKJqmE8ymoa433HA0BTN5HR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1VN3oo-wRQHtuVDd5iJtSrC29iw7M6LimHG0qHppKrs2vunBN3l89E6iZX0EWy17adle-h6CGtpQs5ATyLXT4qkP1FYuGOipRTmFeRKUk9x5gY4gD1pgV+9Xpyu8gIrhjrgDKr8tBy7aav3CgBcNepHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Centro, em Londrina/PR. Num raio de 1,5 km há 16 escolas, 22 farmácias e clínicas, 17 mercados e padarias e 27 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.31387,
+      "lng": -51.16208,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Sesc Londrina",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": -1.97
+      },
+      {
+        "nome": "Senac",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": 1.32
+      },
+      {
+        "nome": "UNIFIL - Centro Universitário Filadélfia",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": 2.61
+      },
+      {
+        "nome": "Panvel",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": 2.41
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": 3.1
+      },
+      {
+        "nome": "Vale Verde",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": -1.9
+      },
+      {
+        "nome": "Pão Puro",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 2.4
+      },
+      {
+        "nome": "Empório Santo Pão",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 1.01
+      },
+      {
+        "nome": "Pátio San Miguel",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.5,
+        "ang": 2.45
+      },
+      {
+        "nome": "Body by Brazil",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": 1.9
+      },
+      {
+        "nome": "Bar",
+        "categoria": "Café",
+        "tipo": "lazer",
+        "km": 0.2,
+        "ang": -2.85
+      },
+      {
+        "nome": "Charcoal Steakhouse",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 3
+      },
+      {
+        "nome": "Shell",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.1,
+        "ang": -0.76
+      },
+      {
+        "nome": "China Construction Bank",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": 3.01
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": -1.89
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.5,
+        "ang": -0.42
+      }
+    ]
+  }
+}

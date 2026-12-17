@@ -1,5 +1,7 @@
 name: Atualizar cotações Téssera
 
+# Também publica a landing page de imóveis (pasta imovel/) junto do site.
+
 # Gera o story e a landing page com as cotações do dia. Não posta nada:
 # a equipe abre o link no celular e salva a imagem manualmente.
 on:
@@ -33,6 +35,8 @@ jobs:
       - run: npm install
       - run: npx playwright install --with-deps chromium
       - run: node src/gerar.js
+      - name: Incluir a landing page de imóveis
+        run: rsync -a --exclude importar --exclude README.md imovel/ saida/site/imovel/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: saida/site

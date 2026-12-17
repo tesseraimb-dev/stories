@@ -1,0 +1,188 @@
+{
+  "codigo": "TE0157",
+  "origem": "https://www.tessera.imb.br/imovel/terreno-ibipora-300-m/TE0157-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Terreno",
+  "titulo": "Terreno de 300 m² no Royal Boulevard",
+  "tituloSite": "Terreno à venda – Royal Boulevard",
+  "endereco": {
+    "bairro": "Royal Boulevard Residence & Resort",
+    "cidade": "Ibiporã",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-07-20",
+  "fontes": {
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
+  },
+  "valores": {
+    "venda": 450000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 300,
+    "unidade": "m²",
+    "rotuloArea": "Área do terreno",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Terreno à venda Royal Boulevard",
+    "Terreno em condomínio de alto padrão, ideal para quem busca qualidade de vida, segurança e excelente valorização.",
+    "Área de 300 m²",
+    "Sol da manhã, proporcionando mais conforto térmico e luminosidade.",
+    "Valor: R$ 450.000,00"
+  ],
+  "avisoDescricao": "Entre em contato para mais informações e agende uma visita! Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu05Yyus2xhtujNIVdb2HgnPd84eRzYyurEuh9YmNgomG-4bGGdz7w74NiP-hD1eto-NcHdgiY1E8ZNBRawHWeqnbAFxhqjKpmmHGT6BdWlMEwiMyyiZ-+kmXVr6bylQH4TOAE+uGiAqNYfHfXGNDQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": {
+    "nome": "Royal Boulevard"
+  },
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Royal Boulevard Residence & Resort, em Ibiporã/PR. Num raio de 1,5 km há 9 escolas, 29 farmácias e clínicas, 17 mercados e padarias e 21 opções de lazer e alimentação. Distâncias medidas a partir do centro de Ibiporã.",
+    "centro": {
+      "lat": -23.26841,
+      "lng": -51.04759,
+      "base": "cidade"
+    },
+    "proximidades": [
+      {
+        "nome": "CEEBJA Engenheiro Francisco Gutierrez Beltrão",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.1,
+        "ang": -0.29
+      },
+      {
+        "nome": "Centro Tecnológico do Trabalhador",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": 1.31
+      },
+      {
+        "nome": "Colégio Estadual Olavo Bilac",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": 3.08
+      },
+      {
+        "nome": "Drgarias - Ultra Popular",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.1,
+        "ang": 2.24
+      },
+      {
+        "nome": "Farmacias DrogaMais",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.1,
+        "ang": 2.34
+      },
+      {
+        "nome": "Farmacia Nissei",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.2,
+        "ang": 2.38
+      },
+      {
+        "nome": "In Natura Produtos Naturais",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.1,
+        "ang": -1.59
+      },
+      {
+        "nome": "Shopping Terra Bonita",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.2,
+        "ang": 2.33
+      },
+      {
+        "nome": "Supermercado Supersul",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 0.11
+      },
+      {
+        "nome": "Praça Pio XII",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": -2.54
+      },
+      {
+        "nome": "Praça Diogo Moya Garcia",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 2.37
+      },
+      {
+        "nome": "Rafa's Pastelaria e Restaurante",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 0.16
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.2,
+        "ang": 2.13
+      },
+      {
+        "nome": "Itaú",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.2,
+        "ang": 0.43
+      },
+      {
+        "nome": "Agência de Correios de Ibiporã",
+        "categoria": "Correios",
+        "tipo": "servicos",
+        "km": 0.2,
+        "ang": -0.3
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.1,
+        "ang": -2.69
+      }
+    ]
+  }
+}

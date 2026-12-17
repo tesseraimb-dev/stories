@@ -1,0 +1,188 @@
+{
+  "codigo": "TE0167",
+  "origem": "https://www.tessera.imb.br/imovel/terreno-ibipora-600-m/TE0167-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Terreno",
+  "titulo": "Terreno de 600 m² no Jardim Beltrão",
+  "tituloSite": "Terreno à Venda no centro em Ibiporã-PR",
+  "endereco": {
+    "bairro": "Jardim Beltrão",
+    "cidade": "Ibiporã",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-08-10",
+  "fontes": {
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
+  },
+  "valores": {
+    "venda": 585000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 600,
+    "unidade": "m²",
+    "rotuloArea": "Área do terreno",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Terreno à Venda no Centro, Ibiporã -PR",
+    [
+      "Terreno: 600 m2",
+      "sem construção ."
+    ],
+    "Valor R$ 585.000,00",
+    "Excelente oportunidade para investimento em localização estratégica."
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxZjwOJswDECvJEycbKQk3fX1aGXyPC1nE64+aGGtrb8+sDSfMXwxK48gbf9NmKDl4xaVN4XEWchSMpkaC3BW4aEAFIA-2CynludFr5WZ0UQwgY8vUZ94XzmfpK0+F9p+QirG82GrR6LXazCE1ECNfdHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Jardim Beltrão, em Ibiporã/PR. Num raio de 1,5 km há 7 escolas, 30 farmácias e clínicas, 15 mercados e padarias e 18 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.27415,
+      "lng": -51.05202,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Antônio Iglesias",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": 0.61
+      },
+      {
+        "nome": "Colégio Estadual Olavo Bilac",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": -1.92
+      },
+      {
+        "nome": "Centro Tecnológico do Trabalhador",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": -0.57
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": -1.49
+      },
+      {
+        "nome": "Biogeo - Farmácia de Manipulação",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": -1.12
+      },
+      {
+        "nome": "Farmacia Nissei",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": -1.02
+      },
+      {
+        "nome": "Alvorada Casa de Canes - Mercado - Açougue - Sacolão",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": -2.76
+      },
+      {
+        "nome": "Almeida Mercado",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": -1.53
+      },
+      {
+        "nome": "Shopping Terra Bonita",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.6,
+        "ang": -0.99
+      },
+      {
+        "nome": "Ginásio de Esportes Pedro Dias",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": 2.88
+      },
+      {
+        "nome": "Restaurante Frago Frito",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": -2.79
+      },
+      {
+        "nome": "Bentô Sushi",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": -2.31
+      },
+      {
+        "nome": "Auto Posto Zapa",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": -3.1
+      },
+      {
+        "nome": "Sicredi",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.5,
+        "ang": -1.06
+      },
+      {
+        "nome": "Auto Posto Ortec",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.5,
+        "ang": -1.17
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.5,
+        "ang": -3.05
+      }
+    ]
+  }
+}

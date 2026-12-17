@@ -1,0 +1,389 @@
+{
+  "codigo": "AP0241",
+  "origem": "https://www.tessera.imb.br/imovel/apartamento-londrina-4-quartos-577-m/AP0241-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Apartamento",
+  "titulo": "Apartamento com 4 suítes no Centro de Londrina",
+  "tituloSite": "Apartamento com 4 dormitórios à venda, 577 m² por R$ 4.500.000,00 - Centro - Londrina/PR",
+  "endereco": {
+    "bairro": "Centro",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-10-19",
+  "fontes": {
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
+  },
+  "valores": {
+    "venda": 4500000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 577,
+    "areaTotal": 726,
+    "unidade": "m²",
+    "rotuloArea": "Área privativa",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 4,
+    "suites": 4,
+    "banheiros": 2,
+    "vagas": 4
+  },
+  "descricao": [
+    "Excelente apartamento com 577,20 m² de área privativa e 726,15 m² de área total, ideal para quem busca conforto e ambientes amplos.",
+    "O imóvel conta com:",
+    [
+      "04 quartos, sendo 03 suítes e 01 suíte master com closet,",
+      "lavabo",
+      "sala ampla",
+      "sacada",
+      "escritório",
+      "cozinha planejada",
+      "despensa",
+      "01 banheiro de serviço",
+      "área de serviço completa",
+      "02 quartos de empregada"
+    ]
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Exchange",
+      "Churrasqueira",
+      "Sacada",
+      "Alarme",
+      "Interphone",
+      "Piscina",
+      "Electric gate",
+      "Maid bathroom",
+      "Laundry room br",
+      "Halfbath",
+      "Cabinet maid room",
+      "Cabinet bathroom",
+      "Cabinet kitchen",
+      "Cabinet laundry room",
+      "Porcelanato",
+      "Floor vinyl",
+      "Aceita pet"
+    ],
+    "Condomínio": [
+      "Elevador",
+      "Quadra poliesportiva"
+    ]
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0N1-4Jp50kGze0TR+WVtQCH9Z-I1syL8XWn54j0nLf++vyjBMCb0r419rT8HFSBrbU8Gtc+EUNVd7kiajjTB46NIUpt-Sar-1-zQ5xbQ016xj47miVJxlW6arip7Fw57AaHMu-lpTzcCfz-OkNmMLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1l62e8x7UsDsvo2RpCirBLXztWe7YqGqna3xZjLhuzi9OjEVc7F1pE4ja3zTXmHi6pXSP8BLx1nbcJ6SxPuXqKAbVtMj2GrimLSfuEbRFJv4yMFjwxX1mrjRZOGy3E7-H6UTqPWsje9FpH4H2sMM9FHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0Zp3cND3ywPougLUOWfhDGO8rTM+tmVvnSmpMzJ7uuey9HGZMrElYJ63bb-V1mPv4RJGeQuFkkoTelESQ2xfd6NDENPoGe3on3yVIVBRVdV3wIQsglNz3mQeamS6Q4v2AilFOjpkTSlHJjBC3hGOv5HR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1Vs2tJ0-Q8JyvokAJOdlgmg8IGMuY6ugHuHpL-HnbiE0-7ERcPPmLk8-aPrCnqe7KxveusOOEApbeRIWhHaT76FZHpYgjWK9mXEYpZ+TlYQx1sysjl+nHypDKPxxgYqxHqUPKPolSeqVqXrDH9DQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0A8iNZr-jZnjfEpcaG8ojTd092p-PygrkfO48vwk7jL2uHARZ3f9LIR+p71SXqrlag7foAuK2ZCabhrGCXBcIzdGX0M-Ceu+kScRp8ZZk942ysJiitpxX+CGLqK2VUy4iP0APnR+z-TabjUOGBdHshHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 5",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0Vo885F0Thiz+VEebCVhhmw4YCW2uqzkmu20qTZ7+rK59ryRtbd7IwU0pnWLHiP6KNIbO0dKWFOR+1UHyCvUp6CMEhSrmSnpGTRT5pWaVpi0DxsyztQwGeyXK+j7Xo1yXj4Nur1hnPVcLy8JnNVDuhHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 6",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu25s7pd05U4UlvYQQZnmmAmJg6iS3dCwsRmy6s7up+LG75ntBeDmzb5k1-L+Hlml6I1ief4YLx0jV7FXGgT7ZdjFG3hBrh2G-HjhdbhvZE1n9VkZvkZLn1unDZeD7G8T1HqaKM3vqBKOHfrhXGVsSbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 7",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1k32-FNyk0ctcokQJHihnSY8aXR9uirkU2p36vKtaOF68j0ROrky40y6qOtDAS3iutPd4EhMxknXep2RDbGBJ+AMVxsv2TckUXUT+pFGFtU8jotuyVIzmKlcbWI-gMf13uSKtLfihmiV4rZA0RTQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 8",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0E49oNg5SoDmO9EDI+9lSWIgtW79dm6nGOX6IOIj7DYzv7PGfb89pw-7ZbBQkb3krN+QNoXCmwnfNVwbyK3Y8KjECBroBXJmQDLZIJEfVoN3Bo01SBZ50Cjfaqr2wYI9QGXEK3DqjKSUqfkJk0GKLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 9",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0duiMtS4w1vkMZGZubi4i+F-6yty-SVomib5Jjwg7fRiJr+TPjGyZsRlL7aN2G9mvd7Y4IHPE9YYNQkVw3IfKKHBGdsuTOXn3jzSOpoWU0OxS4+jxVS7l6jfqeF6HcJ4xqnNMzGmg6vUb-+MH51QPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 10",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "planta": {
+    "ilustrativa": true,
+    "gerada": true,
+    "peDireito": 2.7,
+    "comodos": [
+      {
+        "nome": "Varanda gourmet",
+        "tipo": "externo",
+        "x": 0,
+        "y": 0,
+        "w": 12.8,
+        "h": 3.4
+      },
+      {
+        "nome": "Estar e jantar",
+        "tipo": "social",
+        "x": 0,
+        "y": 3.4,
+        "w": 12.8,
+        "h": 8.1
+      },
+      {
+        "nome": "Cozinha",
+        "tipo": "servico",
+        "x": 0,
+        "y": 11.5,
+        "w": 12.8,
+        "h": 3.4
+      },
+      {
+        "nome": "Área de serviço",
+        "tipo": "servico",
+        "x": 0,
+        "y": 15,
+        "w": 8,
+        "h": 2.5
+      },
+      {
+        "nome": "Despensa",
+        "tipo": "servico",
+        "x": 8,
+        "y": 15,
+        "w": 4.8,
+        "h": 2.5
+      },
+      {
+        "nome": "Escritório",
+        "tipo": "intimo",
+        "x": 0,
+        "y": 17.5,
+        "w": 12.8,
+        "h": 2.5
+      },
+      {
+        "nome": "Circulação",
+        "tipo": "circulacao",
+        "x": 12.8,
+        "y": 0,
+        "w": 0.5,
+        "h": 19.9
+      },
+      {
+        "nome": "Suíte master",
+        "tipo": "intimo",
+        "x": 13.4,
+        "y": 0,
+        "w": 10.4,
+        "h": 6.2
+      },
+      {
+        "nome": "Banho master",
+        "tipo": "banho",
+        "x": 23.8,
+        "y": 0,
+        "w": 3.6,
+        "h": 6.2
+      },
+      {
+        "nome": "Suíte 2",
+        "tipo": "intimo",
+        "x": 13.4,
+        "y": 6.2,
+        "w": 10.5,
+        "h": 4.6
+      },
+      {
+        "nome": "Banho 2",
+        "tipo": "banho",
+        "x": 23.8,
+        "y": 6.2,
+        "w": 3.5,
+        "h": 4.6
+      },
+      {
+        "nome": "Suíte 3",
+        "tipo": "intimo",
+        "x": 13.4,
+        "y": 10.8,
+        "w": 10.5,
+        "h": 4.6
+      },
+      {
+        "nome": "Banho 3",
+        "tipo": "banho",
+        "x": 23.8,
+        "y": 10.8,
+        "w": 3.5,
+        "h": 4.6
+      },
+      {
+        "nome": "Suíte 4",
+        "tipo": "intimo",
+        "x": 13.4,
+        "y": 15.4,
+        "w": 10.5,
+        "h": 4.6
+      },
+      {
+        "nome": "Banho 4",
+        "tipo": "banho",
+        "x": 23.8,
+        "y": 15.4,
+        "w": 3.5,
+        "h": 4.6
+      }
+    ]
+  },
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Centro, em Londrina/PR. Num raio de 1,5 km há 16 escolas, 22 farmácias e clínicas, 17 mercados e padarias e 27 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.31387,
+      "lng": -51.16208,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Sesc Londrina",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": -1.97
+      },
+      {
+        "nome": "Senac",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": 1.32
+      },
+      {
+        "nome": "UNIFIL - Centro Universitário Filadélfia",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": 2.61
+      },
+      {
+        "nome": "Panvel",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": 2.41
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": 3.1
+      },
+      {
+        "nome": "Vale Verde",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": -1.9
+      },
+      {
+        "nome": "Pão Puro",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 2.4
+      },
+      {
+        "nome": "Empório Santo Pão",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 1.01
+      },
+      {
+        "nome": "Pátio San Miguel",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.5,
+        "ang": 2.45
+      },
+      {
+        "nome": "Body by Brazil",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": 1.9
+      },
+      {
+        "nome": "Bar",
+        "categoria": "Café",
+        "tipo": "lazer",
+        "km": 0.2,
+        "ang": -2.85
+      },
+      {
+        "nome": "Charcoal Steakhouse",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 3
+      },
+      {
+        "nome": "Shell",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.1,
+        "ang": -0.76
+      },
+      {
+        "nome": "China Construction Bank",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": 3.01
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": -1.89
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.5,
+        "ang": -0.42
+      }
+    ]
+  }
+}

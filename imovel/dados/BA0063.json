@@ -1,0 +1,194 @@
+{
+  "codigo": "BA0063",
+  "origem": "https://www.tessera.imb.br/imovel/barracao-londrina-344-m/BA0063-TFZA",
+  "finalidade": [
+    "Locação"
+  ],
+  "tipo": "Barracão",
+  "titulo": "Barracão de 344 m² no Indústrias Leves",
+  "tituloSite": "Barracão para alugar, 344 m² por R$ 4.970,00/mês - Indústrias Leves - Londrina/PR",
+  "endereco": {
+    "bairro": "Indústrias Leves",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-10-29",
+  "fontes": {
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
+  },
+  "valores": {
+    "venda": null,
+    "locacao": 4800,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 344,
+    "unidade": "m²",
+    "rotuloArea": "Área útil",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 2,
+    "vagas": 0
+  },
+  "descricao": [
+    "Barracão Comercial em Londrina, PR - Parque Industrial",
+    "Descrição do Barracão Comercial em Londrina, PR - Parque Industrial",
+    "Excelente oportunidade para sua empresa! Este barracão comercial está localizado no renomado Parque Industrial de Londrina e oferece uma estrutura funcional e bem planejada.",
+    "Características do Imóvel:",
+    [
+      "Área Construída: 344m², proporcionando um espaço amplo e versátil.",
+      "Escritório: Um escritório integrado ao barracão, ideal para gerenciar suas operações com conforto e praticidade.",
+      "Banheiros: Dois banheiros bem posicionados, atendendo às necessidades de funcionários e visitantes.",
+      "Localização: Situado no Parque Industrial de Londrina, uma área estratégica para atividades industriais e comerciais, com fácil acesso a principais vias da cidade."
+    ]
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Sewer",
+      "Electric energy",
+      "Breakfast nook"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxlCiuxuzz0ikZAyXoiRjRS20Nm459GahhSSyK-tr5Pbyvvbc9-h9I0Q6ar6VwPzkIBVYNAIGBtmffd7ekzYQomZGngLkjuguEPobbFKHFNo5jMYgEdZ9kmWcMGC3FE5hS+UU9LcsgKwfIXULVt1QPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Indústrias Leves, em Londrina/PR. Num raio de 1,5 km há 6 escolas, 4 farmácias e clínicas, 1 mercado ou padaria e 1 opção de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.28858,
+      "lng": -51.13159,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Cívico-Militar Carlos de Almeida",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": -0.64
+      },
+      {
+        "nome": "Colégio Estadual Cívico-Militar Professora Célia Moraes de Oliveira",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": 2.1
+      },
+      {
+        "nome": "Espemel - Escola Profissional e Social do Menor de Londrina.",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": 2.95
+      },
+      {
+        "nome": "Droga Mais",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 1,
+        "ang": -0.28
+      },
+      {
+        "nome": "Unidade Básica de Saúde Irmã Maria Osvalda Kneer",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1,
+        "ang": -0.25
+      },
+      {
+        "nome": "Unidade Básica de Saúde Armando Porto Alegre",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1,
+        "ang": 2.22
+      },
+      {
+        "nome": "Atacadão",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.2,
+        "ang": 2.59
+      },
+      {
+        "nome": "Matinal",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.6,
+        "ang": -2.38
+      },
+      {
+        "nome": "Max Atacadista",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 2,
+        "ang": -2.99
+      },
+      {
+        "nome": "Parque",
+        "tipo": "lazer",
+        "km": 1.4,
+        "ang": -2.12
+      },
+      {
+        "nome": "Praça Angelo Meranca",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1.9,
+        "ang": 2.22
+      },
+      {
+        "nome": "Restaurante Cozinha Brasil",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 2.1,
+        "ang": -2.73
+      },
+      {
+        "nome": "Ipiranga",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.7,
+        "ang": 0.84
+      },
+      {
+        "nome": "Posto Alvorada",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.2,
+        "ang": 2.69
+      },
+      {
+        "nome": "Shell",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2,
+        "ang": -2.7
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 1.2,
+        "ang": 0.18
+      }
+    ]
+  }
+}

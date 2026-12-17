@@ -1,0 +1,82 @@
+{
+  "codigo": "SI0062",
+  "origem": "https://www.tessera.imb.br/imovel/sitio-londrina-12-alqueires-paulista/SI0062-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Sítio",
+  "titulo": "Sítio de 11,5 alqueires no Recanto do Salto",
+  "tituloSite": "Sítio de 12 alqueires paulista Recanto do Salto - Londrina, à venda por R$ 3.500.000",
+  "endereco": {
+    "bairro": "Recanto do Salto",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-08-03",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 3500000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 11.5,
+    "unidade": "alqueire",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "SÍTIO À VENDA EM LONDRINA PR",
+    "Excelente oportunidade para quem busca uma propriedade rural com infraestrutura completa, localização estratégica e grande potencial para haras, pecuária, lazer ou investimento.",
+    "Características da propriedade:",
+    "Área total de 11,5 alqueires;",
+    "9 alqueires formados em pastagem;",
+    "2 alqueires de mata nativa;",
+    "0,5 alqueire destinado à infraestrutura.",
+    "Infraestrutura:",
+    "Casa;",
+    "Estábulo;",
+    "Barracão;",
+    "Estrutura completa para haras.",
+    "Localização:",
+    "Apenas 100 metros do asfalto;",
+    "A aproximadamente 25 km do centro de Londrina.",
+    "Uma propriedade que reúne excelente acesso, ótima estrutura e ampla área produtiva, ideal para quem deseja investir no agronegócio ou desfrutar da tranquilidade do campo sem abrir mão da proximidade com a cidade.",
+    "Valor: R$ 3.500.000,00"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income",
+      "Water",
+      "Electric energy",
+      "Shed",
+      "Stable"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0pqzM1X+BQMo+s4AaWhuRWHhaOUtv3AsmmvpLXZmY+e+J7nX-jY+Ikn-JXDG2KUiIVXHeU2FH9jTrgjQh+vRZ+SC1Jd-xyri1fMQON9RzJEwVoxnSd+nGeeDMOG8HET5xaoBqrZnSeGQoqjP39lQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

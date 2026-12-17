@@ -1,0 +1,68 @@
+{
+  "codigo": "SI0032",
+  "origem": "https://www.tessera.imb.br/imovel/sitio-cambe-15-alqueires-paulista/SI0032-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Sítio",
+  "titulo": "Sítio de 15 alqueires no Bratislava",
+  "tituloSite": "Sítio à venda, 15 alqueires por R$ 15.000.000 - Bratislava - Cambé/PR",
+  "endereco": {
+    "bairro": "Bratislava",
+    "cidade": "Cambé",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2024-09-20",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 15000000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 15,
+    "unidade": "alqueire",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Sítio em Cambé (Bratislava)",
+    "Localizado a 2km do asfalto",
+    "Região alta, com vista para Londrina",
+    "Área total 15 alqueires"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia. Para mais informações, entre em contato. Entre em contato conosco para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!",
+  "caracteristicas": {
+    "Imóvel": [],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0Na4NRMvgdgicUlRaX7tQq6hqC17MrGjkis-onY4rP7ztv2Qeb9xJ89-PHOLmeq6fFuT8EKKHtVOu93WDe2TqKvLmlegD3Vt3joSOtBWHFOhFk9mjUK3HukU5uC9QM-ih6aU-TUrCqySvvRRHhmSbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0Y375c12kghnu8rW6Hl4DWu+qzJ+NqVsl2OvaTLj6mH-OLTY--Vyp0c46H+N2eumItgWpk6DG9gettHXkPhfpmObFgUuBmdghzSS4V8WXZ18kRryBtf+VviTJ+TrWUI9XD7JM77jTCTQ7v3X0FAErMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

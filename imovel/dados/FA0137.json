@@ -1,0 +1,87 @@
+{
+  "codigo": "FA0137",
+  "origem": "https://www.tessera.imb.br/imovel/fazenda-coribe-5-677-hectares/FA0137-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Fazenda",
+  "titulo": "Fazenda de 5.677 m² em Coribe",
+  "tituloSite": "FAZENDA À VENDA EM CORIBE, BAHIA",
+  "endereco": {
+    "bairro": "Zona Rural",
+    "cidade": "Coribe",
+    "uf": "BA"
+  },
+  "atualizadoEm": "2026-04-09",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 28000000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 5677,
+    "unidade": "m²",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "FAZENDA À VENDA EM CORIBE, BAHIA",
+    "Detalhes da Fazenda:",
+    [
+      "5677 hectares",
+      "Propriedade fechada atualmente",
+      "Possibilidade de abertura de 80% da área",
+      "Documentação em dia",
+      "Entre Jaborandi e Coribe/BA",
+      "11 km de estrada de",
+      "Sem embargos IBAMA",
+      "Chuva (30 dias)"
+    ],
+    "Total: 99.8 mm",
+    "Média: 3.2 mm/dia",
+    [
+      "Solo (0-5cm)"
+    ],
+    "Argila: 33.5 g/kg",
+    "Areia: 44.1 g/kg",
+    "pH: 5.8",
+    "Valor: R$ 28.000.000,00"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para obter mais informações ou agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu19Z6PU34E46jMsjRYWAtzHfxt2V44+YvRiN2r-Jp+r5i8TQAeXOjYkHgKfrL36Hk5JsQcMGdnhDSuZ9SkHKeqKvZnl1mh6OhXr3FOYDbDVv2C4YmQlK+3S1UYXp1HE3xWSpFqL9tHS2Y6DsIHpDKLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0p8+d51xB5uguBCTKaJmDDZjtq5ufSbshiy3bjUs7zc7J3fB8PO1oc6ia3pLGaul65oV+wDbmtORaxVdTG6dqO6F2d-uRXcuRX3VIkWXlB3gyBvwTB643a2Z5eTrHIb-X6KDOHFgSLXUYzFDhlHML1HR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

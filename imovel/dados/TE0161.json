@@ -1,0 +1,96 @@
+{
+  "codigo": "TE0161",
+  "origem": "https://www.tessera.imb.br/imovel/terreno-londrina-1-000-m/TE0161-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Terreno",
+  "titulo": "Terreno de 1.000 m² na Vila Guarujá",
+  "tituloSite": "Terreno Comercial e Residencial com Renda Garantida – Região Central de Londrina",
+  "endereco": {
+    "bairro": "Vila Guarujá",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-07-02",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 1250000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 1000,
+    "unidade": "m²",
+    "rotuloArea": "Área do terreno",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Terreno Comercial e Residencial com Renda Garantida Região Central de Londrina",
+    "Excelente oportunidade para investidores que buscam renda imediata e alto potencial de valorização.",
+    "São dois terrenos lado a lado, locados separadamente, proporcionando uma renda mensal de R$ 4.300,00, sem necessidade de investir em construção.",
+    "Destaques do imóvel:",
+    [
+      "Localização privilegiada na região central de Londrina.",
+      "Apenas 50 metros da Av. Duque de Caxias.",
+      "Próximo ao Colégio Maxi e à Faculdade Inesul.",
+      "Área total de 1.000 m².",
+      "Dois contratos de locação:"
+    ],
+    "R$ 2.500,00/mês",
+    "R$ 1.800,00/mês",
+    [
+      "Renda total de R$ 4.300,00 por mês.",
+      "Contratos novos com vigência até 2027.",
+      "Imóvel escriturado e quitado, pronto para transferência.",
+      "Zoneamento ZR2/ZR3, permitindo uso residencial e comercial."
+    ],
+    "Valor: R$ 1.250.000,00"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0x5j85F6VIHldhERY3j53fez7WRx-HJo02K8c3olKzGzJyvXNve6YdkzIzYGUWc6ql9Yt4cNFlEYdRASj7rRI3RGHNUkR2N91jTYJEYWGNI8AYeuQ1P332iBoWhqGFo4w+uU8TXpnWjU6viM2IHTrhHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu11p1pd04k4Mw5VEBaWsuCrf-ouFx9arlx-J9cPp45Tl2PvBdZ-08Nwh4JC2CA6g6oJeePYuPXpdQeR9WyTjD42+M2VPoR+upEeRQKIcWWcLg14tgVJS3nDjTLq8+W839A2mM9jhlyCLQqPFOllRNLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu21q3tRz504unccuXpmfojuX0IC+7YaJsGCh8o-U4ej+0J6iX4La8LECwYPfFk-277FvXf0uLncnY9UmfQXafJiSAlRghB3SomvfEedrQDVs2VBvgU5s1HeHQq+i1AAi1gOhCqrntxGmXfrGHFgAFrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2U9zY02whk1y8cCa5W0nwiN-6jN+Mib-AHJ4c7mkpSB0dvne9f+xK8bypP9HnCIn-51X9MXdnlIdedYRy3aQZakMkZUsxuDml38TaNjc1Zv7xwjrR1uzVu2f92W2HE99C6pAs36li6iHbzZLHNwRbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

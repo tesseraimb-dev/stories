@@ -1,0 +1,156 @@
+{
+  "ambientes": {
+    "01": {
+      "ambiente": "Fachada",
+      "legenda": "Fachada da casa"
+    },
+    "02": {
+      "ambiente": "Fachada",
+      "legenda": "Vista lateral da casa"
+    },
+    "03": {
+      "ambiente": "Fachada",
+      "legenda": "Fachada e garagem coberta"
+    },
+    "04": {
+      "ambiente": "Sala",
+      "legenda": "Sala com porta pivotante"
+    },
+    "05": {
+      "ambiente": "Sala",
+      "legenda": "Sala integrada à cozinha"
+    },
+    "06": {
+      "ambiente": "Sala",
+      "legenda": "Sala integrada à cozinha"
+    },
+    "07": {
+      "ambiente": "Cozinha",
+      "legenda": "Cozinha com ilha em pedra"
+    },
+    "08": {
+      "ambiente": "Sala",
+      "legenda": "Sala de estar"
+    },
+    "09": {
+      "ambiente": "Área gourmet",
+      "legenda": "Churrasqueira e área gourmet"
+    },
+    "10": {
+      "ambiente": "Área externa",
+      "legenda": "Quintal com jardim"
+    },
+    "11": {
+      "ambiente": "Área de serviço",
+      "legenda": "Área de serviço"
+    },
+    "12": {
+      "ambiente": "Área de serviço",
+      "legenda": "Área de serviço com tanque"
+    },
+    "13": {
+      "ambiente": "Área de serviço",
+      "legenda": "Área de serviço com tanque"
+    },
+    "14": {
+      "ambiente": "Suítes",
+      "legenda": "Suíte com piso laminado"
+    },
+    "15": {
+      "ambiente": "Suítes",
+      "legenda": "Suíte com banheiro"
+    },
+    "16": {
+      "ambiente": "Banheiros",
+      "legenda": "Banheiro com cuba dupla"
+    },
+    "17": {
+      "ambiente": "Banheiros",
+      "legenda": "Banheiro da suíte"
+    },
+    "18": {
+      "ambiente": "Suítes",
+      "legenda": "Suíte"
+    },
+    "19": {
+      "ambiente": "Banheiros",
+      "legenda": "Banheiro da suíte"
+    },
+    "20": {
+      "ambiente": "Suítes",
+      "legenda": "Suíte"
+    },
+    "21": {
+      "ambiente": "Banheiros",
+      "legenda": "Banheiro da suíte"
+    },
+    "22": {
+      "ambiente": "Suítes",
+      "legenda": "Suíte"
+    },
+    "23": {
+      "ambiente": "Banheiros",
+      "legenda": "Banheiro"
+    },
+    "24": {
+      "ambiente": "Área comum",
+      "legenda": "Portaria e sede do condomínio"
+    },
+    "25": {
+      "ambiente": "Área comum",
+      "legenda": "Academia"
+    },
+    "26": {
+      "ambiente": "Área comum",
+      "legenda": "Vista aérea do lazer"
+    },
+    "27": {
+      "ambiente": "Área comum",
+      "legenda": "Quadra poliesportiva"
+    },
+    "28": {
+      "ambiente": "Área comum",
+      "legenda": "Área de lazer à noite"
+    },
+    "29": {
+      "ambiente": "Área comum",
+      "legenda": "Piscina vista de cima"
+    },
+    "30": {
+      "ambiente": "Área comum",
+      "legenda": "Espaço gourmet do condomínio"
+    },
+    "31": {
+      "ambiente": "Área comum",
+      "legenda": "Piscina iluminada"
+    },
+    "32": {
+      "ambiente": "Área comum",
+      "legenda": "Piscinas adulto e infantil"
+    },
+    "33": {
+      "ambiente": "Área comum",
+      "legenda": "Piscina"
+    },
+    "34": {
+      "ambiente": "Área comum",
+      "legenda": "Área verde e piscina"
+    },
+    "35": {
+      "ambiente": "Área comum",
+      "legenda": "Caminhos e área verde"
+    },
+    "36": {
+      "ambiente": "Área comum",
+      "legenda": "Quadra esportiva"
+    },
+    "37": {
+      "ambiente": "Área comum",
+      "legenda": "Área verde e quadras"
+    },
+    "38": {
+      "ambiente": "Área comum",
+      "legenda": "Academia"
+    }
+  }
+}

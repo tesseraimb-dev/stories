@@ -1,0 +1,84 @@
+{
+  "codigo": "SI0011",
+  "origem": "https://www.tessera.imb.br/imovel/sitio-sertanopolis-32-alqueires-paulista/SI0011-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Sítio",
+  "titulo": "Sítio de 32 alqueires no Bairro Rural",
+  "tituloSite": "Sítio à venda, 32 alqueires por R$ 6.000.000 - Rural - Sertanópolis/PR",
+  "endereco": {
+    "bairro": "Bairro Rural",
+    "cidade": "Sertanópolis",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2024-11-18",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 6000000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 32,
+    "unidade": "alqueire",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Sítio em Sertanópolis com 32 Alqueires à Venda",
+    "Detalhes do Sítio:",
+    [
+      "32 Alqueires de área total: oferecendo espaço suficiente para diversas atividades agrícolas ou criação de animais",
+      "6,5 alqueires de área de plantio: enquanto o restante se destina a pastagem"
+    ],
+    "Possibilidade de Abertura de Novas Áreas: Com amplo espaço disponível, há a possibilidade de expandir as áreas plantadas",
+    [
+      "Mangueira em Ótimo Estado: Para facilitar as atividades relacionadas à criação de animais"
+    ]
+  ],
+  "avisoDescricao": "Entre em contato conosco para obter informações adicionais, agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS.",
+  "caracteristicas": {
+    "Imóvel": [],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu04529JV3ycmz5YEYbCGoDWt-tmj6N2htUeMwZzxhLae3JrlY+iC0Ysc4IrBNHG0i4FbZ-d8NxhhdtdwV0XsD56gAkBo8gDQhWr3eJkffmBu-iQgrhx7wEq5ZpGXzG5t2jurCciEjxKiZbzXKBljErMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu21uzepE-koysepFa5yusymix6XJ++aAsFW59YLMkInVzMDVQOH36oYhjb7SMXXz9o9jHPM9MR8gTLldRj6zTqOFBUBPpBeho0jJEoJoZTQKxzE8pxhT4XqnU8eI2kwuygqrLNnXuBW3Zf-YPwJyHstHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3pW-u5Q4hIzndsmBIPlogSb84eu6-bEsXjL0p3yn5Xh8v3va+bS9Ksx0rSuKFysg4VqX8wOLGNLduZQGSLxc7ibDUhImyOuiXnSS7R-QnVbgAoOgTxAnkGSZbig0F0KizyaKvDZiiG9ap32IndCNsVHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0Nr2fZuxgUuzuVFWuK1pBW52Lm++cnCjk61-qqH+uP0hcTnDe3-1r8C8rzhF1Cn4qo-a+MVMVhfWOVfG032VN6FZ3QIrGDQm3jkfrl+akZVhFw9txsInEe6UJaX8nQQhH7gLdSCiyqqSqfLLVN3M8xHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

@@ -1,0 +1,246 @@
+{
+  "codigo": "AC0012",
+  "origem": "https://www.tessera.imb.br/imovel/andar-corporativo-londrina-2-000-m/AC0012-TFZA",
+  "finalidade": [
+    "Locação"
+  ],
+  "tipo": "Andar corporativo",
+  "titulo": "Andar corporativo de 2.000 m² no Leonor",
+  "tituloSite": "Andar Corporativo para alugar, 2000 m² por R$ 50.000,00/mês - Leonor - Londrina/PR",
+  "endereco": {
+    "bairro": "Leonor",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-08-26",
+  "fontes": {
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
+  },
+  "valores": {
+    "venda": null,
+    "locacao": 50000,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 2000,
+    "areaTotal": null,
+    "unidade": "m²",
+    "rotuloArea": "Área útil",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 16,
+    "vagas": 0
+  },
+  "descricao": [
+    "Andar Corporativo de Alto Padrão para Locação em Londrina-PR!!",
+    "Se a sua empresa busca máxima eficiência operacional, infraestrutura pronta e localização estratégica em Londrina, este andar corporativo é a solução definitiva. O imóvel oferece fácil acesso às principais vias da cidade e da região metropolitana, ideal para operações de médio e grande porte que exigem agilidade e funcionalidade.",
+    "Com uma estrutura interna impecável e totalmente planejada, o espaço está pronto para receber sua equipe.",
+    "Diferenciais Exclusivos do Imóvel:",
+    [
+      "Estrutura Completa de Salas: Cerca de 35 salas com divisórias",
+      "Climatização Total: Ar-condicionado instalado em todas as salas",
+      "Gerador",
+      "Conforto e Acessibilidade",
+      "Localização Estratégica"
+    ],
+    "Valor da Locação: R$ 50.000,00 / mês",
+    "Traga a sede da sua empresa ou sua nova filial para um espaço que reflete solidez, tecnologia e eficiência."
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Condomínio fechado",
+      "Alarme",
+      "Ar-condicionado",
+      "Interphone",
+      "Sewer",
+      "Water",
+      "Electric energy",
+      "Electric generator",
+      "Escritório",
+      "Floor ceramic tiles"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2o6yfs1vzE7zf1If5akrSOqhZioyMq8ihuv1L6Iorn27cXgQJ-Gw5EI-6vjS3yHgYNhQM0IL1xyYOdlaTPhbZmSE3Z+lASxhE7CUJpJUkhc3lofsidLmn6kfqL9-AAfwCz-Of+GgSnWcfnfCwFCKLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuwJg09Vo1i8HnNsDUKCHvCze7pykyNm6tVzO2LHrpqvL8s70f9nPwpAl-4HwDQ+ylf9IVPAMDBhIbdIqfFn0U76POGVolCOtpUvuXZ4DW0ZW0RovyjlTyXSAf4moxgcz9nqMO8rD9ROcQIL0JRkBMLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxx-3vRr5hJmt9Eaf7a1vA+ggZvN5siclHuWvcP0hY2L1JzuA9bEw9Eg9vbTDXO9gf5FYoQ6EE1FSPBqVxPxYK6nHXwOmjvXlGnxQ+NWe25b2B8fvDRO2APhed3x214zyn2UFPnCjiWdRqDrOQNAPLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0BQ3dh81ww5je8GTLGyhxnW8NSLyfCcjF3N-Jj7kb7VjfjvXt+P6KFjjbP5AHeIlfNhGIBiH1x9WdhTcg37D5a4Gn5-mimApmDQQrAfWHsJ2y5jmUkJnnqjQIa0ymYfwRykEsHkqhmpSf+jIA1DQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu35q4cxs2Rc5tZIQeeWlpA2d+NWL0Mmckkus8rKHtbjf6-2gc8LA7rouwYj5Q1SC4-d8QoI6aURwW9ZhaSzUAJaZOWlR-XyeimrcTIZ0QG5i6ChothB9+V7jGKO81VsS0C3gKt2Ahwu3Upi4AEJfPLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 5",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0hW9Jcy7TshjpscQ5uguXC+3avK4fLAtR24vbLYlpPByd-AYfjO04sc5r7JIFP2kPM7T-J4bB0nf+tNQFm3WZilZVtwvzCxu3j3S5xfX2lt6Cg-nzJ7mQKbU7Xy7XU9+zqXBvWA+xygY4fiM0cCRbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 6",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3U-4e0rvBMnkNYVTYe0n3HY24TI69WXsXaR6bX1hL7Si574XOWAwbsd34HyNXvwua06YoIOME96X9loWUf6YcKEPUEO8xm0-WfWE-5Ye0ls5B4CtQhInWbjaqOBx1EM3iacLfPpjTeBRaPJLWVTNcJHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 7",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1k73stUyyU0oNceTqGB7A2w86Gt2MuioHOR5p3koqLcjMncds3dxqk40YnBLwXwq6J0VOsGOGwkfbFIH0W0BqWYMEZ7vSWtnW-BdqdkTndf+iwftjtV-FCXeL6t63oiwyz5MK-ZphaQFrLKGn1rCrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 8",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2p7gPQ2yAoZjvdAe6aFmTGh5Lq70I3F9kim4siIvuuD28PgbujTyLkiiZXPOVmdv4lAT4UDY2dTbMpqYUzdbbmYN2BIm2KukWXkcLxcHlp05QsCoTdOyQG9BKKDr342xRyCDc2H8yeecrHaJkxzPLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 9",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Leonor, em Londrina/PR. Num raio de 1,5 km há 11 escolas, 7 farmácias e clínicas, 6 mercados e padarias e 8 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.28733,
+      "lng": -51.19776,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Municipal Leonor Maestri de HELD",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.2,
+        "ang": 2.52
+      },
+      {
+        "nome": "Escola Municipal Professora Mari Carrera Bueno",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": -0.51
+      },
+      {
+        "nome": "Colégio Estadual Cívico-Militar Tsuru Oguido",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": -2.66
+      },
+      {
+        "nome": "Pronto Atendimento Leonor",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": 1.91
+      },
+      {
+        "nome": "Unidade Básica de Saúde Doutor Edgard Bezerra Valente",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": -1.1
+      },
+      {
+        "nome": "Unidade Básica de Saúde Municipal Herbert de Souza - Betinho",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": 2.83
+      },
+      {
+        "nome": "Supermercado Santarém",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 2.74
+      },
+      {
+        "nome": "Supermercado Super Golff",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": -1.6
+      },
+      {
+        "nome": "Tonhão Max Supermercados",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.5,
+        "ang": -2.19
+      },
+      {
+        "nome": "Praça Ulisses Xavier da Silva",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": 0
+      },
+      {
+        "nome": "Praça do CÈU",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": 2.76
+      },
+      {
+        "nome": "KINO Restaurante",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.8,
+        "ang": -0.63
+      },
+      {
+        "nome": "Petrofive",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.8,
+        "ang": 1.81
+      },
+      {
+        "nome": "Posto Herrera",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.1,
+        "ang": 1.7
+      },
+      {
+        "nome": "Auto Posto Santiago",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.1,
+        "ang": -0.44
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 1.6,
+        "ang": -1.08
+      }
+    ]
+  }
+}

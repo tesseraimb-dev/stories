@@ -1,0 +1,107 @@
+{
+  "codigo": "FA0089",
+  "origem": "https://www.tessera.imb.br/imovel/fazenda-buriti-de-goias-7-130-hectares/FA0089-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Fazenda",
+  "titulo": "Fazenda de 7.130 m² no Setor Central",
+  "tituloSite": "Fazenda à venda, 7130 hectares por R$ 300.000.000 - Zona Rural - Buriti de Goiás/GO",
+  "endereco": {
+    "bairro": "Setor Central",
+    "cidade": "Buriti de Goiás",
+    "uf": "GO"
+  },
+  "atualizadoEm": "2025-07-20",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 300000000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 7130,
+    "unidade": "m²",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "FAZENDA 7.130,HECTARES.",
+    "Casa sede, 14 casas para colaboradores, dois alojamentos e um escritório",
+    [
+      "1 armazém de 2.500 m2 para produtos",
+      "1 armazém de 750 m2 para produtos",
+      "1 armazém de 400 m2 para produtos",
+      "1 armazém de 280 m2 para produtos",
+      "1 galpão de 675 m2 para máquinas",
+      "1 galpão de 600 m2 para máquinas",
+      "1 galpão de 430 m2 para máquinas",
+      "1 galpão oficina de 210 m2",
+      "1 usina solar de 20.000 kVA",
+      "Pista de pouso de 1.370 m e hangar de 400 m2",
+      "1 confinamento com capacidade de 4.500 bois, 56 currais com cocho de concreto sendo 16 cobertos",
+      "1 reservatório de 500 mil litros de água, para o confinamento."
+    ]
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income",
+      "Water",
+      "Electric energy",
+      "Reforestation",
+      "Grains",
+      "Pasture",
+      "Livestock",
+      "Main house",
+      "Settler house",
+      "Fence",
+      "Internal road",
+      "Shed",
+      "Machinery garage",
+      "Artesian well",
+      "Local reservation",
+      "Aceita pet"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3xI3slR900EuZQlZa6a+Q7W59mZzdnJtAGu6o-7nJ+AzOrZde3C+dkt8vP8K3f8rfd-evh5CW0odu51aRK6RNm9DnpWrATQoxzcfol+EmsI1ht3mhdznX60AqW0+XRswBb5FtjZrB+MSP7bGEVcH8dHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu21X2fBn-EthqZICAJjvlS2G5IfP1tiWqmWcwJ-6+uvi18-dUPDe04cI+4PqL1qPloBYZ9siEUt6OsBkVRm1f6acJlJtvzixihnyaqtefkhthDo9vhdr2WuiVLGn-nQJ2QCGIe7viwuWTbjkMXtOG8VHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3Vk9-cx6BYUvNcGeJyxjhGKgpW+v+WQkXmM3576u5nh2ZLjDP6Ek7gV04-WKW+UuKBSXOB3dmtZQctqZhHvBLqcEk96vzSCnF3kVKV9QWAL5iQ8sUlsm2CzBoi02wFg6jP4Kq-y83aJca-eGgZ5FrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0l278th-y8DrpcWeOflrneGhIDK-96CsmWNpc36hK7a197QGd-xzqonyIOqPXG+vJ9+HO4dCWQje8R-eDbXRKSJHn0OuhWyu1-ic59fRGFz5lBtuS9Oz0nnZ7eXy0AV1D+BNOPeoCeTTf7dXAxHHtxHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

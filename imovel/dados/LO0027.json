@@ -1,0 +1,89 @@
+{
+  "codigo": "LO0027",
+  "origem": "https://www.tessera.imb.br/imovel/loja-londrina-50-m/LO0027-TFZA",
+  "finalidade": [
+    "Locação"
+  ],
+  "tipo": "Loja",
+  "titulo": "Loja de 50 m² na Vila Shimabokuro",
+  "tituloSite": "Loja para alugar, 50 m² por R$ 2.400,00/mês - Vila Shimabokuro - Londrina/PR",
+  "endereco": {
+    "bairro": "Vila Shimabokuro",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2024-05-15",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": null,
+    "locacao": 2400,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 50,
+    "areaTotal": null,
+    "unidade": "m²",
+    "rotuloArea": "Área útil",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 1,
+    "vagas": 2
+  },
+  "descricao": [
+    "Oportunidade Única: Loja/Sala Comercial no Térreo",
+    "Detalhes da Loja/Sala Comercial:",
+    [
+      "Área Útil de 50m²: Esta loja/sala comercial possui uma área útil de 50m²",
+      "Barracão com 1 Banheiro: O imóvel conta com 1 WC equipado",
+      "Piso Frio e Teto de Laje: Com piso frio e teto de laje, esta loja/sala comercial oferece um ambiente agradável e de fácil manutenção",
+      "Vagas de Estacionamento Exclusivas: O imóvel dispõe de 2 vagas de estacionamento exclusivas na frente",
+      "Sem Taxa de Condomínio: Uma vantagem adicional é que esta loja/sala comercial não possui taxa de condomínio"
+    ]
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia. Para mais informações, entre em contato. Entre em contato conosco para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!",
+  "caracteristicas": {
+    "Imóvel": [],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtux197uVnuCoCk9geXoS6mBSF6aGY6oywhxq92pbSp56B6szOGcnXx94b9IvhEWGSq+tYftt7KVJmP9dRfCC7XordBGB0gTCo+B3jTrBCHG9x4ygcshYI53+-UrWdq1EyhnucVcjViH+PQL-+I0F5DrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuwJG6IlkvkwYj8A7d46mpyuH19XP4f6-9R6v6LLbhpHfxO6kQOf6+r8B7Jz6GwGcqZBPQoR9OV9nZ7Z5RUzQWLarA3dPjCKPqkX6VL10c3Ztxzg7ljcL7UmVeZqVpnRr23qkKaLHiACvEbi7XE1cNLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2gi8NZs404siJUpbbm87Hek3drF9dG0gHiz5oyTm-bh1cb7Q9zd148n-q7OAGmyla5cVMEIKWJ7Xep7ZjbneqG-DXZavRiG+BjvTrlpbC9-9ToCnitwxgKTQJqw9UAN8S+iFK2d8HCPToPdMWBFKLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtux9h9JdD6BYXtvgZYI6jkxnYgrSM-tGlvhut5YL4vJzfzvLmbMv56bIZ0YHtJWTyjoh3aIMbaXhOP+xXbzb1Z93FI3tTmCDdpkaUc6UDXGRYjwgCrydgwluFdKiW2nAV2hqBCMzKmjKcarHhEUd3DrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2tZ5-1L5z03s9tEfOSbkXajjtzR0NmrtXqV0p6IgevS4v3Fdsqb1JIdyqnwMAPptvZOTc0ZHWJHQMcgGwO6dpWsGnJSrDqOq0fqbYpne0pv5l44qExJ-VmJBLzw1kQK0j70Lv7nunOvE6XrDHtfNLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 5",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

@@ -1,0 +1,90 @@
+{
+  "codigo": "FA0095",
+  "origem": "https://www.tessera.imb.br/imovel/fazenda-colinas-do-tocantins-13-792-hectares/FA0095-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Fazenda",
+  "titulo": "Fazenda de 13.792 m² no Setor Rodoviario",
+  "tituloSite": "Fazenda à venda, 13792 hectares por R$ 250.000.000 - Colinas do Tocantins/TO",
+  "endereco": {
+    "bairro": "Setor Rodoviario",
+    "cidade": "Colinas do Tocantins",
+    "uf": "TO"
+  },
+  "atualizadoEm": "2025-07-21",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 250000000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 13792,
+    "unidade": "m²",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Fazenda localizada na região de Colinas-TO.",
+    "Área total: 13.792 hectares.",
+    "Área útil: 7.485 hectares.",
+    "Área em pastagem: 3.600 hectares.",
+    "Área em abertura: 3.885 hectares.",
+    "Está a 27 km do asfalto.",
+    "Benfeitorias: casa sede, casas p/funcionários, barracão, mangueira",
+    "Proprietário entrega a fazenda toda aberta.",
+    "Documentação tudo \"OK\"."
+  ],
+  "avisoDescricao": null,
+  "caracteristicas": {
+    "Imóvel": [
+      "Income",
+      "Water",
+      "Electric energy",
+      "Main house",
+      "Settler house",
+      "Fence",
+      "Internal road",
+      "Shed",
+      "Hose",
+      "Machinery garage",
+      "Local reservation"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3tHzNR8wAUPu-s+YYTv4TK+1YCs4YbAkX2yqLLHg4j86eTAV8LO75A2+ILPAFXwqoM9QoQCEE9mXsojSi3detncI0hy+2etokbxCqtaQjRl+Rg+yQd52FGYRaiV1kI93wieC6yIqwy2E4LeOGNQKLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtux1+0c9E4icGj804c+GQ5x6u8qGUztmnjFWh6pmLmO-gj9Lzd-ji7KkTjKPRMWKzt-QgcdoEFEZBW89jfj3QTa6JPX9er2eynQDdUbZpbUxW5x9ss01q+XmScqX02gdqng2ZBv3cuiO7TrC+J1hDQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2dF+9tovAgZqO1HGeainy+u8oq+1-iCkBqU3srHiL-90NPlXYLS7LcPzvPsTGKnr7VAXIIAPR50aOlYTBfMAqiuFWJ7ijSBo3fkCupbUk5qhwEzuhV16wODRZywsm5t+yGkVNf0kAqOE6zJAXltLr1HR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

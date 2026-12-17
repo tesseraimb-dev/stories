@@ -1,0 +1,79 @@
+{
+  "codigo": "SI0012",
+  "origem": "https://www.tessera.imb.br/imovel/sitio-assai-4-alqueires-paulista/SI0012-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Sítio",
+  "titulo": "Sítio de 3,7 alqueires em Assaí",
+  "tituloSite": "Sítio à venda, 3,7 alqueires por R$ 1.200.000 - Zona Rural - Assaí/PR",
+  "endereco": {
+    "bairro": "Zona Rural",
+    "cidade": "Assaí",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2024-01-26",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 1200000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 3.7,
+    "unidade": "alqueire",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Sítio à Venda em Assaí, PR - 3,7 Alqueires 100% Mecanizáveis",
+    "Detalhes do Sítio:",
+    [
+      "Localização Privilegiada em Assaí, PR: A localização estratégica do sítio contribui para sua acessibilidade e valorização",
+      "3,7 Alqueires 100% Mecanizáveis: Com solo propício e uma topografia favorável, todo o terreno de 3,7 alqueires é mecanizável",
+      "Ótima Topografia - Plantação Simplificada: A topografia favorável permite o plantio eficiente em toda a extensão do sítio",
+      "Próximo ao Rio Tibagi"
+    ]
+  ],
+  "avisoDescricao": "Entre em contato conosco para mais informações e agende uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS.",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu01I0-xFxC5usdEBVYSToBvW9J6F1vG4sFum1K3ahLzCiuj6Qt7306A89Y-8AGyvnYlGY-M8A1tZNtQhZD7lGp3eJiR2kTinqgCRYOVNb1p76Do3yR5d9lzkW4et7nMv3yGuVfPcoCjde4HdHGJBErMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu35H9cxv1BBultc9cpC+vRms+a6s7eeXsHmdpJPKoerR+Nj7e83y9d560-D0AFSL475KWu0dHmRZXOx0YwzWQYfcIHoMnxXVj1vHQ+deeWAQ414bthBS2H+OfoSxqGYL5hisNvHDiy7SS6zUXG4HSdtHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0Nt3dxhyRMRj-gTU4esvDOY1L+Sus6Svl+HyMuKr5zV0digUtbf+LsV7qT0MnG8hPY7X-AuAUthdvg-W0DPdtarBl0BkmCMtELpFZYWbWZnx1kIqElC+FK3BqGNrlUO-nn9VPLbhnKXa4DJBmUGHrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

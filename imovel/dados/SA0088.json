@@ -1,0 +1,89 @@
+{
+  "codigo": "SA0088",
+  "origem": "https://www.tessera.imb.br/imovel/sala-londrina-80-m/SA0088-TFZA",
+  "finalidade": [
+    "Locação"
+  ],
+  "tipo": "Sala comercial",
+  "titulo": "Sala comercial de 80 m² no Vivi Xavier",
+  "tituloSite": "Sala de 80 m² Vivi Xavier - Londrina, aluguel por R$ 7.000/mês",
+  "endereco": {
+    "bairro": "Vivi Xavier",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-08-10",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": null,
+    "locacao": 7000,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 80,
+    "unidade": "m²",
+    "rotuloArea": "Área útil",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "SALA COMERCIAL PREMIUM PARA LOCAÇÃO PONTO NOBRE DA AV. SAUL ELKIND",
+    "Se você busca visibilidade, valorização e um espaço que realmente eleve o nível do seu negócio, essa é a oportunidade ideal.",
+    [
+      "80m² muito bem distribuídos",
+      "1 banheiro (com possibilidade de fazer o segundo)",
+      "Cozinha",
+      "Área de serviço",
+      "Energia reforçada 80 amperes",
+      "Porta eletrônica"
+    ],
+    "DIFERENCIAL: Fino acabamento, ambiente moderno e pronto para receber empresas que valorizam imagem e estrutura, além de uma LOCALIZAÇÃO QUE VENDE SOZINHA",
+    "Observação: Não disponível para alguns segmentos (consultar).",
+    "VALOR: R$ 7.000,00"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia. Para mais informações, entre em contato. Entre em contato conosco para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Featured"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1db4d5q20YPuOcWYb+3pBiZg6i33O+SrEmtyYmOhuLmisD8ddr72aMt0az3HF+DmPNoF+YEGUBLXOVXSR7kGp+6ZGV3jCfW-X-xfeZ6GmVRghATkjNcxAS5T4Gy+lcQ2Bn-M-figByOQLDBI1t7RNFHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu15a8I1NxDMVpcw7d66n5zShw5i7v-Wns3SZ0qTOjpfezNn8boLO+Ls7yI3jMF+m7J9cY-UEMFtZVsRody3xBYfYByZamAS1ux-2dLVmHDNb2Vswsk9A7XCBDJ+Fx0M72Xz+De70sC62Rvi3BQFMF8dHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1146ttltxQOlNcXYOKkmiidzpu9zIaI8V+aqZ7ukaKG--TZQffmy607j-PcMkH2qaJpSMciFF5LYvRVYEW3UKTdA15yunyCoADkELVbX254gVgeyTx21FGlX5aB7nws5CSXFMvIrSmLYJqjM0x9RfZHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0Nk6tJq6BovjO42XruM5Czex4uOt-Kdp0u60pjvhOvX7pnyTNralp1n-IHICHeHqZZ-ZswDI0InWLhjZEDaB4qxAyFYozOgp2nndrkDdERcmlwJrC0N1GanZMC0wH0Hyg6HNt6CgCi0R4e2I0RlQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

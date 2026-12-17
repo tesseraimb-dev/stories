@@ -1,0 +1,113 @@
+{
+  "codigo": "FA0019",
+  "origem": "https://www.tessera.imb.br/imovel/fazenda-teresina-7-100-hectares/FA0019-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Fazenda",
+  "titulo": "Fazenda de 7.100 m² em Teresina",
+  "tituloSite": "Fazenda à venda, 7100 hectares por R$ 150.000.000 - Zona Rural - Guadalupe/PI",
+  "endereco": {
+    "bairro": "Zona Rural",
+    "cidade": "Teresina",
+    "uf": "PI"
+  },
+  "atualizadoEm": "2023-09-29",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 150000000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 7100,
+    "unidade": "m²",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "PROPRIEDADE PIAUÍ",
+    "7100 há",
+    "Aproveita 100% da área",
+    "Propriedade toda cercada",
+    "4.000 há com média de 4-5 toneladas",
+    "Abundância em água",
+    "Piquetes no centro",
+    "Armazém para 120mil sacas",
+    "Balança",
+    "Casa sede com alto padrão linda vista + casa para administrador",
+    "Margeada por Rio",
+    "Toda casa com energia elétrica"
+  ],
+  "avisoDescricao": "Entre em contato para mais informações",
+  "caracteristicas": {
+    "Imóvel": [
+      "Piscina",
+      "Electric energy",
+      "Despensa",
+      "Laundry room br",
+      "Caretaker",
+      "Grains",
+      "Pasture",
+      "Livestock",
+      "Main house",
+      "Settler house",
+      "Fence",
+      "Shed",
+      "Hose",
+      "Machinery garage",
+      "Artesian well",
+      "Aceita pet"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0E469hV50sem8ZEUJGEjCCc3aa+4JK-8WjT6L-nlq77jfracpf-5rJk8aD1NHGgiL89GNI6H31+fdtCGRWvVYqhOV9JmDeyoHzhRZZ5XEhSzzF3i09O+QS2fZbw134f-XqlDd+AkCm1EqPNPVwAHrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3o839F-0Uc3mfBFB5WimiuE16Gq9va6r1jN-c-0o7-528ClVtmA6Kpi4ZXJAGWv6KJYRew3E2BhfuRgWxDOWt7QLEpJpx7T+WDiT4t-aktk8Qc0wTdf1H2IfYeq2FVp9hqdCcnagHSMa-2-IkRnKLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3xbyvJZ4BM-qcgCZISzkySm4ouEueW8rEqzpMjno+nWyvjSUvzn1540jaDpPn6JhKcgeNo4bhFAQvF4b0bjVryyHicPuhigj07pCpBiSDde9Rs+lkZ52n+Sd5e++Hc15gOBC+7UgymiUJvMH1sGGvlHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3pd+epryD4VvPoTQqO7sC2A5omy+InGjkuT2p2M4IOCi-3+YOuD2dxmz6+oSVfxuPZIF-8EMBhBWLN7dD3AbrjbMGRYuQvdgBnGY7dUcnF2zQYIqRldyHCOUp6ux1oM3AW4Va-Ykyqjdp7BX2ZzNLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0E4+fNf9DIaw-VDALW8vHCH6b661-a+gUiV842OvrHEy+-CXPb06rJl3bHuSFCH9pNERtAbaHp5S8kgHw2wcqiRJSdcvyOQn3zXQIZXQ2UL1V4uzDZ54VSEQLm1rF4R9QGMEOPzhCSoe67AGXV1QPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 5",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuwI61eMxzC8aiOcUAbmlsxGh-ZTI19CJi0ib57-14ezZhezHWtvp9KAiwJzqP0OSlKxiWIQ3F1FfQvRne0Xwe5WhJnZXnWOCmkDUVL5jbVh0zysKlSwK61qpRoaJ7EECgTn7FM30i3+AEf-FMWt1QPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "legenda": "Foto 6",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

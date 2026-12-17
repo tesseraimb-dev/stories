@@ -1,0 +1,100 @@
+{
+  "codigo": "FA0105",
+  "origem": "https://www.tessera.imb.br/imovel/fazenda-nova-mutum-6-402-hectares/FA0105-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Fazenda",
+  "titulo": "Fazenda de 6.402 m² em Nova Mutum",
+  "tituloSite": "Fazenda à venda, 6402 hectares por R$ 110.000.000 - Zona Rural - Nova Mutum/MS",
+  "endereco": {
+    "bairro": "Zona Rural",
+    "cidade": "Nova Mutum",
+    "uf": "MT"
+  },
+  "atualizadoEm": "2025-10-27",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 110000000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 6402,
+    "unidade": "m²",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "FAZENDA A VENDA EM NOVA MUTUM-MT",
+    "AREA TOTAL DE 6.402,8387 HECTARES",
+    "ÁREA PLANTIO COM 2.546.50 HECTARES",
+    "ÁREA ABERTO 3.341,4 HECTARES",
+    "ÍNDICE PLUVIOMÉTRICO 1.800 A 2200",
+    "ARGILA MÉDIA DE 16%",
+    "COLHENDO MEDIA DE 63 SACAS POR HECTARES",
+    "LOGÍSTICA:",
+    "50 KM DA CIDADE",
+    "15 KM DE ESTRADA DE CHÃO",
+    "BENFEITORIAS:",
+    "ALOJAMENTO",
+    "REFEITÓRIO",
+    "COLÔNIA",
+    "CURRAL",
+    "ESTACIONAMENTO",
+    "OFICINA",
+    "DEP.EMBALAGENS",
+    "DEP .COMBUSTÍVEL",
+    "PISTA DE POUSO COM 1.200MT²",
+    "TALHÕES BEM DIMENSIONADOS QUE GARANTE MELHOR DESEMPENHO OPERACIONAL.",
+    "CONDIÇÕES DE PAGAMENTO A COMBINAR"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Water",
+      "Electric energy",
+      "Grains",
+      "Main house",
+      "Settler house",
+      "Fence",
+      "Internal road",
+      "Shed",
+      "Machinery garage",
+      "Orchard",
+      "Artesian well",
+      "Landing strip",
+      "Local reservation"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2B28-xitjsPmJAWZ+GwnSmB2Zmq5daz8E3L8qHNvJDU18baTOaH5qE81r7vMXeUnb5sWtktAhFWV+hBQhboaIWNPEVVnh+inkbqQIlEaTRo+zwzqS1+1AOBW4aSz2Vt5AG3VfTBgDGDEv3BRAdcRbMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1Ze245Q+zYs1+Y+RLWknzaO5oOj54nEgWWJoLDSuKrs5f-QVvndxJsn1pLhPHmnqI5nRYUlE0dBaONNQUDAQrmrB356mnyJ93zpb4pgaEdo0wg1ygcV-1S7b5Kw0BsX6QGbUdCDuAq8dvvgAWwGUMtHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

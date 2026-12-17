@@ -1,0 +1,72 @@
+{
+  "codigo": "TE0021",
+  "origem": "https://www.tessera.imb.br/imovel/terreno-ibipora-255-m/TE0021-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Terreno",
+  "titulo": "Terreno de 255 m² no Residencial José Bigati",
+  "tituloSite": "Terreno à venda, 255 m² por R$ 180.000,00 - Henrique A Pereira - Ibiporã/PR",
+  "endereco": {
+    "bairro": "Henrique A Pereira",
+    "cidade": "Ibiporã",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2023-09-29",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 180000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 255,
+    "unidade": "m²",
+    "rotuloArea": "Área do terreno",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Excelente terreno disponível na Téssera Negócios Imobiliários",
+    "Possuindo 255 m² o terreno esta localizado no Residencial José Bigati, um bairro tranquilo e calmo para você e sua família, além de possuir vista privilegiada ao futuro lago Tucanos",
+    "Faça já seu investimento !!"
+  ],
+  "avisoDescricao": null,
+  "caracteristicas": {
+    "Imóvel": [
+      "Sewer",
+      "Water"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu15f34xp6RQFkZMZbuCQsAWX7tmI1-SLlB69ppLOmrTlz+KkQtnkxKQQy5X9H2nzqqB4HdwMLRt6X-JKaDLGBNqrY1drvTyptGTmZr58ZS9b-yU8zyZc9n6+XoWJ0Fgv6QCCMO7ThhyofIDnAVh-GrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu15LzPZB1zxiq8kGbKGehTeVhoyL5t24hkqu+6PflJ--2P6jGeXy9J4tlJDyI2OlrqMgSs0GDEBEScp4QBvzGpzbJXwLjSGNnWzzTpRsGWtpxCI-gDNA416yeIaTq2cv-gSrGvTTiSWmcPzcLGBMMedHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": {
+    "nome": "Residencial José Bigati"
+  },
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

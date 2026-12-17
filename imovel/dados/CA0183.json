@@ -1,0 +1,512 @@
+{
+  "codigo": "CA0183",
+  "origem": "https://www.tessera.imb.br/imovel/casa-londrina-3-quartos-186-m/CA0183-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Casa",
+  "titulo": "Casa com 3 suítes no Golden Park 2",
+  "tituloSite": "Casa com 3 dormitórios à venda, 186 m² por R$ 1.350.000,00 - Morumbi - Londrina/PR",
+  "endereco": {
+    "bairro": "Morumbi",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-11-27",
+  "fontes": {
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
+  },
+  "fotosComMarca": true,
+  "valores": {
+    "venda": 1350000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 186,
+    "areaTotal": 320,
+    "rotuloArea": "Área construída",
+    "rotuloAreaTotal": "Área do terreno",
+    "quartos": 3,
+    "suites": 3,
+    "banheiros": 4,
+    "vagas": 2,
+    "frente": 16.5
+  },
+  "descricao": [
+    "Excelente casa em condomínio fechado!! - Golden Park 2 - LONDRINA/PR",
+    [
+      "320 m2 Área total",
+      "186 m2 Área útil",
+      "3 Suítes",
+      "Sala",
+      "Cozinha com área gourmet",
+      "Area de serviço",
+      "BWC Social",
+      "Dispensa",
+      "Garagem coberta para 2 carros",
+      "16,5 metros de frente"
+    ],
+    "Condomínio com infraestrutura completa!! Oferecendo mais segurança e comodidade aos moradores."
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Churrasqueira",
+      "Piscina",
+      "Escritório",
+      "Porcelanato",
+      "Piso laminado",
+      "Aceita pet"
+    ],
+    "Condomínio": [
+      "Quadra poliesportiva"
+    ]
+  },
+  "fotos": [
+    {
+      "src": "fotos/CA0183/01.jpg",
+      "legenda": "Fachada da casa",
+      "ambiente": "Fachada"
+    },
+    {
+      "src": "fotos/CA0183/02.jpg",
+      "legenda": "Vista lateral da casa",
+      "ambiente": "Fachada"
+    },
+    {
+      "src": "fotos/CA0183/03.jpg",
+      "legenda": "Fachada e garagem coberta",
+      "ambiente": "Fachada"
+    },
+    {
+      "src": "fotos/CA0183/04.jpg",
+      "legenda": "Sala com porta pivotante",
+      "ambiente": "Sala"
+    },
+    {
+      "src": "fotos/CA0183/05.jpg",
+      "legenda": "Sala integrada à cozinha",
+      "ambiente": "Sala"
+    },
+    {
+      "src": "fotos/CA0183/06.jpg",
+      "legenda": "Sala integrada à cozinha",
+      "ambiente": "Sala"
+    },
+    {
+      "src": "fotos/CA0183/07.jpg",
+      "legenda": "Cozinha com ilha em pedra",
+      "ambiente": "Cozinha"
+    },
+    {
+      "src": "fotos/CA0183/08.jpg",
+      "legenda": "Sala de estar",
+      "ambiente": "Sala"
+    },
+    {
+      "src": "fotos/CA0183/09.jpg",
+      "legenda": "Churrasqueira e área gourmet",
+      "ambiente": "Área gourmet"
+    },
+    {
+      "src": "fotos/CA0183/10.jpg",
+      "legenda": "Quintal com jardim",
+      "ambiente": "Área externa"
+    },
+    {
+      "src": "fotos/CA0183/11.jpg",
+      "legenda": "Área de serviço",
+      "ambiente": "Área de serviço"
+    },
+    {
+      "src": "fotos/CA0183/12.jpg",
+      "legenda": "Área de serviço com tanque",
+      "ambiente": "Área de serviço"
+    },
+    {
+      "src": "fotos/CA0183/13.jpg",
+      "legenda": "Área de serviço com tanque",
+      "ambiente": "Área de serviço"
+    },
+    {
+      "src": "fotos/CA0183/14.jpg",
+      "legenda": "Suíte com piso laminado",
+      "ambiente": "Suítes"
+    },
+    {
+      "src": "fotos/CA0183/15.jpg",
+      "legenda": "Suíte com banheiro",
+      "ambiente": "Suítes"
+    },
+    {
+      "src": "fotos/CA0183/16.jpg",
+      "legenda": "Banheiro com cuba dupla",
+      "ambiente": "Banheiros"
+    },
+    {
+      "src": "fotos/CA0183/17.jpg",
+      "legenda": "Banheiro da suíte",
+      "ambiente": "Banheiros"
+    },
+    {
+      "src": "fotos/CA0183/18.jpg",
+      "legenda": "Suíte",
+      "ambiente": "Suítes"
+    },
+    {
+      "src": "fotos/CA0183/19.jpg",
+      "legenda": "Banheiro da suíte",
+      "ambiente": "Banheiros"
+    },
+    {
+      "src": "fotos/CA0183/20.jpg",
+      "legenda": "Suíte",
+      "ambiente": "Suítes"
+    },
+    {
+      "src": "fotos/CA0183/21.jpg",
+      "legenda": "Banheiro da suíte",
+      "ambiente": "Banheiros"
+    },
+    {
+      "src": "fotos/CA0183/22.jpg",
+      "legenda": "Suíte",
+      "ambiente": "Suítes"
+    },
+    {
+      "src": "fotos/CA0183/23.jpg",
+      "legenda": "Banheiro",
+      "ambiente": "Banheiros"
+    },
+    {
+      "src": "fotos/CA0183/24.jpg",
+      "legenda": "Portaria e sede do condomínio",
+      "ambiente": "Área comum"
+    },
+    {
+      "src": "fotos/CA0183/25.jpg",
+      "legenda": "Academia",
+      "ambiente": "Área comum"
+    },
+    {
+      "src": "fotos/CA0183/26.jpg",
+      "legenda": "Vista aérea do lazer",
+      "ambiente": "Área comum"
+    },
+    {
+      "src": "fotos/CA0183/27.jpg",
+      "legenda": "Quadra poliesportiva",
+      "ambiente": "Área comum"
+    },
+    {
+      "src": "fotos/CA0183/28.jpg",
+      "legenda": "Área de lazer à noite",
+      "ambiente": "Área comum"
+    },
+    {
+      "src": "fotos/CA0183/29.jpg",
+      "legenda": "Piscina vista de cima",
+      "ambiente": "Área comum"
+    },
+    {
+      "src": "fotos/CA0183/30.jpg",
+      "legenda": "Espaço gourmet do condomínio",
+      "ambiente": "Área comum"
+    },
+    {
+      "src": "fotos/CA0183/31.jpg",
+      "legenda": "Piscina iluminada",
+      "ambiente": "Área comum"
+    },
+    {
+      "src": "fotos/CA0183/32.jpg",
+      "legenda": "Piscinas adulto e infantil",
+      "ambiente": "Área comum"
+    },
+    {
+      "src": "fotos/CA0183/33.jpg",
+      "legenda": "Piscina",
+      "ambiente": "Área comum"
+    },
+    {
+      "src": "fotos/CA0183/34.jpg",
+      "legenda": "Área verde e piscina",
+      "ambiente": "Área comum"
+    },
+    {
+      "src": "fotos/CA0183/35.jpg",
+      "legenda": "Caminhos e área verde",
+      "ambiente": "Área comum"
+    },
+    {
+      "src": "fotos/CA0183/36.jpg",
+      "legenda": "Quadra esportiva",
+      "ambiente": "Área comum"
+    },
+    {
+      "src": "fotos/CA0183/37.jpg",
+      "legenda": "Área verde e quadras",
+      "ambiente": "Área comum"
+    },
+    {
+      "src": "fotos/CA0183/38.jpg",
+      "legenda": "Academia",
+      "ambiente": "Área comum"
+    }
+  ],
+  "condominio": {
+    "nome": "Golden Park 2"
+  },
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "regiao": {
+    "sobre": "Morumbi, em Londrina/PR. Num raio de 1,5 km há 9 escolas, 6 farmácias e clínicas, 5 mercados e padarias e 11 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.30894,
+      "lng": -51.11928,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Universidade Tecnológica Federal do Paraná",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": -0.34
+      },
+      {
+        "nome": "Escola Estadual Cívico-Militar Professor João Rodrigues da Silva",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": 2.11
+      },
+      {
+        "nome": "Escola Municipal Maria  Shirley Barnabé Lyra",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": 0.8
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": 1.77
+      },
+      {
+        "nome": "Vale Verde",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": 1.67
+      },
+      {
+        "nome": "Associados",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": 1.23
+      },
+      {
+        "nome": "Tonhão Maxi Supermercados",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.8,
+        "ang": 1.23
+      },
+      {
+        "nome": "Maxxi Pão",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.8,
+        "ang": 1.13
+      },
+      {
+        "nome": "Super Golff",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.2,
+        "ang": 1.62
+      },
+      {
+        "nome": "Academia Power Fit",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.5,
+        "ang": 1.26
+      },
+      {
+        "nome": "Baroni Pizzaria",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.7,
+        "ang": 1.1
+      },
+      {
+        "nome": "Praça Adão Valadão de Freitas",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.9,
+        "ang": 2.6
+      },
+      {
+        "nome": "Posto Cid",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.3,
+        "ang": 2.93
+      },
+      {
+        "nome": "Ipiranga",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.9,
+        "ang": -1.99
+      },
+      {
+        "nome": "Sicoob",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 2,
+        "ang": 2.03
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.2,
+        "ang": 0.49
+      }
+    ]
+  },
+  "planta": {
+    "ilustrativa": true,
+    "gerada": true,
+    "peDireito": 2.8,
+    "comodos": [
+      {
+        "nome": "Garagem (2 vagas)",
+        "tipo": "externo",
+        "x": 0,
+        "y": 0,
+        "w": 8.9,
+        "h": 2.9
+      },
+      {
+        "nome": "Estar e jantar",
+        "tipo": "social",
+        "x": 0,
+        "y": 2.9,
+        "w": 8.9,
+        "h": 5.1
+      },
+      {
+        "nome": "Cozinha e gourmet",
+        "tipo": "servico",
+        "x": 0,
+        "y": 8,
+        "w": 8.9,
+        "h": 3.3
+      },
+      {
+        "nome": "Área de serviço",
+        "tipo": "servico",
+        "x": 0,
+        "y": 11.3,
+        "w": 2.2,
+        "h": 3
+      },
+      {
+        "nome": "Despensa",
+        "tipo": "servico",
+        "x": 2.2,
+        "y": 11.3,
+        "w": 1.3,
+        "h": 3
+      },
+      {
+        "nome": "Banho social",
+        "tipo": "banho",
+        "x": 3.6,
+        "y": 11.3,
+        "w": 1.8,
+        "h": 3
+      },
+      {
+        "nome": "Escritório",
+        "tipo": "intimo",
+        "x": 5.4,
+        "y": 11.3,
+        "w": 3.6,
+        "h": 3
+      },
+      {
+        "nome": "Circulação",
+        "tipo": "circulacao",
+        "x": 8.9,
+        "y": 2.9,
+        "w": 0.9,
+        "h": 11.3
+      },
+      {
+        "nome": "Suíte master",
+        "tipo": "intimo",
+        "x": 9.8,
+        "y": 2.9,
+        "w": 4.7,
+        "h": 4.6
+      },
+      {
+        "nome": "Banho master",
+        "tipo": "banho",
+        "x": 14.5,
+        "y": 2.9,
+        "w": 1.6,
+        "h": 4.6
+      },
+      {
+        "nome": "Suíte 2",
+        "tipo": "intimo",
+        "x": 9.8,
+        "y": 7.5,
+        "w": 4.7,
+        "h": 3.4
+      },
+      {
+        "nome": "Banho 2",
+        "tipo": "banho",
+        "x": 14.6,
+        "y": 7.5,
+        "w": 1.6,
+        "h": 3.4
+      },
+      {
+        "nome": "Suíte 3",
+        "tipo": "intimo",
+        "x": 9.8,
+        "y": 10.9,
+        "w": 4.7,
+        "h": 3.4
+      },
+      {
+        "nome": "Banho 3",
+        "tipo": "banho",
+        "x": 14.6,
+        "y": 10.9,
+        "w": 1.6,
+        "h": 3.4
+      }
+    ]
+  },
+  "importacaoCompleta": true
+}

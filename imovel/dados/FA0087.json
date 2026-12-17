@@ -1,0 +1,85 @@
+{
+  "codigo": "FA0087",
+  "origem": "https://www.tessera.imb.br/imovel/fazenda-agua-boa-17-000-hectares/FA0087-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Fazenda",
+  "titulo": "Fazenda de 17.000 m² no Bairro Rural",
+  "tituloSite": "Fazenda à venda, 17000 Hectares por R$ 550.000.000 - Rural - Água Boa/MT",
+  "endereco": {
+    "bairro": "Bairro Rural",
+    "cidade": "Água Boa",
+    "uf": "MT"
+  },
+  "atualizadoEm": "2025-07-20",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 550000000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 17000,
+    "unidade": "m²",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Fazenda disponível a venda em Agua Boa/MT",
+    "Área total: 17 mil hectares",
+    "Área plantada: 7.800 hectares",
+    "Área de pasto: 1.600 hectares",
+    "55 km de chão",
+    "Benfeitorias: casa sede, Colônia de funcionários, Barracão",
+    "Silo 500.000 sacas",
+    "Terra roxa",
+    "Topografia: levemente ondulada"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income",
+      "Water",
+      "Electric energy",
+      "Grains",
+      "Pasture",
+      "Livestock",
+      "Main house",
+      "Settler house",
+      "Shed",
+      "Hose",
+      "Aceita pet"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxpQ0NVAxjgYieUiBuS94gzXgomF7f2D8xiJ6bnxhpXL6vjkA+D1k4U--qXvGVKWmrF1QoI5NR1VR8ZQfzXLDrWnAX1QszrSgEnAcb1-WEZf-RozsjhdyAKhVJio5l0p8iyHTtjYlS+1QYCjCHh7FrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxZi0tsxuBg1jMkleJO4oAOY2oS92PeivUS5p431gajfyN7DBt3H2IAH77fqQ3iMi5RrF9YVFF16PdU-SwXWY9yfDHJbqT7RmGTHf7pWR3UE9V0Xngt75WKyDbqAwE8w3Bj4Ee35ihCJFq7EGUd1OLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

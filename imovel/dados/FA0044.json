@@ -1,0 +1,73 @@
+{
+  "codigo": "FA0044",
+  "origem": "https://www.tessera.imb.br/imovel/fazenda-comodoro-5-034-hectares/FA0044-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Fazenda",
+  "titulo": "Fazenda de 5.034 m² em Comodoro",
+  "tituloSite": "Fazenda de 5.034 hectares Zona Rural - Comodoro, à venda por R$ 50.000.000",
+  "endereco": {
+    "bairro": "Zona Rural",
+    "cidade": "Comodoro",
+    "uf": "MT"
+  },
+  "atualizadoEm": "2024-09-30",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 50000000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 5034,
+    "unidade": "m²",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "FAZENDA EM COMODORO/MT",
+    "ÁREA TOTAL: 5.034,00ha",
+    "Possibilidade para abrir Aprox. 1.200ha",
+    "Área não está aberta, possuindo parte em serrado e parte em mata.",
+    "Aprovado projeto para crédito carbono.",
+    "Fazenda beira da estrada fica a 25km do município de Vilhena/RO e 95km do município de Comodoro/MT",
+    "Valor: 80scs/ha",
+    "Valor total em scs: 402.720",
+    "Valor total em reais: A DEPENDER DO VALOR DA SACA NO DIA"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Sewer",
+      "Water",
+      "Electric energy",
+      "Grains"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0xf1N5jtkYs18k3WKP7mjCO1Ya71-OnilqE2tb74+rg8MWlA5vsy6UY14msLH2w7aE5bJk4NU5ZUOJ0YQbnBrmdEWlmkhOWoHzpbpxbfXJe2SENzEhumGLnfr2ezwQrw36iVa3zqRLWbYTXIF5SDrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

@@ -1,0 +1,201 @@
+{
+  "codigo": "BA0131",
+  "origem": "https://www.tessera.imb.br/imovel/barracao-londrina-150-m/BA0131-TFZA",
+  "finalidade": [
+    "Locação"
+  ],
+  "tipo": "Barracão",
+  "titulo": "Barracão de 150 m² no Centro de Londrina",
+  "tituloSite": "Barracão para alugar, 150 m² por R$ 9.000,00/mês - Centro - Londrina/PR",
+  "endereco": {
+    "bairro": "Centro",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-05-21",
+  "fontes": {
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
+  },
+  "valores": {
+    "venda": null,
+    "locacao": 9000,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 150,
+    "unidade": "m²",
+    "rotuloArea": "Área útil",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 2,
+    "vagas": 3
+  },
+  "descricao": [
+    "Oportunidade Comercial: Barracão Novo em Fase Final de Acabamento na Av. Leste-Oeste!",
+    "Se você busca máxima visibilidade, estrutura moderna e localização estratégica para o seu negócio, este é o endereço certo. Este excelente barracão comercial está recebendo os últimos retoques e ficará pronto para uso nos próximos dias! Com um design industrial moderno e acabamento impecável, o espaço foi projetado para oferecer versatilidade e eficiência para diferentes tipos de atividades (comércio, distribuidoras, escritórios, prestadores de serviço ou logística).",
+    "Características do Imóvel:",
+    "Área Total: 150 m² muito bem aproveitados.",
+    "Pé-Direito Alto: Excelente volume interno, garantindo ótima ventilação, iluminação natural e imponência.",
+    "Opção de Mezanino: Estrutura superior pronta para a instalação de mezanino, ideal para quem precisa de uma área administrativa/escritório separada do estoque ou salão principal.",
+    "Piso de Alta Resistência: Acabamento em concreto polido, ideal para suporte de cargas e fácil manutenção.",
+    "Recuo frontal para estacionamento/manobra e portão eletrônico de enrolar de grande porte.",
+    "Localização Imbatível: Avenida Leste-Oeste (Espinha Dorsal de Londrina).",
+    "Estabelecer sua empresa na Av. Leste-Oeste significa estar na vitrine da cidade, em um dos eixos comerciais e logísticos de maior movimento e valorização.",
+    "Principais pontos fortes da região:",
+    "Fluxo Intenso e Constante: Altíssima passagem diária de pedestres e veículos, garantindo divulgação orgânica e visualização constante da sua fachada.",
+    "Fácil Conectividade: Acesso imediato à Região Central, Região Leste e interligação rápida com a BR-369 e PR-445, facilitando a logística de entregas e o acesso de clientes.",
+    "Próximo a Tudo: Região cercada por uma forte infraestrutura que inclui o Terminal Rodoviário de Londrina, grandes redes de supermercados (como o Muffato), agências bancárias, postos de combustível, farmácias e o Shopping Boulevard.",
+    "Garanta a Reserva do seu Novo Espaço Comercial!",
+    "Não perca a chance de posicionar sua empresa em uma das avenidas mais movimentadas e desejadas de Londrina, em um imóvel 0km!"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Sewer",
+      "Water",
+      "Electric energy"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu25b+9hu9hc6ivICfbSdlyaW572tzoi59H+TyL3Gou7L2eL7esfM9KYez+vSLE6OsosgHOMbC354N8dlHTH1VNyQNn5bv2OCuW7iEYNaWktvwCNvghttyHiQRoDzq2415CKbLtXZ8QqKZoXADGZQEuFHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Centro, em Londrina/PR. Num raio de 1,5 km há 16 escolas, 22 farmácias e clínicas, 17 mercados e padarias e 27 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.31387,
+      "lng": -51.16208,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Sesc Londrina",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": -1.97
+      },
+      {
+        "nome": "Senac",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": 1.32
+      },
+      {
+        "nome": "UNIFIL - Centro Universitário Filadélfia",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": 2.61
+      },
+      {
+        "nome": "Panvel",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": 2.41
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": 3.1
+      },
+      {
+        "nome": "Vale Verde",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": -1.9
+      },
+      {
+        "nome": "Pão Puro",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 2.4
+      },
+      {
+        "nome": "Empório Santo Pão",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 1.01
+      },
+      {
+        "nome": "Pátio San Miguel",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.5,
+        "ang": 2.45
+      },
+      {
+        "nome": "Body by Brazil",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": 1.9
+      },
+      {
+        "nome": "Bar",
+        "categoria": "Café",
+        "tipo": "lazer",
+        "km": 0.2,
+        "ang": -2.85
+      },
+      {
+        "nome": "Charcoal Steakhouse",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 3
+      },
+      {
+        "nome": "Shell",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.1,
+        "ang": -0.76
+      },
+      {
+        "nome": "China Construction Bank",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": 3.01
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": -1.89
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.5,
+        "ang": -0.42
+      }
+    ]
+  }
+}

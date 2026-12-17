@@ -1,0 +1,193 @@
+{
+  "codigo": "BA0102",
+  "origem": "https://www.tessera.imb.br/imovel/barracao-londrina-750-m/BA0102-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Barracão",
+  "titulo": "Barracão de 750 m² no Parque Industrial Buena Vista",
+  "tituloSite": "Imóvel Comercial – Av. Rio Branco",
+  "endereco": {
+    "bairro": "Parque Industrial Buena Vista",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-01-13",
+  "fontes": {
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
+  },
+  "valores": {
+    "venda": 6800000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 750,
+    "areaTotal": 975,
+    "unidade": "m²",
+    "rotuloArea": "Área útil",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Imóvel comercial localizado na Av. Rio Branco, ponto estratégico e de grande visibilidade.",
+    "Terreno: 975 m²",
+    "Área construída: 750 m²",
+    "Imóvel locado por R$ 25.000,00/mês",
+    "Inquilino antigo, idôneo e consolidado",
+    "Mais de R$ 2.500.000,00 investidos pelo inquilino no barracão",
+    "Venda: R$ 6.800.000,00"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Sewer",
+      "Water",
+      "Electric energy"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxhM--N+4RUdtc5cRo+ToHWn3pWP5Iu+gl2w+6LXmY3-0--uAuSDyZoZyuvwD2eOr7NKacwbD2QlVsxXbj7AdqykYyNuvWm9-GfmTpdUfHREhC5qqlJbn1qnRKmL015o7CP6CvHX8RDRTKbbUE0HGrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Parque Industrial Buena Vista, em Londrina/PR. Num raio de 1,5 km há 11 escolas, 20 farmácias e clínicas, 20 mercados e padarias e 29 opções de lazer e alimentação. Distâncias medidas a partir do centro de Londrina.",
+    "centro": {
+      "lat": -23.31129,
+      "lng": -51.1595,
+      "base": "cidade"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Cívico-Militar Hugo Simas",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": 2.84
+      },
+      {
+        "nome": "CINATEC Centro Iintegrado de  Aperfeiçoamento Técnico",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": -1.59
+      },
+      {
+        "nome": "Sesc Londrina",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": -2.49
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": 1.16
+      },
+      {
+        "nome": "Nissei",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": 1.2
+      },
+      {
+        "nome": "Pronto Atendimento Infantil - PAI",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": -0.72
+      },
+      {
+        "nome": "Shopping Royal Plaza",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 0.08
+      },
+      {
+        "nome": "Tower Shopping",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 0.4
+      },
+      {
+        "nome": "Camelódromo de Londrina",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.4,
+        "ang": -0.38
+      },
+      {
+        "nome": "Praça Marechal Floriano Peixoto",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": 2.13
+      },
+      {
+        "nome": "Praça 1º de Maio",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.2,
+        "ang": 0.84
+      },
+      {
+        "nome": "Praça Sete de Setembro",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 2.33
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.1,
+        "ang": 0.58
+      },
+      {
+        "nome": "Bradesco",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.2,
+        "ang": 0.2
+      },
+      {
+        "nome": "Sicoob",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.2,
+        "ang": 0.3
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.3,
+        "ang": -1.99
+      }
+    ]
+  }
+}

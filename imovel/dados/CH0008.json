@@ -1,0 +1,73 @@
+{
+  "codigo": "CH0008",
+  "origem": "https://www.tessera.imb.br/imovel/chacara-londrina-24-200-m/CH0008-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Chácara",
+  "titulo": "Chácara de 24.200 m² no Indusville",
+  "tituloSite": "Chácara à venda, 24200 m² por R$ 1.200.000,00 - Indusville - Londrina/PR",
+  "endereco": {
+    "bairro": "Indusville",
+    "cidade": "Londrina",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2024-01-24",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 1200000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 24200,
+    "unidade": "m²",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Excelente oportunidade de Chacara a venda!!!!",
+    "Localizado na região da Indusville, esta chácara dispõe de 1 alqueire paulista em sua área total, 35x690.",
+    "Aproximadamente a 600 metros da Av. Saul Elkind (Est. da Três Figueira) permitindo o fácil acesso para região de Londrina, sentido Warta e Ceasa, e também para a cidade de Ibiporã.",
+    "Agente já uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!"
+  ],
+  "avisoDescricao": null,
+  "caracteristicas": {
+    "Imóvel": [],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3pZyMNF7C1hoNsAdqWOhDSjwo6JzOWf-FTI85bIrZ-i0v-vccKO648AjZnCLkO+mbZVY9c1Ix9HftdXcjzgfZ2mYSBQpHyyg3roa50fQ0lW8F0Zl1J7ykudbJGi7g9vi3+uW8vcs3+NY-H4EXgMHrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2A4yPJC6xoz1+kfRqeJsw3XgJnI0My2-HSG+LmOk+nJj+b7U8PY564EyqjtQmXyiYd6RZl6HBxjZfRffBXMaNmdGFZDqh+ou0PveOEbXkxLwigCgQ1233irfKGvpwY--QKlDvzagSLXYbroDHZeGuJHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3ll2fdJ6zEvn8kfUZSZvTWi6bzLtt6TnUCO28-Rh+LjhfnteOLm+YsZ-aryEXidlqhHdME2N1FwOrQhGz-0e4WbJHwNpyGc+nTHeKdZQVUK9Qs9oDxxygbhA6rx13AL8nisUPPEsCmOaaLWIF0ZRetHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

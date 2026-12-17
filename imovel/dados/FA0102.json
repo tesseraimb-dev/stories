@@ -1,0 +1,79 @@
+{
+  "codigo": "FA0102",
+  "origem": "https://www.tessera.imb.br/imovel/fazenda-bom-jesus-1-180-hectares/FA0102-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Fazenda",
+  "titulo": "Fazenda de 1.180 m² em Bom Jesus",
+  "tituloSite": "Fazenda à venda, 1180 hectares por R$ 160.000.000 - Zona Rural - Bom Jesus/PI",
+  "endereco": {
+    "bairro": "Zona Rural",
+    "cidade": "Bom Jesus",
+    "uf": "PI"
+  },
+  "atualizadoEm": "2025-07-22",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 160000000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 1180,
+    "unidade": "m²",
+    "rotuloArea": "Área total",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Fazenda a venda em Bom Jesus/PI",
+    "Área total: 1180 hectares",
+    "Área agricultável; 800 hectares (Aberto a mais de 20 anos)",
+    "Altitude: 800 metros",
+    "Possibilidade de abertura de mais 100 hectares",
+    "Benfeitorias: 2 barracão armazenamento de 30 mil sacas de produto, 2 casas.",
+    "Condição: entrada e + 8 pagamentos anuais",
+    "Distâncias: 10 km do asfalto e 25 km da Bunge"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income",
+      "Water",
+      "Electric energy",
+      "Grains",
+      "Pasture",
+      "Main house",
+      "Settler house",
+      "Internal road",
+      "Shed",
+      "Machinery garage",
+      "Local reservation"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2pcy+0zwTg7mOsFUOednyy7w7qm3cyLm0KZ1crbiIuFxfnieNr-z7dk75TYPFGLrYlBXOQqNhFIbO5FXzbSaJyaPilmpGKTtmHhUIdieXgQ9Dk7gkt+5wroRqiS6wUr3hv+UtrohRaWdKzMGm1xCrMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}

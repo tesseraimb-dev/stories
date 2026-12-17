@@ -1,0 +1,79 @@
+{
+  "codigo": "TE0100",
+  "origem": "https://www.tessera.imb.br/imovel/terreno-rondon-968-m/TE0100-TFZA",
+  "finalidade": [
+    "Venda"
+  ],
+  "tipo": "Terreno",
+  "titulo": "Terreno de 968 m² no Jardim Progesso I",
+  "tituloSite": "Propriedade Rural à Venda – 40 Alqueires em Rondon/PR",
+  "endereco": {
+    "bairro": "Jardim Progesso I",
+    "cidade": "Rondon",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2025-12-05",
+  "fontes": {
+    "imovel": "Site Téssera"
+  },
+  "valores": {
+    "venda": 6000000,
+    "locacao": null,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 968,
+    "unidade": "m²",
+    "rotuloArea": "Área do terreno",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 0,
+    "suites": 0,
+    "banheiros": 0,
+    "vagas": 0
+  },
+  "descricao": [
+    "Propriedade Rural à Venda 40 Alqueires em Rondon/PR",
+    "Excelente oportunidade para investimento agrícola!",
+    "Propriedade com 40 alqueires, localizada no município de Rondon PR, totalmente cultivada em mandioca, ideal para produtores e investidores do setor.",
+    "Destaques do imóvel:",
+    "Área total: 40 alqueires",
+    "100% cultivada em mandioca",
+    "Região agrícola de alta produtividade",
+    "Fácil acesso e excelente topografia",
+    "Condições de pagamento:",
+    "R$ 150.000 por alqueire",
+    "50% de entrada",
+    "Saldo restante em até 6 anos",
+    "Uma oportunidade rara para quem busca terra produtiva e com ótima rentabilidade."
+  ],
+  "avisoDescricao": "Entre em contato para mais informações e visitas! Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Income"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1dGgdJzwgo5ufILeY+u7TXf9dmK-cWfrnXOqI-MiKPr8OzYQ9zPxKs58vPZIFWbma8-ZPI6AncoScUjZ0KzQMLfZ0RtshSvj1fOTKlPHXtS5Fkjsx1I1XHmW7Wu2WEayy6iGfLqpgfQYJ27KwR1PLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2Bh8etsvhEFy8kVVe6X5XSh+tuj1s2kt02X6o7SprnY3-6nRMnyypgy16v2FQCoqp5EeOw6FkZGVt5Waxq7epXdOE99jBOd-mznf6AZXjsK5wdtkidWnQuWTMeoyVQ6xwaqAcHHphTSd4DXPQVkKLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "fotosRemotas": true
+}
