@@ -44,16 +44,16 @@
     "praca": "média PR (21 praças)"
   },
   "soja__estado": {
-    "valor": 140.21428571428572,
+    "valor": 139.42857142857142,
     "variacaoPct": -0.6071428571428573,
     "data": "2026-12-18",
     "media": true,
     "uf": "PR",
     "n": 14,
-    "min": 137,
+    "min": 136,
     "max": 166,
     "valores": [
-      137,
+      136,
       140,
       150,
       166
