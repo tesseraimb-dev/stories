@@ -58,16 +58,16 @@
   "diesel-s10": {
     "nome": "Óleo Diesel S10",
     "unidade": "R$/L",
-    "valor": 7.45,
-    "variacaoPct": -0.53,
+    "valor": 7.57,
+    "variacaoPct": 1.61,
     "data": "2026-12-17",
     "fonte": "Fito App"
   },
   "diesel-s500": {
     "nome": "Óleo Diesel S500",
     "unidade": "R$/L",
-    "valor": 6.9,
-    "variacaoPct": 0.15,
+    "valor": 6.86,
+    "variacaoPct": -0.58,
     "data": "2026-12-17",
     "fonte": "Fito App"
   }
