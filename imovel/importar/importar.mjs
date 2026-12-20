@@ -176,8 +176,9 @@ async function baixar(url) {
     try {
       const r = await fetch(url, { headers: { 'user-agent': UA } });
       if (r.ok) return r;
-      if (r.status === 404) throw new Error(`404 em ${url}`);
-    } catch (e) { if (t === 3 || /404/.test(e.message)) throw e; }
+      if (r.status === 404 || r.status === 410) throw Object.assign(new Error(`${r.status} em ${url}`), { saiu: true });
+      if (t === 3) throw new Error(`HTTP ${r.status} em ${url}`);
+    } catch (e) { if (t === 3 || e.saiu) throw e; }
     await new Promise(r => setTimeout(r, 1500 * t));
   }
 }
@@ -203,7 +204,7 @@ async function marcaDagua(buf, codigo) {
 export async function lerAnuncio(codigo) {
   const r = await baixar(`${SITE}/imovel/${encodeURIComponent(codigo)}`);
   const o = extrairObjeto(await r.text(), codigo);
-  if (!o) throw new Error(`Imóvel ${codigo} não encontrado no site (${r.url})`);
+  if (!o) throw Object.assign(new Error(`Imóvel ${codigo} não encontrado no site (${r.url})`), { saiu: true });
   return { o, urlFinal: r.url };
 }
 

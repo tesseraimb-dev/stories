@@ -13,9 +13,14 @@ do site funciona na página**, sem passo manual. Também pode ser rodada à mão
 
 - As fotos são exibidas direto do site da Téssera (já têm o emblema no centro; a página
   acrescenta o código no canto).
+- A lista de códigos vem do **sitemap do site** (`/sitemap.xml`, que traz todos os anúncios,
+  inclusive lançamentos e os que as páginas de listagem não mostram), somada às listagens de
+  venda, locação e novos.
 - A região é calculada por bairro e guardada em `importar/cache-regiao.json`; bairros novos
-  entram aos poucos (até 100 por dia).
-- Imóvel que sai do site some da página no dia seguinte.
+  entram aos poucos (até 40 por dia, no máximo 25 minutos por execução).
+- Um imóvel só sai da página quando o próprio anúncio no site responde que não existe mais
+  (404/410). Se o site estiver instável, nada é apagado.
+- Código que ainda não entrou mostra botões para o anúncio no site da Téssera e para o WhatsApp do corretor.
 - Imóveis importados um a um (abaixo) não são sobrescritos: só valores e disponibilidade são atualizados.
 
 Script: `importar/sincronizar.mjs`.

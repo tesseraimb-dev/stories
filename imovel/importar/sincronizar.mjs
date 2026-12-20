@@ -39,19 +39,28 @@ async function texto(url) {
   throw new Error(`falha ao ler ${url}`);
 }
 
-// todos os códigos das listagens (páginas até não aparecer código novo)
+const CODIGO = /\/([A-Z]{2,4}\d{2,6})-[A-Z]+(?=["'\s<>?#]|$)/g;
+
+// Lista completa = sitemap do site (inclui lançamentos e imóveis que as listagens não mostram)
+// + páginas de listagem de venda e locação (redundância caso o sitemap atrase).
 async function listarCodigos() {
   const codigos = new Set();
-  for (const lista of ['a-venda', 'para-alugar']) {
+  const indice = await texto(`${SITE}/sitemap.xml`);
+  const mapas = [...indice.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => m[1]).filter(u => u.includes('/sitemap/imoveis/'));
+  await emParalelo(mapas, 4, async u => {
+    for (const m of (await texto(u)).matchAll(CODIGO)) codigos.add(m[1]);
+  });
+  const doSitemap = codigos.size;
+  for (const lista of ['a-venda', 'para-alugar', 'novos']) {
     for (let pag = 1; pag <= 300; pag++) {
       const html = await texto(`${SITE}/imoveis/${lista}?pagina=${pag}`);
-      const achados = [...html.matchAll(/\/imovel\/[^"'\s>]+\/([A-Z]{2,3}\d{3,5})-[A-Z]+/g)].map(m => m[1]);
-      const novos = achados.filter(c => !codigos.has(c));
-      novos.forEach(c => codigos.add(c));
-      if (!achados.length || !novos.length) break;
+      const achados = [...html.matchAll(CODIGO)].map(m => m[1]);
+      if (!achados.length) break;
+      achados.forEach(c => codigos.add(c));
     }
   }
-  return [...codigos].sort();
+  console.log(`sitemap: ${doSitemap} códigos (${mapas.length} mapas) · com listagens: ${codigos.size}`);
+  return codigos;
 }
 
 async function emParalelo(itens, n, fn) {
@@ -59,9 +68,13 @@ async function emParalelo(itens, n, fn) {
   await Promise.all(Array.from({ length: n }, async () => { while (i < itens.length) { const x = itens[i++]; await fn(x); } }));
 }
 
-const codigos = await listarCodigos();
-if (codigos.length < 50) throw new Error(`só ${codigos.length} códigos nas listagens; o site pode estar fora do ar. Nada foi alterado.`);
-console.log(`${codigos.length} imóveis no site`);
+const noSite = await listarCodigos();
+if (noSite.size < 50) throw new Error(`só ${noSite.size} códigos no site; o site pode estar fora do ar. Nada foi alterado.`);
+// também confere um a um os que já temos e não apareceram nas listas: só sai o que o site confirmar que saiu
+const locais = fs.readdirSync(PASTA).filter(f => /^[A-Z]{2,4}\d{2,6}\.json$/.test(f)).map(f => f.slice(0, -5));
+const codigos = [...new Set([...noSite, ...locais])].sort();
+const saiu = new Set();
+console.log(`${noSite.size} imóveis no site · ${codigos.length} conferidos um a um`);
 
 const cache = lerJSON(CACHE, {});
 let novosBairros = 0, criados = 0, atualizados = 0, iguais = 0, erros = 0;
@@ -93,7 +106,10 @@ await emParalelo(codigos, 4, async codigo => {
     if (atual && semData(atual) === semData(dados)) { iguais++; return; }
     fs.writeFileSync(arq, JSON.stringify(dados, null, 2) + '\n');
     atual ? atualizados++ : criados++;
-  } catch (e) { erros++; console.warn(`  ⚠ ${codigo}: ${e.message}`); }
+  } catch (e) {
+    if (e.saiu) { saiu.add(codigo); return; }
+    erros++; console.warn(`  ⚠ ${codigo}: ${e.message}`);
+  }
 });
 
 // regiões dos bairros ainda sem cache (limitadas por execução; o resto fica para os próximos dias)
@@ -115,16 +131,14 @@ for (const [chave, lista] of porBairro) {
 }
 fs.writeFileSync(CACHE, JSON.stringify(Object.fromEntries(Object.entries(cache).sort()), null, 1) + '\n');
 
-// imóveis que saíram do site
-const noSite = new Set(codigos);
+// imóveis que saíram do site (página do anúncio respondeu 404/410 ou sem o anúncio)
 let removidos = 0;
-for (const f of fs.readdirSync(PASTA).filter(f => /^[A-Z]{2,3}\d{3,5}\.json$/.test(f))) {
-  const codigo = f.slice(0, -5);
-  if (noSite.has(codigo)) continue;
-  const d = lerJSON(path.join(PASTA, f), {});
-  if (d.exemplo) continue;
-  if (d.importacaoCompleta) { if (!d.indisponivel) { d.indisponivel = true; fs.writeFileSync(path.join(PASTA, f), JSON.stringify(d, null, 2) + '\n'); removidos++; } }
-  else { fs.rmSync(path.join(PASTA, f)); removidos++; }
+for (const codigo of saiu) {
+  const arq = path.join(PASTA, `${codigo}.json`);
+  const d = lerJSON(arq, null);
+  if (!d || d.exemplo) continue;
+  if (d.importacaoCompleta) { if (!d.indisponivel) { d.indisponivel = true; fs.writeFileSync(arq, JSON.stringify(d, null, 2) + '\n'); removidos++; } }
+  else { fs.rmSync(arq); removidos++; }
 }
 
 const restam = [...porBairro.keys()].length - novosBairros;
