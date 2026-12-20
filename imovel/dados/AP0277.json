@@ -1,0 +1,225 @@
+{
+  "codigo": "AP0277",
+  "origem": "https://www.tessera.imb.br/imovel/apartamento-sertanopolis-1-quarto-50-m/AP0277-TFZA",
+  "finalidade": [
+    "Locação"
+  ],
+  "tipo": "Apartamento",
+  "titulo": "Apartamento com 1 quarto no Esperança",
+  "tituloSite": "APARTAMENTO PARA LOCAÇÃO EM SERTANÓPOLIS - PR",
+  "endereco": {
+    "bairro": "Esperança",
+    "cidade": "Sertanópolis",
+    "uf": "PR"
+  },
+  "atualizadoEm": "2026-12-17",
+  "fontes": {
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
+  },
+  "valores": {
+    "venda": null,
+    "locacao": 1045,
+    "condominio": null,
+    "iptuAnual": null
+  },
+  "medidas": {
+    "areaPrivativa": 50,
+    "areaTotal": null,
+    "unidade": "m²",
+    "rotuloArea": "Área privativa",
+    "rotuloAreaTotal": "Área total",
+    "quartos": 1,
+    "suites": 0,
+    "banheiros": 1,
+    "vagas": 0
+  },
+  "descricao": [
+    "APARTAMENTO SOBRELOJA PARA LOCAÇÃO EM SERTANÓPOLIS - PR",
+    [
+      "1 Quarto",
+      "Cozinha",
+      "1 banheiro",
+      "Sacada"
+    ],
+    "Valor: R$1.045,00"
+  ],
+  "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
+  "caracteristicas": {
+    "Imóvel": [
+      "Condomínio fechado",
+      "Cozinha",
+      "Cabinet kitchen",
+      "No condo",
+      "Aceita pet"
+    ],
+    "Condomínio": []
+  },
+  "fotos": [
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtux5h7PFS4jFhsuwUB5S0vBG5346l+u6wkGay8YH2gpyKz5ria-jvla0vwffBS2WNlIVURP8aF3lyf9l2fCDacYO4bFZjoWSPqR3mVrxcUWEF2SMQkQ9M2Ge-coaG6w8S6gKlJvDVsR6HV4D7BkRMNLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 1",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu3da8tdZ7zgaq8NAWbi0vjPfwLvMvvHErxSP4bnSnKnk5NnYeuLimKA807fCKgDpqq9rQ4AHNkFORO5BFEHydrWxHFFK+wm0lkb0Sf5mHmF01QForhUBmQaVVsas3Gl1xSW+D+7Gpza+U4ncP15mJLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 2",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu0lp7shwozpnm5IjXZSJjXKDgb2W19DGhxqKwazTkLrL88fnYfjMloUujaPBLUSTuYFuTNgbDG0pQsRdbyHvfoHZOkJarwCyhFfwQb5-Z1JexxErvSh1lFeODaT1qAJpgCX6BPzfu3+wS7zcKFhDOtxHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "legenda": "Foto 3",
+      "ambiente": "Fotos"
+    },
+    {
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtuxpNlelf6Qo-vcNcV-qagDelx72Yt9bH9GW69pXEmZ-yzsLQB-vw+JsZ2I7oFH6jkpU9YvM-Ak95Ps14XznrDsK+EGRIlCGHrWr0daYbSjsM9i8-wRlN1kayfbeB3k4axQylKMvDiSSHVJnZXk1APLMNAdIz7EIJ8RC9W0J8p0oF7Jq1qTLdaOenJpi9yWxNWAZ8vJq+TqjzwtiOK59nSeUyO3cb51URUaJf1-aKA+9jrwcLou-TCwSW3hrDkec3f8vtBcFNmaYClhCQSbJHvE+6lIbG16SpaUmCN1c-oe2c-PW3OPn3Ta33ICWbiJgX5bzIP-VyKIuhCFkXAiQlbWJKpkKihfrdnxO5LG7PugJdV0OYgcM+szYgb1hTuJcFsmi0y5TraBzSTdSLgA5FLImhyTBxp-NdSt8=.jpg",
+      "legenda": "Foto 4",
+      "ambiente": "Fotos"
+    }
+  ],
+  "condominio": null,
+  "corretor": {
+    "nome": "Gabriel Zulian",
+    "cargo": "Corretor e angariador",
+    "imobiliaria": "Téssera Negócios Imobiliários",
+    "creci": "CRECI 8380J",
+    "telefone": "(43) 99987-7766",
+    "whatsapp": "5543999877766"
+  },
+  "planta": {
+    "ilustrativa": true,
+    "gerada": true,
+    "peDireito": 2.7,
+    "comodos": [
+      {
+        "nome": "Estar e jantar",
+        "tipo": "social",
+        "x": 0,
+        "y": 0,
+        "w": 6.6,
+        "h": 2.9
+      },
+      {
+        "nome": "Cozinha",
+        "tipo": "servico",
+        "x": 0,
+        "y": 2.9,
+        "w": 6.6,
+        "h": 1.2
+      },
+      {
+        "nome": "Varanda",
+        "tipo": "externo",
+        "x": 0,
+        "y": 4.1,
+        "w": 2.9,
+        "h": 1.8
+      },
+      {
+        "nome": "Área de serviço",
+        "tipo": "servico",
+        "x": 2.9,
+        "y": 4.1,
+        "w": 2.1,
+        "h": 1.8
+      },
+      {
+        "nome": "Banho social",
+        "tipo": "banho",
+        "x": 5,
+        "y": 4.1,
+        "w": 1.7,
+        "h": 1.8
+      },
+      {
+        "nome": "Circulação",
+        "tipo": "circulacao",
+        "x": 6.6,
+        "y": 0,
+        "w": 0.9,
+        "h": 5.9
+      },
+      {
+        "nome": "Quarto 1",
+        "tipo": "intimo",
+        "x": 7.5,
+        "y": 0,
+        "w": 1.3,
+        "h": 5.9
+      }
+    ]
+  },
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Esperança, em Sertanópolis/PR. Num raio de 1,5 km há 1 escola, 2 farmácias e clínicas e 10 opções de lazer e alimentação. Distâncias medidas a partir do centro de Sertanópolis.",
+    "centro": {
+      "lat": -23.06004,
+      "lng": -51.03735,
+      "base": "cidade"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Machado de Assis",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": -1.59
+      },
+      {
+        "nome": "Farmácia São João",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.2,
+        "ang": -2.96
+      },
+      {
+        "nome": "Hospital São Lucas",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": -3.05
+      },
+      {
+        "nome": "Praça João XXIII",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 1.58
+      },
+      {
+        "nome": "Estádio Municipal",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": -0.75
+      },
+      {
+        "nome": "Ginásio de Esporte Amilton Texeira Martins (Teixeirão)",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": 3.03
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.1,
+        "ang": -0.05
+      },
+      {
+        "nome": "Itaú",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.1,
+        "ang": -2.7
+      },
+      {
+        "nome": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.7,
+        "ang": -2.96
+      }
+    ]
+  }
+}

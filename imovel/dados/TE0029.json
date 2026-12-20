@@ -6,19 +6,19 @@
   ],
   "tipo": "Terreno",
   "titulo": "Terreno de 300 m² no Condomínio Royal Boulevard",
-  "tituloSite": "Terreno à venda, 300 m² por R$ 320.000,00 - Royal Boulevard Residence & Resort - Ibiporã/PR",
+  "tituloSite": "Terreno à venda, 300 m² por R$ 350.000,00 - Royal Boulevard Residence & Resort - Ibiporã/PR",
   "endereco": {
     "bairro": "Royal Boulevard Residence & Resort",
     "cidade": "Ibiporã",
     "uf": "PR"
   },
-  "atualizadoEm": "2023-09-27",
+  "atualizadoEm": "2026-12-17",
   "fontes": {
     "imovel": "Site Téssera",
     "regiao": "OpenStreetMap"
   },
   "valores": {
-    "venda": 320000,
+    "venda": 350000,
     "locacao": null,
     "condominio": null,
     "iptuAnual": null

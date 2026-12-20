@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-09-10",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 750000,
@@ -251,5 +252,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Jardim São Francisco, em Ibiporã/PR. Num raio de 1,5 km há 6 escolas, 30 farmácias e clínicas, 14 mercados e padarias e 16 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.25935,
+      "lng": -51.05177,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Teothônio Brandão Vilela",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": -0.76
+      },
+      {
+        "nome": "Colégio Ética",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1,
+        "ang": 3.04
+      },
+      {
+        "nome": "CEEBJA Engenheiro Francisco Gutierrez Beltrão",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.1,
+        "ang": 1.05
+      },
+      {
+        "nome": "Farmácia Drogamais",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": 1.41
+      },
+      {
+        "nome": "UPA 24 horas",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.7,
+        "ang": 2.57
+      },
+      {
+        "nome": "Unidade Basica de Saúde Doutor Antonio Carlos Gomes",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": -2.95
+      },
+      {
+        "nome": "Chaves Atacarejo",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": -1.13
+      },
+      {
+        "nome": "Panificadora Suprema",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": -1.16
+      },
+      {
+        "nome": "Almeida Supermercados",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.4,
+        "ang": 1.42
+      },
+      {
+        "nome": "Ginásio Municipal Gnnan",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": -0.88
+      },
+      {
+        "nome": "Praça Jardim Cinquentenário",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.7,
+        "ang": -1.79
+      },
+      {
+        "nome": "Praça Jardim Canaã",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.8,
+        "ang": -1.43
+      },
+      {
+        "nome": "Auto Posto San Domingo",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.5,
+        "ang": 1.34
+      },
+      {
+        "nome": "Auto Posto Souza Naves",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.9,
+        "ang": 1.92
+      },
+      {
+        "nome": "Agência de Correios de Ibiporã",
+        "categoria": "Correios",
+        "tipo": "servicos",
+        "km": 1.1,
+        "ang": 0.96
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.3,
+        "ang": 0.82
+      }
+    ]
+  }
 }

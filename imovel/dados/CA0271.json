@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-09-08",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 390000,
@@ -240,5 +241,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Tupy, em Ibiporã/PR. Num raio de 1,5 km há 2 escolas, 1 farmácia ou clínica, 2 mercados e padarias e 5 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.24832,
+      "lng": -51.04414,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Teothônio Brandão Vilela",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.1,
+        "ang": 2.07
+      },
+      {
+        "nome": "Escola Municipal Professora Maria Inês Rodrigues de Mello",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.2,
+        "ang": 2.13
+      },
+      {
+        "nome": "Esforci",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.7,
+        "ang": 1.92
+      },
+      {
+        "nome": "AMIREV - Chácara Acolhida Santo Afonso",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1.4,
+        "ang": -2.69
+      },
+      {
+        "nome": "Farmácia Drogamais",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 1.9,
+        "ang": 1.94
+      },
+      {
+        "nome": "Unidade Basica de Saúde Doutor Antonio Carlos Gomes",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1.9,
+        "ang": 2.56
+      },
+      {
+        "nome": "Chaves Atacarejo",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.1,
+        "ang": 2.17
+      },
+      {
+        "nome": "Panificadora Suprema",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 1.1,
+        "ang": 2.18
+      },
+      {
+        "nome": "Almeida Supermercados",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.8,
+        "ang": 1.98
+      },
+      {
+        "nome": "Praça Jardim Canaã",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.8,
+        "ang": 2.61
+      },
+      {
+        "nome": "Associação Recreativa dos Funcionário wyny do Brasil",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.9,
+        "ang": -2.05
+      },
+      {
+        "nome": "Praça Jardim Cinquentenário",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1.1,
+        "ang": 2.62
+      },
+      {
+        "nome": "Auto Posto San Domingo",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.8,
+        "ang": 1.94
+      },
+      {
+        "nome": "Auto Posto Florida (Petrobras)",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2.1,
+        "ang": 1.23
+      },
+      {
+        "nome": "Agência de Correios de Ibiporã",
+        "categoria": "Correios",
+        "tipo": "servicos",
+        "km": 2.2,
+        "ang": 1.63
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.8,
+        "ang": 2.37
+      }
+    ]
+  }
 }
