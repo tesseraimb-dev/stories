@@ -9,7 +9,7 @@
 // - Imóveis que saíram do site: o arquivo é removido (ou marcado como indisponível,
 //   se foi uma importação completa).
 //
-// Uso: node imovel/importar/sincronizar.mjs [--limite-regioes 60]
+// Uso: node imovel/importar/sincronizar.mjs [--limite-regioes 60] [--minutos-regioes 20]
 import fs from 'node:fs';
 import path from 'node:path';
 import { lerAnuncio, montarDados, fotosRemotas } from './importar.mjs';
@@ -21,6 +21,8 @@ const PASTA = path.join(RAIZ, 'dados');
 const CACHE = path.join(RAIZ, 'importar', 'cache-regiao.json');
 const arg = (n, padrao) => { const i = process.argv.indexOf(n); return i > 0 ? Number(process.argv[i + 1]) : padrao; };
 const LIMITE_REGIOES = arg('--limite-regioes', 60);
+const MINUTOS_REGIOES = arg('--minutos-regioes', 20); // tempo máximo gasto com regiões por execução
+const INICIO = Date.now();
 const lerJSON = (p, padrao) => { try { return JSON.parse(fs.readFileSync(p, 'utf8')); } catch { return padrao; } };
 const espera = ms => new Promise(r => setTimeout(r, ms));
 
@@ -98,7 +100,7 @@ await emParalelo(codigos, 4, async codigo => {
 const porBairro = new Map();
 for (const p of pendentesRegiao) { if (!porBairro.has(p.chave)) porBairro.set(p.chave, []); porBairro.get(p.chave).push(p); }
 for (const [chave, lista] of porBairro) {
-  if (novosBairros >= LIMITE_REGIOES) break;
+  if (novosBairros >= LIMITE_REGIOES || Date.now() - INICIO > MINUTOS_REGIOES * 60000) break;
   novosBairros++;
   let reg = null;
   try { reg = await buscarRegiao(lista[0].endereco, null); } catch (e) { console.warn(`  ⚠ região ${chave}: ${e.message}`); continue; }
