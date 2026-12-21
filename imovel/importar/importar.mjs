@@ -45,6 +45,31 @@ const COMODIDADES = {
   COWORKING: 'Coworking', ELECTRIC_CAR_CHARGER: 'Carregador para carro elétrico', GENERATOR: 'Gerador',
   KITCHEN: 'Cozinha', AMERICAN_KITCHEN: 'Cozinha americana', PLANNED_KITCHEN: 'Cozinha planejada', BUILTIN_WARDROBE: 'Armários planejados',
 };
+// Itens que o site da Téssera manda sem tradução (Kenlo); os de controle interno ficam de fora
+Object.assign(COMODIDADES, {
+  INTERPHONE: 'Interfone', SEWER: 'Rede de esgoto', WATER: 'Água encanada', ELECTRIC_ENERGY: 'Energia elétrica',
+  ELECTRIC_GENERATOR: 'Gerador de energia', FLOOR_CERAMIC_TILES: 'Piso cerâmico', ELECTRIC_GATE: 'Portão eletrônico',
+  PAVING: 'Rua asfaltada', MEZZANINE: 'Mezanino', BREAKFAST_NOOK: 'Copa', LAUNDRY_ROOM_BR: 'Lavanderia',
+  LAUNDRY_ROOM: 'Lavanderia', MAID_BATHROOM: 'Banheiro de serviço', VERANDA: 'Varanda', BACKYARD: 'Quintal',
+  INCOME: 'Imóvel com renda', CABINET_BEDROOM: 'Armários nos quartos', CABINET_BATHROOM: 'Armários nos banheiros',
+  CABINET_KITCHEN: 'Armários na cozinha', CABINET_LIVING_ROOM: 'Armários na sala', CABINET_LAUNDRY_ROOM: 'Armários na lavanderia',
+  CABINET_CLOSET: 'Armários no closet', CABINET_HALLWAY: 'Armários no corredor', CABINET_HOME_THEATER: 'Armários no home theater',
+  CABINET_OFFICE: 'Armários no escritório', CABINET_MAID_ROOM: 'Armários no quarto de serviço', SOCCER_FIELD: 'Campo de futebol',
+  MAID_ROOM: 'Quarto de serviço', HALFBATH: 'Lavabo', WINECELLAR: 'Adega', CLOAKROOM: 'Rouparia', SOLARIUM: 'Solário',
+  HYDROMASSAGE_BATHTUB: 'Banheira de hidromassagem', FLOOR_MARBLE: 'Piso de mármore', FLOOR_VINYL: 'Piso vinílico',
+  FLOOR_WOODEN_CARPET: 'Carpete de madeira', FLOOR_WOOD: 'Piso de madeira', FLOOR_BOARD: 'Assoalho', FLOOR_GRANITE: 'Piso de granito',
+  NO_CONDO: 'Sem condomínio', DOCK: 'Píer', ANNEX: 'Anexo', CARETAKER: 'Casa de caseiro', FRUIT_GROWING: 'Fruticultura',
+  MAIN_HOUSE: 'Casa sede', INTERNAL_ROAD: 'Estradas internas', SHED: 'Galpão', ORCHARD: 'Pomar', LOCAL_RESERVATION: 'Reserva legal',
+  ARTESIAN_WELL: 'Poço artesiano', GRANGE: 'Granja', HORSE_STALL: 'Baias', GRAINS: 'Lavoura de grãos', SETTLER_HOUSE: 'Casa de colono',
+  PASTURE: 'Pastagem', LIVESTOCK: 'Pecuária', FENCE: 'Cercado', HOSE: 'Mangueira (curral)', MACHINERY_GARAGE: 'Garagem para máquinas',
+  STABLE: 'Estábulo', MACHINERY: 'Maquinário', RIVER: 'Rio', LAKE: 'Lago', STOCKYARD: 'Curral', REFORESTATION: 'Reflorestamento',
+  LANDING_STRIP: 'Pista de pouso', RETREAT: 'Retiro', SUGAR_CANE: 'Cana-de-açúcar', FISH_FARMING: 'Piscicultura',
+  HORSE_BREEDING: 'Criação de cavalos', FISH_TANK: 'Tanque de peixes', WEIR: 'Represa', BARN: 'Paiol', COASTAL: 'Litoral',
+  SEAFRONT: 'Frente para o mar', BEACH: 'Praia', SEA_VIEW: 'Vista para o mar',
+});
+// marcações internas do Kenlo e financiamento (fora do escopo da página)
+const IGNORAR_COMODIDADES = new Set(['FEATURED', 'SUPER_FEATURED', 'EXCLUSIVE', 'EXCHANGE', 'ACCEPT_FINANCING']);
+
 // comodidades que normalmente são do condomínio
 const DO_CONDOMINIO = new Set(['SPORTS_COURT', 'GYM', 'PLAYGROUND', 'PARTY_ROOM', 'GOURMET_SPACE', 'ELEVATOR', 'CONCIERGE_24H',
   'SECURITY_24H', 'SAUNA', 'TENNIS_COURT', 'BICYCLES_PLACE', 'TOYS_PLACE', 'GAME_ROOM', 'CINEMA', 'COWORKING', 'GENERATOR']);
@@ -229,7 +254,7 @@ export function montarDados(o, codigo, urlFinal, fotos, extra = {}) {
   const casa = CASA.test(pt), terreno = TERRENO.test(pt), rural = RURAL.test(pt), residencial = RESIDENCIAL.test(pt);
   const unidade = UNIDADES[o.property_metreage] || 'm²';
   const vagasTexto = desc.match(/(\d+)\s*(?:vagas?|carros)/i);
-  const amen = (o.amenities || []).filter(a => !/^(PICTURES|TAG_)/.test(a));
+  const amen = (o.amenities || []).filter(a => !/^(PICTURES|TAG_)/.test(a) && !IGNORAR_COMODIDADES.has(a));
   const onde = { bairro: o.neighborhood_display || o.neighborhood, cidade: o.city };
   const condNome = (/condom[ií]nio|residencial|edif[ií]cio/i.test(desc) ? nomeCondominio(desc, onde) : null)
     || empreendimentoNoTitulo(o.title, onde);
@@ -276,8 +301,8 @@ export function montarDados(o, codigo, urlFinal, fotos, extra = {}) {
     descricao: blocos,
     avisoDescricao: aviso.join(' ').trim() || null,
     caracteristicas: {
-      'Imóvel': amen.filter(a => !DO_CONDOMINIO.has(a)).map(a => COMODIDADES[a] || titulo(a)),
-      'Condomínio': amen.filter(a => DO_CONDOMINIO.has(a)).map(a => COMODIDADES[a] || titulo(a)),
+      'Imóvel': [...new Set(amen.filter(a => !DO_CONDOMINIO.has(a)).map(a => COMODIDADES[a] || titulo(a)))],
+      'Condomínio': [...new Set(amen.filter(a => DO_CONDOMINIO.has(a)).map(a => COMODIDADES[a] || titulo(a)))],
     },
     fotos,
     condominio: condNome ? { nome: condNome } : null,

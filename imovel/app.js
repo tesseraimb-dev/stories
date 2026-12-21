@@ -233,6 +233,10 @@ function render(d) {
         </div>
         ${d.planta.ilustrativa ? '<p class="aviso">Planta ilustrativa, montada a partir da área, dos cômodos e dos ambientes citados no anúncio. Disposição e medidas são aproximadas.</p>' : ''}
       </section>` : ''}
+      ${!d.planta && typeof d.plantaUrl === 'string' && d.plantaUrl.startsWith(new URL(API_SISTEMA).origin + '/planta-3d/') ? `<section class="sec planta-externa" id="planta">
+        <div class="cab-sec"><div><h2>Planta 3D</h2></div><p>Arraste para girar · role para aproximar</p></div>
+        <iframe class="palco" src="${esc(d.plantaUrl)}" title="Planta 3D" sandbox="allow-scripts allow-pointer-lock" allow="fullscreen" loading="lazy" style="width:100%;border:1px solid var(--linha);border-radius:14px"></iframe>
+      </section>` : ''}
 
       ${lista(d.destaques).length || lista(d.caracteristicas?.['Imóvel']).length ? `<section class="sec" id="caracteristicas">
         <div class="listas">
