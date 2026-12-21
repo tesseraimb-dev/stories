@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-10-23",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 235000,
@@ -178,5 +179,105 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Terra Bonita, em Ibiporã/PR. Num raio de 1,5 km há 6 escolas e 2 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.28106,
+      "lng": -51.08203,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual do Jardim San Rafael",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1,
+        "ang": -0.13
+      },
+      {
+        "nome": "Centro de Educação Infantil Padre Cláudio Romano",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.1,
+        "ang": -0.45
+      },
+      {
+        "nome": "Escola Municipal Professora Vanildes Gonçalves Nalin E.I.E.F",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.1,
+        "ang": 0.76
+      },
+      {
+        "nome": "Cirurgia Plástica",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 2.2,
+        "ang": -0.46
+      },
+      {
+        "nome": "Drogamais",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 2.4,
+        "ang": -0.31
+      },
+      {
+        "nome": "Super Muffato",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 2.3,
+        "ang": -0.32
+      },
+      {
+        "nome": "Praça Jardim San Rafael",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.8,
+        "ang": -0.41
+      },
+      {
+        "nome": "Associação Cultural e Esportiva de Ibiporã (Acei)",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 1.4,
+        "ang": 0.67
+      },
+      {
+        "nome": "Restaurante Contorno Norte",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 2,
+        "ang": -1.6
+      },
+      {
+        "nome": "Shell",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2,
+        "ang": -1.62
+      },
+      {
+        "nome": "Auto Posto Ceasa",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2.3,
+        "ang": 2.46
+      },
+      {
+        "nome": "Auto Posto Castelo Branco",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2.3,
+        "ang": -0.25
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.7,
+        "ang": 1.54
+      }
+    ]
+  }
 }

@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-11-04",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 900000,
@@ -312,5 +313,69 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Jardim Esperança, em Londrina/PR. Num raio de 1,5 km há 3 escolas e 1 farmácia ou clínica. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.38973,
+      "lng": -51.11731,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Centro Municipal de Educação Infantil Pastor Francisco Seixas",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.1,
+        "ang": -2.42
+      },
+      {
+        "nome": "Colégio Estadual Cívico-Militar Thiago Terra",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.2,
+        "ang": -2.43
+      },
+      {
+        "nome": "Escola Municipal Professora Tereza Canhadas Bertan",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.3,
+        "ang": -2.94
+      },
+      {
+        "nome": "Unidade Básica de Saúde Orlando Cestari",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1.3,
+        "ang": -2.86
+      },
+      {
+        "nome": "Unidade Básica de Saúde João Turetta",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 2,
+        "ang": -3.08
+      },
+      {
+        "nome": "The Yellow Deli",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 1.5,
+        "ang": -0.86
+      },
+      {
+        "nome": "Parque",
+        "tipo": "lazer",
+        "km": 2,
+        "ang": -2.71
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 1.2,
+        "ang": -1.05
+      }
+    ]
+  }
 }

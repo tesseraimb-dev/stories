@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-09-08",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 1690000,
@@ -263,5 +264,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Conjunto Habitacional Alexandre Urbanas, em Londrina/PR. Num raio de 1,5 km há 9 escolas, 6 farmácias e clínicas, 7 mercados e padarias e 11 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.31472,
+      "lng": -51.11334,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Municipal Maria  Shirley Barnabé Lyra",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.1,
+        "ang": 0.59
+      },
+      {
+        "nome": "Universidade Tecnológica Federal do Paraná",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": -1.68
+      },
+      {
+        "nome": "Escola Municipal Maestro Roberto Pereira Panico",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1,
+        "ang": 2.02
+      },
+      {
+        "nome": "Associados",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": 2.95
+      },
+      {
+        "nome": "Vale Verde",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.7,
+        "ang": -2.62
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": -2.64
+      },
+      {
+        "nome": "Maxxi Pão",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 2.7
+      },
+      {
+        "nome": "Tonhão Maxi Supermercados",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.4,
+        "ang": 2.74
+      },
+      {
+        "nome": "Santarém Supermercados",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.8,
+        "ang": 1.8
+      },
+      {
+        "nome": "Fadd",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 2.41
+      },
+      {
+        "nome": "Baroni Pizzaria",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 3.08
+      },
+      {
+        "nome": "Roni Sucos",
+        "categoria": "Café",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 2.66
+      },
+      {
+        "nome": "Sicoob",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 1.9,
+        "ang": 2.48
+      },
+      {
+        "nome": "Posto Cid",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.9,
+        "ang": -2.94
+      },
+      {
+        "nome": "Posto Ipiranga",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2,
+        "ang": 2.6
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.3,
+        "ang": 1.67
+      }
+    ]
+  }
 }

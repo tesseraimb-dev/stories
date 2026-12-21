@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-11-05",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": null,
@@ -66,5 +67,77 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Centro, em Sertanópolis/PR. Num raio de 1,5 km há 1 escola, 2 farmácias e clínicas e 13 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.06006,
+      "lng": -51.03445,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Machado de Assis",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": -2.33
+      },
+      {
+        "nome": "Farmácia São João",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": -3.06
+      },
+      {
+        "nome": "Hospital São Lucas",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": -3.09
+      },
+      {
+        "nome": "Estádio Municipal",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.2,
+        "ang": -1.83
+      },
+      {
+        "nome": "Grupo Escolar - Escola Municipal Luiz Deliberador",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": -2.84
+      },
+      {
+        "nome": "Praça João XXIII",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": 2.37
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.2,
+        "ang": -3.12
+      },
+      {
+        "nome": "Itaú",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": -3.03
+      },
+      {
+        "nome": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2,
+        "ang": -2.98
+      }
+    ]
+  }
 }

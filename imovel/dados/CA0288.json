@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-09-30",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": null,
@@ -273,5 +274,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Universitário, em Londrina/PR. Num raio de 1,5 km há 13 escolas, 21 farmácias e clínicas, 17 mercados e padarias e 23 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.31046,
+      "lng": -51.15816,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Centro Municipal de Educação Infantil Valéria Veronesi",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": -1.63
+      },
+      {
+        "nome": "CINATEC Centro Iintegrado de  Aperfeiçoamento Técnico",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": -1.88
+      },
+      {
+        "nome": "SENAI Londrina",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": -1.77
+      },
+      {
+        "nome": "Pronto Atendimento Infantil - PAI",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": -0.78
+      },
+      {
+        "nome": "Vale Verde",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": 1.48
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": 1.53
+      },
+      {
+        "nome": "Shopping Royal Plaza",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.2,
+        "ang": 0.66
+      },
+      {
+        "nome": "Camelódromo de Londrina",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.2,
+        "ang": -0.22
+      },
+      {
+        "nome": "Tower Shopping",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.2,
+        "ang": 1.02
+      },
+      {
+        "nome": "Kiberama",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.2,
+        "ang": 0.08
+      },
+      {
+        "nome": "Royal Park Estacionamento",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 0.78
+      },
+      {
+        "nome": "Body by Brazil",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": 2.34
+      },
+      {
+        "nome": "Sicoob",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.1,
+        "ang": 1.39
+      },
+      {
+        "nome": "Bradesco",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.2,
+        "ang": 1.01
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.2,
+        "ang": 1.88
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.1,
+        "ang": 1.13
+      }
+    ]
+  }
 }

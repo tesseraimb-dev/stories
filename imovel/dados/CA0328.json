@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-12-02",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 1800000,
@@ -315,5 +316,125 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Jardim Petrópolis, em Arapongas/PR. Num raio de 1,5 km há 9 escolas, 8 farmácias e clínicas, 4 mercados e padarias e 14 opções de lazer e alimentação. Distâncias medidas a partir do centro de Arapongas.",
+    "centro": {
+      "lat": -23.41529,
+      "lng": -51.4294,
+      "base": "cidade"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Prisma",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": 1.99
+      },
+      {
+        "nome": "Colégio Estadual Cívico-Militar Marquês de Caravelas",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": -2.93
+      },
+      {
+        "nome": "Escola Municipal Padre Germano Mayer",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": 2.05
+      },
+      {
+        "nome": "Farmácia São João",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.1,
+        "ang": -2.42
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": 0.56
+      },
+      {
+        "nome": "Hospital Santa Casa",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": 2.19
+      },
+      {
+        "nome": "Molicenter",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.2,
+        "ang": -2.71
+      },
+      {
+        "nome": "Fernando Souza",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.5,
+        "ang": 0.53
+      },
+      {
+        "nome": "Verona Supermercados",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.5,
+        "ang": -2.56
+      },
+      {
+        "nome": "Praça Mauá",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": 2.92
+      },
+      {
+        "nome": "Parque Municipal Parque dos Pássaros",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.7,
+        "ang": 2.67
+      },
+      {
+        "nome": "Clube Comercial de Arapongas",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.7,
+        "ang": -2.25
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.8,
+        "ang": -2.66
+      },
+      {
+        "nome": "Correios",
+        "tipo": "servicos",
+        "km": 1,
+        "ang": -2.49
+      },
+      {
+        "nome": "J17 Bank",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 1.3,
+        "ang": -2.73
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 1.3,
+        "ang": -2.62
+      }
+    ]
+  }
 }

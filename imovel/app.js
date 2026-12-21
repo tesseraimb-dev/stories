@@ -60,8 +60,12 @@ async function carregar() {
     if (!r.ok) throw new Error('nao-encontrado');
     render(await r.json());
   } catch (e) {
-    $('#app').innerHTML = `<div class="vazio"><h1>Imóvel ${esc(cod)} não encontrado</h1>
-      <p class="sub">Confira o código e tente de novo, ou fale com a Téssera pelo WhatsApp.</p></div>`;
+    const zap = `https://wa.me/${CORRETOR.whatsapp}?text=${encodeURIComponent(`Olá, Gabriel! Tenho interesse no imóvel ${cod}.`)}`;
+    $('#app').innerHTML = `<div class="vazio"><h1>Imóvel ${esc(cod)} ainda não está nesta página</h1>
+      <p class="sub">Confira o código. Imóveis recém-cadastrados entram aqui na atualização diária (de madrugada).
+      Enquanto isso, veja o anúncio no site da Téssera ou fale com o corretor.</p>
+      <p class="acoes-vazio"><a class="btn laranja" href="https://www.tessera.imb.br/imovel/${encodeURIComponent(cod)}" target="_blank" rel="noopener">Ver no site da Téssera</a>
+      <a class="btn contorno" href="${zap}" target="_blank" rel="noopener">WhatsApp · ${esc(CORRETOR.nome)}</a></p></div>`;
     document.title = 'Imóvel não encontrado · Téssera';
   }
 }

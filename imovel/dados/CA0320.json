@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-11-13",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 1650000,
@@ -320,5 +321,57 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Gran Residence Giardino, em Arapongas/PR. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.36778,
+      "lng": -51.44067,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Unopar",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 2.2,
+        "ang": 2
+      },
+      {
+        "nome": "HONPAR — Hospital Norte Paranaense",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 2.5,
+        "ang": 1.93
+      },
+      {
+        "nome": "Mercado santo antonio",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 2.2,
+        "ang": 2.62
+      },
+      {
+        "nome": "Churrascaria Herança",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 1.6,
+        "ang": 2.28
+      },
+      {
+        "nome": "Restaurante Pesqueiro Locatelli",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 2.2,
+        "ang": -0.57
+      },
+      {
+        "nome": "Posto Malaquias II",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.5,
+        "ang": 2.1
+      }
+    ]
+  }
 }

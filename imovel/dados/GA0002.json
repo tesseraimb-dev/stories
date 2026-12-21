@@ -6,19 +6,20 @@
   ],
   "tipo": "Galpão",
   "titulo": "Galpão de 5.090 m² no Pq. Industrial IV",
-  "tituloSite": "Galpão para alugar, 5090 m² por R$ 83.000/mês - Parque Industrial- Ibiporã/PR",
+  "tituloSite": "Galpão para alugar, 5090 m² por R$ 54.000/mês - Parque Industrial- Ibiporã/PR",
   "endereco": {
     "bairro": "Pq. Industrial IV",
     "cidade": "Ibiporã",
     "uf": "PR"
   },
-  "atualizadoEm": "2026-10-19",
+  "atualizadoEm": "2026-12-18",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": null,
-    "locacao": 83000,
+    "locacao": 54000,
     "condominio": null,
     "iptuAnual": null
   },
@@ -34,7 +35,7 @@
     "vagas": 0
   },
   "descricao": [
-    "Galpãp para alugar , 5090 m² por R$ 83.000/mês - Parque Industrial - Ibiporã/PR",
+    "Galpãp para alugar , 5090 m² por R$ 54.000/mês - Parque Industrial - Ibiporã/PR",
     "Imóvel conta com infraestrutura completa:",
     [
       "Área total construída: 5090m²",
@@ -45,7 +46,7 @@
       "Estrutura para balança",
       "Espaço para manobras"
     ],
-    "Valor do aluguel: R$ 83.000,00"
+    "Valor do aluguel: R$ 54.000,00"
   ],
   "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
   "caracteristicas": {
@@ -194,5 +195,63 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Pq. Industrial IV, em Ibiporã/PR. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.2893,
+      "lng": -51.08922,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Municipal Professora Vanildes Gonçalves Nalin E.I.E.F",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.5,
+        "ang": -0.11
+      },
+      {
+        "nome": "Colégio Estadual do Jardim San Rafael",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 2,
+        "ang": -0.55
+      },
+      {
+        "nome": "Escola Municipal Profª. Alice Roma Bott Schmitt",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 2.2,
+        "ang": -0.59
+      },
+      {
+        "nome": "Associação Cultural e Esportiva de Ibiporã (Acei)",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 1.8,
+        "ang": -0.04
+      },
+      {
+        "nome": "Praça Jardim San Rafael",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1.9,
+        "ang": -0.7
+      },
+      {
+        "nome": "Auto Posto Ceasa",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.1,
+        "ang": 2.68
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.4,
+        "ang": 2.14
+      }
+    ]
+  }
 }

@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-10-08",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 470000,
@@ -216,5 +217,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Cinquentenário, em Ibiporã/PR. Num raio de 1,5 km há 6 escolas, 4 farmácias e clínicas, 6 mercados e padarias e 4 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.25315,
+      "lng": -51.05327,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Teothônio Brandão Vilela",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": 0.89
+      },
+      {
+        "nome": "Escola Municipal Professora Maria Inês Rodrigues de Mello",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": 0.99
+      },
+      {
+        "nome": "Complexo Educacional Municipal Professora Vera Lúcia Pansardi Casagrande",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": 2.47
+      },
+      {
+        "nome": "Unidade Basica de Saúde Doutor Antonio Carlos Gomes",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.9,
+        "ang": 2.48
+      },
+      {
+        "nome": "UPA 24 horas",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1.2,
+        "ang": 1.98
+      },
+      {
+        "nome": "AMIREV - Chácara Acolhida Santo Afonso",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1.2,
+        "ang": -1.87
+      },
+      {
+        "nome": "Chaves Atacarejo",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.5,
+        "ang": 0.97
+      },
+      {
+        "nome": "Panificadora Suprema",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.5,
+        "ang": 0.92
+      },
+      {
+        "nome": "Almeida Supermercados",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.1,
+        "ang": 1.38
+      },
+      {
+        "nome": "Praça Jardim Cinquentenário",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": 0
+      },
+      {
+        "nome": "Praça Jardim Canaã",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": -0.49
+      },
+      {
+        "nome": "Ginásio Municipal Gnnan",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": 0.95
+      },
+      {
+        "nome": "Auto Posto San Domingo",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.2,
+        "ang": 1.35
+      },
+      {
+        "nome": "Auto Posto Souza Naves",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.5,
+        "ang": 1.67
+      },
+      {
+        "nome": "Agência de Correios de Ibiporã",
+        "categoria": "Correios",
+        "tipo": "servicos",
+        "km": 1.8,
+        "ang": 1.11
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.3,
+        "ang": 0.62
+      }
+    ]
+  }
 }

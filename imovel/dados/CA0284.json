@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-09-25",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 315000,
@@ -202,5 +203,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Jardim Padovani, em Londrina/PR. Num raio de 1,5 km há 4 escolas, 3 farmácias e clínicas, 6 mercados e padarias e 6 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.2651,
+      "lng": -51.19702,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "CMEI Irmã Maria Nívea",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": 2.59
+      },
+      {
+        "nome": "Escola Municipal Américo Sabino Coimbra",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": 3.12
+      },
+      {
+        "nome": "Colégio Estadual Cívico-Militar Vista Bela",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": 2.98
+      },
+      {
+        "nome": "Unidade Básica de Saúde Doutor José Guidugli",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.1,
+        "ang": 2.52
+      },
+      {
+        "nome": "Farmácia Super Popular",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.2,
+        "ang": 2.85
+      },
+      {
+        "nome": "Unidade Básica de Saúde Doutor  Bruno Piancastelli Filho",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.9,
+        "ang": -0.02
+      },
+      {
+        "nome": "W Brasil",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 2.04
+      },
+      {
+        "nome": "Panificadora Roma",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.4,
+        "ang": -1.87
+      },
+      {
+        "nome": "Oba Oba Queijos e Iogurtes",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.3,
+        "ang": -0.33
+      },
+      {
+        "nome": "Pizzaria D'Leari",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.2,
+        "ang": 2.93
+      },
+      {
+        "nome": "Praça Sheslen Vinicius Vieira",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.5,
+        "ang": 2.16
+      },
+      {
+        "nome": "Praça Rosa Bergamin",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": 0.4
+      },
+      {
+        "nome": "Posto Delta",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.8,
+        "ang": -2.46
+      },
+      {
+        "nome": "Auto Posto Santiago",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2.2,
+        "ang": 1.13
+      },
+      {
+        "nome": "Posto Ipiranga",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2.3,
+        "ang": -0.19
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.4,
+        "ang": -1.96
+      }
+    ]
+  }
 }

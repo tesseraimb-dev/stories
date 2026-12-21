@@ -2,23 +2,24 @@
   "codigo": "BA0101",
   "origem": "https://www.tessera.imb.br/imovel/barracao-londrina-1-361-m/BA0101-TFZA",
   "finalidade": [
+    "Venda",
     "Locação"
   ],
   "tipo": "Barracão",
   "titulo": "Barracão de 1.360,5 m² no Centro de Londrina",
-  "tituloSite": "Barracão para alugar, 1360 m² por R$ 28.000,00/mês - Centro - Londrina/PR",
+  "tituloSite": "Barracão, 1360 m² - venda por R$ 7.000.000,00 ou aluguel por R$ 28.000,00/mês - Centro - Londrina/PR",
   "endereco": {
     "bairro": "Centro",
     "cidade": "Londrina",
     "uf": "PR"
   },
-  "atualizadoEm": "2026-08-26",
+  "atualizadoEm": "2026-12-15",
   "fontes": {
     "imovel": "Site Téssera",
     "regiao": "OpenStreetMap"
   },
   "valores": {
-    "venda": null,
+    "venda": 7000000,
     "locacao": 28000,
     "condominio": null,
     "iptuAnual": null

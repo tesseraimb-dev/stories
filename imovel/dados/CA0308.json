@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-10-19",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": null,
@@ -261,5 +262,126 @@
       }
     ]
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Heimtal, em Londrina/PR. Num raio de 1,5 km há 7 escolas, 11 farmácias e clínicas, 8 mercados e padarias e 7 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.25121,
+      "lng": -51.15799,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Municipal Padre Anchieta",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": 0.46
+      },
+      {
+        "nome": "Escola Municipal Professora Vilma Rodrigues Romero",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": -1.51
+      },
+      {
+        "nome": "Senac Londrina Norte",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": 1.12
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.9,
+        "ang": 1.02
+      },
+      {
+        "nome": "Panvel",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.9,
+        "ang": 1.75
+      },
+      {
+        "nome": "Farmácia Roberto",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.9,
+        "ang": 0.95
+      },
+      {
+        "nome": "Shopping Saul Elkind",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": 1.28
+      },
+      {
+        "nome": "Super Muffato",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1,
+        "ang": 1.66
+      },
+      {
+        "nome": "Assaí Atacadista",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1,
+        "ang": 1.78
+      },
+      {
+        "nome": "Praça Guilherme Kernkamp",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.2,
+        "ang": 1.17
+      },
+      {
+        "nome": "Pizzaria Felicitá",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.8,
+        "ang": 1.25
+      },
+      {
+        "nome": "Praça Fernandes Mendes de Mello",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1.1,
+        "ang": 0.84
+      },
+      {
+        "nome": "Posto Cincão",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.8,
+        "ang": 1.21
+      },
+      {
+        "nome": "Auto Posto Leblon",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.8,
+        "ang": 1.61
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.9,
+        "ang": 0.9
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.4,
+        "ang": -1.68
+      }
+    ]
+  }
 }
