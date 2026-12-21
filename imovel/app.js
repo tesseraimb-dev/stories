@@ -29,8 +29,74 @@ const slug = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase
 
 const ICONE_ZAP = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4.3-.4.7-1.3a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3Z"/></svg>';
 
-/* ---------- código do imóvel ---------- */
+/* ---------- marca e corretor ---------- */
 const params = new URLSearchParams(location.search);
+// ?marca=livin troca logo, cores e textos; sem nada, Téssera
+const MARCAS = {
+  tessera: {
+    nome: 'Téssera Negócios Imobiliários', curto: 'Téssera', creci: 'CRECI 8380J', site: 'https://www.tessera.imb.br',
+    logo: 'assets/logo.png', logoClaro: 'assets/marca-branca.png', contato: CORRETOR,
+  },
+  livin: {
+    nome: 'Livin Negócios Imobiliários', curto: 'Livin', creci: '', site: 'https://livin.imb.br',
+    logo: 'assets/livin-noite.png', logoClaro: 'assets/livin-cal.png',
+    contato: { nome: 'Livin Negócios Imobiliários', cargo: 'Atendimento', creci: '', telefone: '(43) 98837-0005', whatsapp: '5543988370005' },
+  },
+};
+const MARCA_ID = Object.hasOwn(MARCAS, params.get('marca') || '') ? params.get('marca') : 'tessera';
+const MARCA = MARCAS[MARCA_ID];
+document.documentElement.dataset.marca = MARCA_ID;
+// imóveis cadastrados no sistema interno (Livin e Téssera), publicados no site
+const API_SISTEMA = 'https://sistema.livin.imb.br/api/apresentacao/';
+
+const soDigitos = t => String(t || '').replace(/\D/g, '');
+function fmtTel(dig) {
+  const d = dig.startsWith('55') && dig.length > 11 ? dig.slice(2) : dig;
+  if (d.length === 11) return `(${d.slice(0, 2)}) ${d.slice(2, 7)}-${d.slice(7)}`;
+  if (d.length === 10) return `(${d.slice(0, 2)}) ${d.slice(2, 6)}-${d.slice(6)}`;
+  return dig;
+}
+// O sistema interno gera o link com ?c=... (dados do corretor logado, em base64url)
+function corretorDoLink() {
+  const c = params.get('c');
+  if (!c) return null;
+  try {
+    const bin = atob(c.replace(/-/g, '+').replace(/_/g, '/'));
+    const j = JSON.parse(new TextDecoder().decode(Uint8Array.from(bin, ch => ch.charCodeAt(0))));
+    const nome = String(j.n || '').trim().slice(0, 60);
+    if (!nome) return null;
+    let zap = soDigitos(j.t);
+    if (zap && !zap.startsWith('55')) zap = '55' + zap;
+    return {
+      nome, cargo: String(j.g || 'Corretor de imóveis').slice(0, 60), creci: String(j.r || '').slice(0, 30),
+      telefone: zap ? fmtTel(zap) : MARCA.contato.telefone, whatsapp: zap.length >= 12 ? zap : MARCA.contato.whatsapp,
+    };
+  } catch { return null; }
+}
+const COR = { ...(corretorDoLink() || MARCA.contato), imobiliaria: MARCA.nome };
+const primeiroNome = n => n === MARCA.nome ? MARCA.curto : n.split(' ')[0];
+
+// logo e nome da marca no topo
+{
+  const logo = document.getElementById('logoTopo');
+  logo.src = MARCA.logo; logo.alt = MARCA.nome;
+  document.getElementById('marcaLink').setAttribute('aria-label', MARCA.nome);
+  document.title = `Imóvel ${MARCA.curto}`;
+}
+// Gerar PDF: carrega todas as fotos antes de abrir a janela de impressão ("Salvar como PDF")
+async function gerarPDF() {
+  const b = $('#pdf');
+  b.disabled = true;
+  document.querySelectorAll('img[loading="lazy"]').forEach(i => { i.loading = 'eager'; });
+  await Promise.all([...document.images].filter(i => !i.complete).map(i => new Promise(r => {
+    i.addEventListener('load', r, { once: true }); i.addEventListener('error', r, { once: true }); setTimeout(r, 8000);
+  })));
+  b.disabled = false;
+  print();
+}
+$('#pdf').addEventListener('click', gerarPDF);
+
+/* ---------- código do imóvel ---------- */
 function codigoAtual() {
   const q = params.get('codigo') || params.get('cod');
   const h = location.hash.replace('#', '');
@@ -41,7 +107,7 @@ $('#busca').addEventListener('submit', e => {
   e.preventDefault();
   const c = $('#cod').value.trim().toUpperCase().replace(/[^A-Z0-9-]/g, '');
   if (!c) return;
-  if (/^https?:$/.test(location.protocol) && !/claude/.test(location.hostname)) location.search = '?codigo=' + c;
+  if (/^https?:$/.test(location.protocol) && !/claude/.test(location.hostname)) { params.set('codigo', c); location.search = params.toString(); }
   else { location.hash = c; carregar(); }
 });
 addEventListener('hashchange', () => carregar());
@@ -56,32 +122,44 @@ async function carregar() {
     return;
   }
   try {
-    const r = await fetch(`dados/${cod}.json`, { cache: 'no-cache' });
-    if (!r.ok) throw new Error('nao-encontrado');
-    render(await r.json());
+    render(await buscarDados(cod));
   } catch (e) {
-    const zap = `https://wa.me/${CORRETOR.whatsapp}?text=${encodeURIComponent(`Olá, Gabriel! Tenho interesse no imóvel ${cod}.`)}`;
+    const zap = `https://wa.me/${COR.whatsapp}?text=${encodeURIComponent(`Olá, ${primeiroNome(COR.nome)}! Tenho interesse no imóvel ${cod}.`)}`;
     $('#app').innerHTML = `<div class="vazio"><h1>Imóvel ${esc(cod)} ainda não está nesta página</h1>
       <p class="sub">Confira o código. Imóveis recém-cadastrados entram aqui na atualização diária (de madrugada).
-      Enquanto isso, veja o anúncio no site da Téssera ou fale com o corretor.</p>
-      <p class="acoes-vazio"><a class="btn laranja" href="https://www.tessera.imb.br/imovel/${encodeURIComponent(cod)}" target="_blank" rel="noopener">Ver no site da Téssera</a>
-      <a class="btn contorno" href="${zap}" target="_blank" rel="noopener">WhatsApp · ${esc(CORRETOR.nome)}</a></p></div>`;
-    document.title = 'Imóvel não encontrado · Téssera';
+      Enquanto isso, veja o anúncio no site da ${MARCA.curto} ou fale com o corretor.</p>
+      <p class="acoes-vazio"><a class="btn laranja" href="${MARCA.site}/imovel/${encodeURIComponent(cod.toLowerCase())}" target="_blank" rel="noopener">Ver no site da ${MARCA.curto}</a>
+      <a class="btn contorno" href="${zap}" target="_blank" rel="noopener">WhatsApp · ${esc(COR.nome)}</a></p></div>`;
+    document.title = `Imóvel não encontrado · ${MARCA.curto}`;
   }
+}
+
+// Téssera: primeiro os dados copiados do site (sincronização diária), depois o sistema interno.
+// Livin: só o sistema interno (os imóveis da Livin não estão no site da Téssera).
+async function buscarDados(cod) {
+  const fontes = MARCA_ID === 'livin' ? [API_SISTEMA + cod] : [`dados/${cod}.json`, API_SISTEMA + cod];
+  for (const url of fontes) {
+    try {
+      const r = await fetch(url, { cache: 'no-cache' });
+      if (r.ok) return await r.json();
+    } catch { /* tenta a próxima fonte */ }
+  }
+  throw new Error('nao-encontrado');
 }
 
 /* ---------- página ---------- */
 function render(d) {
   marcaGravada = !!d.fotosComMarca;
   fotosDoSite = !!d.fotosRemotas;
-  const v = d.valores, m = d.medidas, c = d.condominio || {}, end = d.endereco, cor = CORRETOR;
+  const v = d.valores, m = d.medidas, c = d.condominio || {}, end = d.endereco, cor = COR;
   const grupos = agrupar(d.fotos);
   const fins = [v.venda && 'venda', v.locacao && 'locacao'].filter(Boolean);
   const finInicial = fins.includes(params.get('finalidade')) ? params.get('finalidade') : fins[0];
   const fachada = d.fotos.find(f => /fachada/i.test(f.legenda)) || d.fotos[d.fotos.length > 1 ? 1 : 0];
-  const zapLink = fin => `https://wa.me/${cor.whatsapp}?text=${encodeURIComponent(`Olá, ${cor.nome.split(' ')[0]}! Tenho interesse ${fin === 'locacao' ? 'em alugar' : fin === 'venda' ? 'em comprar' : 'n'}o imóvel ${d.codigo} (${d.titulo}).`)}`;
+  const zapLink = fin => `https://wa.me/${cor.whatsapp}?text=${encodeURIComponent(`Olá, ${primeiroNome(cor.nome)}! Tenho interesse ${fin === 'locacao' ? 'em alugar' : fin === 'venda' ? 'em comprar' : 'n'}o imóvel ${d.codigo} (${d.titulo}).`)}`;
 
-  document.title = `${d.tipo} ${end.bairro} · ${d.codigo} · Téssera`;
+  document.title = `${d.tipo} ${end.bairro} · ${d.codigo} · ${MARCA.curto}`;
+  $('#pdf').hidden = false;
   $('#onde').innerHTML = `<b>${esc(d.tipo)} · ${esc(end.bairro)}</b>${esc(end.cidade)} · ${esc(end.uf)}`;
 
   const un = m.unidade || 'm²';
@@ -104,7 +182,7 @@ function render(d) {
 
   $('#app').innerHTML = `
   ${d.exemplo ? '<div class="exemplo">Dados e fotos de exemplo, para aprovação do layout</div>' : ''}
-  ${d.indisponivel ? '<div class="exemplo">Este imóvel saiu do site da Téssera e pode não estar mais disponível. Fale com o corretor.</div>' : ''}
+  ${d.indisponivel ? '<div class="exemplo">Este imóvel saiu do site da ${MARCA.curto} e pode não estar mais disponível. Fale com o corretor.</div>' : ''}
   <section class="capa">
     <div class="capa-txt">
       <span class="sobre">${fins.length ? fins.map(f => f === 'venda' ? 'Venda' : 'Locação').join(' · ') : 'Sob consulta'}</span>
@@ -200,18 +278,18 @@ function render(d) {
       <span class="sobre">Fale com o corretor</span>
       <span class="barra"></span>
       <h1>${esc(cor.nome)}</h1>
-      <p>${esc(cor.cargo)} · ${esc(cor.imobiliaria)}</p>
+      <p>${esc(cor.cargo)} · ${esc(cor.imobiliaria)}${cor.creci && cor.creci !== MARCA.creci ? ` · ${esc(cor.creci)}` : ''}</p>
       <a class="tel num" href="tel:+${esc(cor.whatsapp)}">${esc(cor.telefone)}</a>
       <p style="font-size:14px">Visitas, documentação e condições sob consulta com o corretor.</p>
       <div class="btns"><a class="btn laranja" href="${zapLink()}" target="_blank" rel="noopener">${ICONE_ZAP} Agendar visita</a></div>
-      <img src="assets/marca-branca.png" alt="Téssera Negócios Imobiliários">
+      <img src="${MARCA.logoClaro}" alt="${esc(MARCA.nome)}">
       <p class="legal">Imagens e informações sujeitas a alteração sem aviso prévio. Valores de condomínio e IPTU informados pelo proprietário ou administradora.</p>
     </div>
     <div class="fim-foto"><img src="${esc(fachada.src)}" alt=""></div>
   </section>
   <footer class="band"><div class="wrap">
     <span><b>${esc(cor.nome)}</b> · ${esc(cor.telefone)}</span>
-    <span>${esc(cor.imobiliaria)} · ${esc(cor.creci)} · Londrina/PR</span>
+    <span>${[cor.creci && cor.creci !== MARCA.creci ? `${cor.nome.split(' ')[0]}: ${cor.creci}` : '', MARCA.nome, MARCA.creci, 'Londrina/PR'].filter(Boolean).map(esc).join(' · ')}</span>
   </div></footer>`;
 
   // valores por finalidade
@@ -359,8 +437,8 @@ function fotoBtn(f, i, cod, mais = 0) {
     ${marcaDagua(cod)}${mais ? `<span class="mais">+${plural(mais, 'foto', 'fotos')}</span>` : ''}</button>`;
 }
 // fotos do site já têm o emblema da Téssera no centro: só acrescenta o código no canto
-const marcaDagua = cod => marcaGravada ? '' : fotosDoSite ? `<span class="marca"><span>Téssera · Cód. ${esc(cod)}</span></span>`
-  : `<span class="marca"><img src="assets/marca-branca.png" alt=""><span>Téssera · Cód. ${esc(cod)}</span></span>`;
+const marcaDagua = cod => marcaGravada ? '' : fotosDoSite ? `<span class="marca"><span>${MARCA.curto} · Cód. ${esc(cod)}</span></span>`
+  : `<span class="marca"><img src="${MARCA.logoClaro}" alt=""><span>${MARCA.curto} · Cód. ${esc(cod)}</span></span>`;
 const tempo = km => km <= 1.5 ? `${Math.max(1, Math.round(km / 5 * 60))} min a pé` : `${Math.max(2, Math.round(km / 30 * 60))} min de carro`;
 
 /* ---------- região ---------- */
@@ -385,7 +463,7 @@ function regiaoHTML(d) {
     </div>
         <div class="cats">${grupos.map(([t, l]) => `<div class="cat"><h4><i style="background:${CATS[t].cor}"></i>${CATS[t].nome}</h4><ul>${l.map(p =>
           `<li><span>${esc(p.nome)}${p.categoria ? `<small class="cat-tipo">${esc(p.categoria)}</small>` : ''}</span><b class="num">${n1(p.km)} km<small>${tempo(p.km)}</small></b></li>`).join('')}</ul></div>`).join('')}</div>
-    <p class="aviso">Distâncias em linha reta, aproximadas. Fonte: ${esc(d.fontes?.regiao || 'Téssera')}. <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(d.endereco.lat != null ? d.endereco.lat + ',' + d.endereco.lng : d.regiao.centro ? d.regiao.centro.lat + ',' + d.regiao.centro.lng : `${d.endereco.bairro}, ${d.endereco.cidade} ${d.endereco.uf}`)}" target="_blank" rel="noopener">Ver no mapa</a></p>
+    <p class="aviso">Distâncias em linha reta, aproximadas. Fonte: ${esc(d.fontes?.regiao || MARCA.curto)}. <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(d.endereco.lat != null ? d.endereco.lat + ',' + d.endereco.lng : d.regiao.centro ? d.regiao.centro.lat + ',' + d.regiao.centro.lng : `${d.endereco.bairro}, ${d.endereco.cidade} ${d.endereco.uf}`)}" target="_blank" rel="noopener">Ver no mapa</a></p>
   </section>`;
 }
 
@@ -463,6 +541,8 @@ function iniciarPlanta(p) {
   };
   document.querySelectorAll('[data-vista]').forEach(b => b.onclick = () => { vista = b.dataset.vista; abrir(); });
   if (!window.THREE) $('[data-vista="3d"]').hidden = true;
+  // no PDF a planta sai em 2D (o 3D não imprime)
+  addEventListener('beforeprint', () => { if (vista === '3d') { vista = '2d'; abrir(); } });
   abrir();
 }
 
