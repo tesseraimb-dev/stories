@@ -1,9 +1,9 @@
 {
-  "compra": 5.6619,
-  "venda": 5.6625,
+  "compra": 5.6585,
+  "venda": 5.6591,
   "maxima": null,
   "minima": null,
-  "variacaoPct": -0.2360859070808285,
+  "variacaoPct": -0.29598830141476795,
   "historico": [
     5.8825,
     5.7446,
@@ -24,9 +24,9 @@
     5.7256,
     5.6807,
     5.6759,
-    5.6625
+    5.6591
   ],
-  "atualizadoEm": "2026-12-22T11:08:13-03:00",
+  "atualizadoEm": "2026-12-22T12:09:11-03:00",
   "boletim": "intermediário",
   "fonte": "Banco Central · PTAX intermediário"
 }
