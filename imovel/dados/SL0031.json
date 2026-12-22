@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-11-05",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 2600000,
@@ -62,8 +63,8 @@
   "caracteristicas": {
     "Imóvel": [
       "Escritório",
-      "Halfbath",
-      "Floor ceramic tiles"
+      "Lavabo",
+      "Piso cerâmico"
     ],
     "Condomínio": []
   },
@@ -98,5 +99,119 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Jardim São Jorge, em Londrina/PR. Num raio de 1,5 km há 5 escolas, 3 farmácias e clínicas, 5 mercados e padarias e 4 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.2522,
+      "lng": -51.18999,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Municipal Atanázio Leonel",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.1,
+        "ang": 0.44
+      },
+      {
+        "nome": "Projeto Viva Vida",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": -0.2
+      },
+      {
+        "nome": "Colégio Estadual Professora Roseli Piotto Roehrig",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1,
+        "ang": 0.64
+      },
+      {
+        "nome": "Droga Mais",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 1.2,
+        "ang": 0.95
+      },
+      {
+        "nome": "Unidade Básica de Saúde Doutor  Bruno Piancastelli Filho",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1.4,
+        "ang": 1.44
+      },
+      {
+        "nome": "Farmácia Super Popular",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 1.7,
+        "ang": 2.11
+      },
+      {
+        "nome": "Padaria Souza",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 1.67
+      },
+      {
+        "nome": "Oba Oba Queijos e Iogurtes",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.1,
+        "ang": 1.09
+      },
+      {
+        "nome": "Tonhão Maxi Supermercados",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.2,
+        "ang": 0.96
+      },
+      {
+        "nome": "Parque Cras",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1.1,
+        "ang": 0.98
+      },
+      {
+        "nome": "Praça Alexandre Santoro",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1.2,
+        "ang": 0.54
+      },
+      {
+        "nome": "Praça Máximo Menghini",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1.3,
+        "ang": 0.32
+      },
+      {
+        "nome": "Posto Delta",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.6,
+        "ang": 2.56
+      },
+      {
+        "nome": "Posto Ipiranga",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.8,
+        "ang": 0.58
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.3,
+        "ang": -0.68
+      }
+    ]
+  }
 }

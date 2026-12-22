@@ -57,11 +57,11 @@
   "caracteristicas": {
     "Imóvel": [
       "Churrasqueira",
-      "Sewer",
-      "Water",
-      "Electric energy",
-      "Laundry room",
-      "Backyard"
+      "Rede de esgoto",
+      "Água encanada",
+      "Energia elétrica",
+      "Lavanderia",
+      "Quintal"
     ],
     "Condomínio": []
   },

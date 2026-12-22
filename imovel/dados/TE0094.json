@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2025-04-25",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 3300000,
@@ -101,5 +102,90 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Bairro Rural, em Sertaneja/PR. Num raio de 1,5 km há 3 escolas, 2 farmácias e clínicas, 2 mercados e padarias e 4 opções de lazer e alimentação. Distâncias medidas a partir do centro de Sertaneja.",
+    "centro": {
+      "lat": -23.03676,
+      "lng": -50.8168,
+      "base": "cidade"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Cecilia Meireles",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": 0.95
+      },
+      {
+        "nome": "Escola Estadual Cívico-Militar Professor Antonio Bitonti",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": 1.59
+      },
+      {
+        "nome": "Centro Municipal de Educação Infantil Maria Montessori",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": 1.35
+      },
+      {
+        "nome": "Hospital Municipal",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.1,
+        "ang": 0.06
+      },
+      {
+        "nome": "Centro de Saúde Doutor Waldemar Scardazzi",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": 1.93
+      },
+      {
+        "nome": "Supermercado Dumar",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": 1.87
+      },
+      {
+        "nome": "Parque",
+        "tipo": "lazer",
+        "km": 0.2,
+        "ang": 2.57
+      },
+      {
+        "nome": "Memorial à imigração japonesa 2",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.5,
+        "ang": 1.23
+      },
+      {
+        "nome": "Sertaneja Country Clube",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": 1.18
+      },
+      {
+        "nome": "Sicredi",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.1,
+        "ang": 2.01
+      },
+      {
+        "nome": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.6,
+        "ang": 1.68
+      }
+    ]
+  }
 }

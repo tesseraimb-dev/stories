@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-10-19",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 299000,
@@ -48,11 +49,11 @@
   "caracteristicas": {
     "Imóvel": [
       "Condomínio fechado",
-      "Sewer",
-      "Electric gate",
-      "Water",
-      "Paving",
-      "Electric energy"
+      "Rede de esgoto",
+      "Portão eletrônico",
+      "Água encanada",
+      "Rua asfaltada",
+      "Energia elétrica"
     ],
     "Condomínio": []
   },
@@ -144,5 +145,117 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Marumbi, em Londrina/PR. Num raio de 1,5 km há 2 escolas e 1 mercado ou padaria. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.35014,
+      "lng": -51.20875,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "St. James International School",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.2,
+        "ang": -1.2
+      },
+      {
+        "nome": "Fazenda Escola B",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 1,
+        "ang": -1.78
+      },
+      {
+        "nome": "Fazenda Escola A",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 2,
+        "ang": -1.57
+      },
+      {
+        "nome": "HO Londrina - Hospital de Olhos",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 2.1,
+        "ang": -0.33
+      },
+      {
+        "nome": "Panvel",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 2.2,
+        "ang": -0.38
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 2.3,
+        "ang": -0.43
+      },
+      {
+        "nome": "Sagrado Boulangerie",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": -0.02
+      },
+      {
+        "nome": "Padaria Santa Ana",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 2.2,
+        "ang": -0.4
+      },
+      {
+        "nome": "Carrefour",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 2.5,
+        "ang": -0.42
+      },
+      {
+        "nome": "Parque",
+        "tipo": "lazer",
+        "km": 2,
+        "ang": -0.51
+      },
+      {
+        "nome": "Área de Lazer - Alphaville Londrina 2",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 2.2,
+        "ang": 0.32
+      },
+      {
+        "nome": "Alphaville Londrina Clube",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 2.5,
+        "ang": -0.07
+      },
+      {
+        "nome": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.7,
+        "ang": 1.5
+      },
+      {
+        "nome": "Posto Herrera",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2.4,
+        "ang": -2.15
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.2,
+        "ang": -0.38
+      }
+    ]
+  }
 }

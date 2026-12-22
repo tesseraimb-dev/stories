@@ -51,19 +51,19 @@
   "caracteristicas": {
     "Imóvel": [
       "Condomínio fechado",
-      "Income",
+      "Imóvel com renda",
       "Churrasqueira",
       "Ar-condicionado",
-      "Interphone",
+      "Interfone",
       "Mobiliado",
       "Piscina",
-      "Sewer",
-      "Water",
-      "Electric energy",
-      "Cabinet bedroom",
-      "Cabinet living room",
-      "Cabinet bathroom",
-      "Cabinet kitchen",
+      "Rede de esgoto",
+      "Água encanada",
+      "Energia elétrica",
+      "Armários nos quartos",
+      "Armários na sala",
+      "Armários nos banheiros",
+      "Armários na cozinha",
       "Porcelanato"
     ],
     "Condomínio": []

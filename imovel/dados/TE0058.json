@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2024-05-08",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 75000,
@@ -79,5 +80,117 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Jardim Maria Júlia, em Jataizinho/PR. Num raio de 1,5 km há 7 escolas, 3 farmácias e clínicas, 3 mercados e padarias e 15 opções de lazer e alimentação. Distâncias medidas a partir do centro de Jataizinho.",
+    "centro": {
+      "lat": -23.25781,
+      "lng": -50.97775,
+      "base": "cidade"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Municipal Dom Pedro II",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.1,
+        "ang": -2.6
+      },
+      {
+        "nome": "Colégio Estadual Cívico-Militar Professora Adélia Antunes Lopes",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.2,
+        "ang": -0.92
+      },
+      {
+        "nome": "Colégio Estadual Professor Pedro Viriato Parigot de Souza",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": -1.33
+      },
+      {
+        "nome": "Farmácia Popular",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": -2.4
+      },
+      {
+        "nome": "Farmácias Vale Verde",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": -2.14
+      },
+      {
+        "nome": "Clínica",
+        "tipo": "saude",
+        "km": 1,
+        "ang": -0.49
+      },
+      {
+        "nome": "Supermercado Baza",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.5,
+        "ang": -2.46
+      },
+      {
+        "nome": "Supermercado",
+        "tipo": "compras",
+        "km": 1.2,
+        "ang": 0.13
+      },
+      {
+        "nome": "Jin Jin Wok",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.2,
+        "ang": 1.63
+      },
+      {
+        "nome": "Pizzaria e Pastelaria Madagascar",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": -1.49
+      },
+      {
+        "nome": "Restaurante Uno",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 1.18
+      },
+      {
+        "nome": "Banco do Brasil",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": -2.65
+      },
+      {
+        "nome": "Auto Posto Jatay",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": 3.01
+      },
+      {
+        "nome": "Auto Posto Água Branca",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": 2.88
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 2.1,
+        "ang": 2.99
+      }
+    ]
+  }
 }

@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-10-05",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 15000000,
@@ -47,10 +48,10 @@
   "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
   "caracteristicas": {
     "Imóvel": [
-      "Sewer",
-      "Water",
-      "Paving",
-      "Electric energy"
+      "Rede de esgoto",
+      "Água encanada",
+      "Rua asfaltada",
+      "Energia elétrica"
     ],
     "Condomínio": []
   },
@@ -80,5 +81,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "José Pires de Godoy, em Ibiporã/PR. Num raio de 1,5 km há 6 escolas, 23 farmácias e clínicas, 11 mercados e padarias e 16 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.26055,
+      "lng": -51.04049,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Unidade Polo Karoline Verri Alves e Luan Augusto da Silva",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": 0.94
+      },
+      {
+        "nome": "Escola Municipal Prefeito Mário de Menezes",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": 0.83
+      },
+      {
+        "nome": "CEEBJA Engenheiro Francisco Gutierrez Beltrão",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1,
+        "ang": 2.19
+      },
+      {
+        "nome": "Gastro",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.9,
+        "ang": 2.09
+      },
+      {
+        "nome": "Hospital Santa Terezinha",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 1,
+        "ang": 2.07
+      },
+      {
+        "nome": "Clínica Agnus Dei",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1,
+        "ang": 2.05
+      },
+      {
+        "nome": "Supermercado Supersul",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1,
+        "ang": 1.98
+      },
+      {
+        "nome": "Chaves Atacarejo",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.1,
+        "ang": -2.76
+      },
+      {
+        "nome": "In Natura Produtos Naturais",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.1,
+        "ang": 2.32
+      },
+      {
+        "nome": "Bola Brasil",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": 0
+      },
+      {
+        "nome": "Praça Enedino Mariano da Silva",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 1.07
+      },
+      {
+        "nome": "Bom Bife",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": 1.1
+      },
+      {
+        "nome": "Auto Posto Florida (Petrobras)",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.7,
+        "ang": 1.07
+      },
+      {
+        "nome": "Agência de Correios de Ibiporã",
+        "categoria": "Correios",
+        "tipo": "servicos",
+        "km": 0.9,
+        "ang": 2.12
+      },
+      {
+        "nome": "Banco do Brasil",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 1,
+        "ang": 2.01
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.7,
+        "ang": 2.27
+      }
+    ]
+  }
 }

@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-06-08",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 430000,
@@ -39,10 +40,10 @@
   "avisoDescricao": null,
   "caracteristicas": {
     "Imóvel": [
-      "Electric gate",
-      "Water",
-      "Paving",
-      "Electric energy"
+      "Portão eletrônico",
+      "Água encanada",
+      "Rua asfaltada",
+      "Energia elétrica"
     ],
     "Condomínio": []
   },
@@ -79,5 +80,89 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Porto das Águas, em Porecatu/PR. Num raio de 1,5 km há 6 escolas, 4 farmácias e clínicas e 6 opções de lazer e alimentação. Distâncias medidas a partir do centro de Porecatu.",
+    "centro": {
+      "lat": -22.75372,
+      "lng": -51.37949,
+      "base": "cidade"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Padre Franco Pasini",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.2,
+        "ang": -2.37
+      },
+      {
+        "nome": "Creche",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": -0.83
+      },
+      {
+        "nome": "Colégio Estadual Professor Malvino de Oliveira",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": 0.81
+      },
+      {
+        "nome": "Hospital Municipal",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": 3.03
+      },
+      {
+        "nome": "Clínica",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": -2.01
+      },
+      {
+        "nome": "Praça Padre Calógero Gaziano",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": 1.61
+      },
+      {
+        "nome": "Praça João Paulo I",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.5,
+        "ang": -0.3
+      },
+      {
+        "nome": "Praça Clóvis de Abreu Cardoso",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.5,
+        "ang": 0.76
+      },
+      {
+        "nome": "Banco do Brasil",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.5,
+        "ang": 1.4
+      },
+      {
+        "nome": "Correios",
+        "tipo": "servicos",
+        "km": 0.5,
+        "ang": 1.2
+      },
+      {
+        "nome": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.1,
+        "ang": 1
+      }
+    ]
+  }
 }

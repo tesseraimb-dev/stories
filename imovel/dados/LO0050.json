@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-05-19",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 4900000,
@@ -56,11 +57,11 @@
     "Imóvel": [
       "Sacada",
       "Ar-condicionado",
-      "Breakfast nook",
+      "Copa",
       "Cozinha",
       "Escritório",
-      "Cabinet kitchen",
-      "Floor ceramic tiles"
+      "Armários na cozinha",
+      "Piso cerâmico"
     ],
     "Condomínio": []
   },
@@ -215,5 +216,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Maringá, em Londrina/PR. Num raio de 1,5 km há 11 escolas, 7 farmácias e clínicas, 10 mercados e padarias e 18 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.30499,
+      "lng": -51.17873,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Marista de Londrina",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": -1.96
+      },
+      {
+        "nome": "SESI",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": -2.9
+      },
+      {
+        "nome": "Colégio Estadual Doutor Gabriel Carneiro Martins",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": -2.93
+      },
+      {
+        "nome": "UPA Centro-Oeste (FECHADA)",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": -1.48
+      },
+      {
+        "nome": "Unimed",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 1,
+        "ang": 1.4
+      },
+      {
+        "nome": "Unidade Básica de Saúde Municipal Doutor Carlos da Costa Branco",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1,
+        "ang": -2.75
+      },
+      {
+        "nome": "Mercado Dom Bosco",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 1.64
+      },
+      {
+        "nome": "Atacadão",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.4,
+        "ang": -0.93
+      },
+      {
+        "nome": "Amigão Supermercados",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.5,
+        "ang": 1.51
+      },
+      {
+        "nome": "O Casarão",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.5,
+        "ang": 1.39
+      },
+      {
+        "nome": "Praça Gomes de Souza",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.7,
+        "ang": -1.15
+      },
+      {
+        "nome": "Praça Francisca Rodrigues do Amaral",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.8,
+        "ang": -1.15
+      },
+      {
+        "nome": "Ipiranga",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.1,
+        "ang": -1.85
+      },
+      {
+        "nome": "Posto Shangri-lá",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.6,
+        "ang": -0.63
+      },
+      {
+        "nome": "Itaú",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.7,
+        "ang": -2.47
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 1.7,
+        "ang": 0.53
+      }
+    ]
+  }
 }

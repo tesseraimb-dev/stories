@@ -64,19 +64,18 @@
   "caracteristicas": {
     "Imóvel": [
       "Condomínio fechado",
-      "Exchange",
-      "Income",
+      "Imóvel com renda",
       "Churrasqueira",
-      "Interphone",
+      "Interfone",
       "Piscina",
-      "Sewer",
-      "Electric gate",
-      "Water",
-      "Paving",
-      "Electric energy",
+      "Rede de esgoto",
+      "Portão eletrônico",
+      "Água encanada",
+      "Rua asfaltada",
+      "Energia elétrica",
       "Cozinha",
-      "Laundry room br",
-      "Halfbath",
+      "Lavanderia",
+      "Lavabo",
       "Aceita pet"
     ],
     "Condomínio": []

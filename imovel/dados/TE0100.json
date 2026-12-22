@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2025-12-05",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 6000000,
@@ -50,7 +51,7 @@
   "avisoDescricao": "Entre em contato para mais informações e visitas! Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
   "caracteristicas": {
     "Imóvel": [
-      "Income"
+      "Imóvel com renda"
     ],
     "Condomínio": []
   },
@@ -75,5 +76,76 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Jardim Progesso I, em Rondon/PR. Num raio de 1,5 km há 2 escolas, 1 farmácia ou clínica e 10 opções de lazer e alimentação. Distâncias medidas a partir do centro de Rondon.",
+    "centro": {
+      "lat": -23.41718,
+      "lng": -52.77222,
+      "base": "cidade"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Cívico-Militar Castro Alves",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": 2.44
+      },
+      {
+        "nome": "Colégio Estadual Almirante Barroso",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": 2.26
+      },
+      {
+        "nome": "RondoFarma.",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.2,
+        "ang": -0.63
+      },
+      {
+        "nome": "Av. Brasil.",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": -0.7
+      },
+      {
+        "nome": "Praça Av. Espanha.",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": -0.23
+      },
+      {
+        "nome": "Praça Rondon",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": 2.76
+      },
+      {
+        "nome": "Itaú",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.2,
+        "ang": -0.66
+      },
+      {
+        "nome": "Correios",
+        "tipo": "servicos",
+        "km": 0.3,
+        "ang": -0.38
+      },
+      {
+        "nome": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.3,
+        "ang": -0.58
+      }
+    ]
+  }
 }

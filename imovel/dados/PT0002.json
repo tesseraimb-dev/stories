@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2024-10-01",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": null,
@@ -50,12 +51,12 @@
   "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
   "caracteristicas": {
     "Imóvel": [
-      "Mezzanine",
-      "Breakfast nook",
+      "Mezanino",
+      "Copa",
       "Escritório",
-      "Halfbath",
-      "Cabinet office",
-      "Floor ceramic tiles"
+      "Lavabo",
+      "Armários no escritório",
+      "Piso cerâmico"
     ],
     "Condomínio": []
   },
@@ -160,5 +161,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Igapó, em Londrina/PR. Num raio de 1,5 km há 10 escolas, 13 farmácias e clínicas, 9 mercados e padarias e 11 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.32781,
+      "lng": -51.17323,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Universitário",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": -1.61
+      },
+      {
+        "nome": "Colégio Estadual José de Anchieta",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": -0.8
+      },
+      {
+        "nome": "Faculdade Arthur Thomas",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1,
+        "ang": -2.29
+      },
+      {
+        "nome": "Unidade Básica de Saúde Pastor Ivo Luiz de Souza",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": 1.33
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": 2.51
+      },
+      {
+        "nome": "Uniort.e",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": 0.79
+      },
+      {
+        "nome": "Angeloni",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.2,
+        "ang": 2.48
+      },
+      {
+        "nome": "Aurora Shopping Londrina",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.5,
+        "ang": 2.89
+      },
+      {
+        "nome": "Panetteria Palhano",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": 2.28
+      },
+      {
+        "nome": "Parque Igapó 2",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": 2.52
+      },
+      {
+        "nome": "Café Mojo",
+        "categoria": "Café",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": -3.06
+      },
+      {
+        "nome": "Aterro do Lago Igapó",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.8,
+        "ang": -2.51
+      },
+      {
+        "nome": "Auto Posto Palhano",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.6,
+        "ang": 2.54
+      },
+      {
+        "nome": "Bradesco",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 1.4,
+        "ang": -1
+      },
+      {
+        "nome": "Shell",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.5,
+        "ang": -1.37
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 1.2,
+        "ang": -2.51
+      }
+    ]
+  }
 }

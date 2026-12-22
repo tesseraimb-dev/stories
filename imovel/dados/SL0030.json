@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-09-09",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": null,
@@ -81,9 +82,9 @@
   "caracteristicas": {
     "Imóvel": [
       "Ar-condicionado",
-      "Mezzanine",
-      "Cabinet kitchen",
-      "Floor granite",
+      "Mezanino",
+      "Armários na cozinha",
+      "Piso de granito",
       "Piso laminado"
     ],
     "Condomínio": []
@@ -279,5 +280,97 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Vitória, em Londrina/PR. Num raio de 1,5 km há 6 escolas, 2 farmácias e clínicas e 1 opção de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.38603,
+      "lng": -51.12295,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Centro Municipal de Educação Infantil Pastor Francisco Seixas",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": -2.26
+      },
+      {
+        "nome": "Colégio Estadual Cívico-Militar Thiago Terra",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": -2.29
+      },
+      {
+        "nome": "Escola Municipal Professora Tereza Canhadas Bertan",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": 2.94
+      },
+      {
+        "nome": "Unidade Básica de Saúde Orlando Cestari",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.7,
+        "ang": 3.06
+      },
+      {
+        "nome": "Unidade Básica de Saúde João Turetta",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1.5,
+        "ang": 2.95
+      },
+      {
+        "nome": "Unidade Básica de Saúde W. K. Kellogg",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1.8,
+        "ang": -2.32
+      },
+      {
+        "nome": "Supermercados Superhora",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.8,
+        "ang": -2.28
+      },
+      {
+        "nome": "Parque",
+        "tipo": "lazer",
+        "km": 1.3,
+        "ang": -2.81
+      },
+      {
+        "nome": "The Yellow Deli",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 1.7,
+        "ang": -0.45
+      },
+      {
+        "nome": "Sabo Sul Restaurante",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 1.9,
+        "ang": -2.25
+      },
+      {
+        "nome": "Posto Ouro Branco",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2.5,
+        "ang": -2.33
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.7,
+        "ang": 3.08
+      }
+    ]
+  }
 }

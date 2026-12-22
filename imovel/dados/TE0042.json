@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2023-09-27",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 480000,
@@ -67,5 +68,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Cepil, em Ibiporã/PR. Num raio de 1,5 km há 9 escolas, 28 farmácias e clínicas, 15 mercados e padarias e 20 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.26579,
+      "lng": -51.04423,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "CEEBJA Engenheiro Francisco Gutierrez Beltrão",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": 2.27
+      },
+      {
+        "nome": "Centro Tecnológico do Trabalhador",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": 1.99
+      },
+      {
+        "nome": "Colégio Estadual Unidade Polo Karoline Verri Alves e Luan Augusto da Silva",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": -0.37
+      },
+      {
+        "nome": "Gastro",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.2,
+        "ang": 1.87
+      },
+      {
+        "nome": "Hospital Santa Terezinha",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": 1.87
+      },
+      {
+        "nome": "Clínica Agnus Dei",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": 1.83
+      },
+      {
+        "nome": "Supermercado Supersul",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 1.62
+      },
+      {
+        "nome": "In Natura Produtos Naturais",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.4,
+        "ang": 2.63
+      },
+      {
+        "nome": "Panificadora e Confeitaria Cia do Pão",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.4,
+        "ang": 1.63
+      },
+      {
+        "nome": "Lá Em Minas Restaurante",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.2,
+        "ang": 2.91
+      },
+      {
+        "nome": "Rafa's Pastelaria e Restaurante",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 1.68
+      },
+      {
+        "nome": "Point Vita - Vitamina e sucos Natural",
+        "categoria": "Café",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 1.52
+      },
+      {
+        "nome": "Agência de Correios de Ibiporã",
+        "categoria": "Correios",
+        "tipo": "servicos",
+        "km": 0.2,
+        "ang": 2.03
+      },
+      {
+        "nome": "Banco do Brasil",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.3,
+        "ang": 1.72
+      },
+      {
+        "nome": "Auto Posto Ibiporã",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.3,
+        "ang": 1.51
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.5,
+        "ang": -3.11
+      }
+    ]
+  }
 }

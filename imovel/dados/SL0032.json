@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-11-06",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": null,
@@ -82,5 +83,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Kennedy, em Londrina/PR. Num raio de 1,5 km há 9 escolas, 4 farmácias e clínicas, 3 mercados e padarias e 2 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.29535,
+      "lng": -51.15892,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Centro Estadual de Educação Básica de Jovens e Adultos Herbert de Souza",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": 2.88
+      },
+      {
+        "nome": "UNOPAR - Universidade Norte do Paraná",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": -3.08
+      },
+      {
+        "nome": "Colégio Estadual Benjamim Constant",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": 1.44
+      },
+      {
+        "nome": "Unidade Básica de Saúde Doutor Ody Silveira",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": 0.79
+      },
+      {
+        "nome": "Unidade Básica de Saúde Luiz Maques de Mendonça",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1.2,
+        "ang": 2.65
+      },
+      {
+        "nome": "Unidade Básica de Saúde Doutor Newton Leopoldo da Câmara",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1.4,
+        "ang": 0.23
+      },
+      {
+        "nome": "Supermercados Viscardi",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": 2.12
+      },
+      {
+        "nome": "Londrina Norte Shopping",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 1.2,
+        "ang": -1
+      },
+      {
+        "nome": "Viscardi",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.5,
+        "ang": 2.35
+      },
+      {
+        "nome": "Praça Rocha Pombo",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1.5,
+        "ang": 1.62
+      },
+      {
+        "nome": "Praça Jorge Jobim",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1.5,
+        "ang": -3.01
+      },
+      {
+        "nome": "Estádio do Café",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 1.5,
+        "ang": -1.96
+      },
+      {
+        "nome": "Shell",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.5,
+        "ang": -0.52
+      },
+      {
+        "nome": "Auto Posto Vitória",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.6,
+        "ang": 2.39
+      },
+      {
+        "nome": "BR;Petrobras",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.5,
+        "ang": -2.88
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 1.1,
+        "ang": 2.39
+      }
+    ]
+  }
 }

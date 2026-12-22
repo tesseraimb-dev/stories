@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2023-12-05",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 313500,
@@ -39,11 +40,11 @@
   "avisoDescricao": "Agende já sua visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!",
   "caracteristicas": {
     "Imóvel": [
-      "Income",
-      "Coastal",
-      "Seafront",
-      "Beach",
-      "Sea view"
+      "Imóvel com renda",
+      "Litoral",
+      "Frente para o mar",
+      "Praia",
+      "Vista para o mar"
     ],
     "Condomínio": []
   },
@@ -68,5 +69,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Residencial Granville, em Ibiporã/PR. Num raio de 1,5 km há 8 escolas, 31 farmácias e clínicas, 17 mercados e padarias e 15 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.26663,
+      "lng": -51.0576,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Olavo Bilac",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": 0.6
+      },
+      {
+        "nome": "Colégio Ética",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": -2.08
+      },
+      {
+        "nome": "Colégio Estadual Cívico-Militar Basílio de Lucca",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": -1.7
+      },
+      {
+        "nome": "Hospital Cristo Rei",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": 0.84
+      },
+      {
+        "nome": "UPA 24 horas",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": -1.66
+      },
+      {
+        "nome": "Farmácia Drogamais",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.7,
+        "ang": -0.34
+      },
+      {
+        "nome": "Mercearia Estoril",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": -1.49
+      },
+      {
+        "nome": "Supersul",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.5,
+        "ang": 1.89
+      },
+      {
+        "nome": "Bakoffe Padaria e Cafeteria",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": 0.23
+      },
+      {
+        "nome": "Restaurante Souza Naves",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": 0.34
+      },
+      {
+        "nome": "Praça Jacob Casagrande",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": 1.82
+      },
+      {
+        "nome": "Pizza House - Casa D'Itália Pizzaria",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": 0.07
+      },
+      {
+        "nome": "Auto Posto Souza Naves",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.3,
+        "ang": 0
+      },
+      {
+        "nome": "Auto Posto San Domingo",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.8,
+        "ang": -0.42
+      },
+      {
+        "nome": "Auto Posto Zapa",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.8,
+        "ang": 1.38
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.5,
+        "ang": 1.97
+      }
+    ]
+  }
 }

@@ -60,16 +60,15 @@
   "caracteristicas": {
     "Imóvel": [
       "Condomínio fechado",
-      "Income",
+      "Imóvel com renda",
       "Churrasqueira",
       "Piscina",
-      "Sewer",
-      "Water",
-      "Electric energy",
+      "Rede de esgoto",
+      "Água encanada",
+      "Energia elétrica",
       "Cozinha",
-      "Laundry room",
-      "Laundry room br",
-      "Backyard"
+      "Lavanderia",
+      "Quintal"
     ],
     "Condomínio": []
   },

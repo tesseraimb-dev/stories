@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-10-12",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 2500000,
@@ -41,10 +42,10 @@
   "avisoDescricao": "Área total do terreno: 960 m² Área construída: 400 m² Poço artesiano Excelente localização, com grande potencial comercial e visibilidade às margens da rodovia. Ideal para restaurante, empreendimento comercial ou outros negócios.",
   "caracteristicas": {
     "Imóvel": [
-      "Income",
-      "Breakfast nook",
+      "Imóvel com renda",
+      "Copa",
       "Cozinha",
-      "Cabinet kitchen"
+      "Armários na cozinha"
     ],
     "Condomínio": []
   },
@@ -99,5 +100,90 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Jataizinho, em Jataizinho/PR. Num raio de 1,5 km há 3 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.27318,
+      "lng": -50.96508,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "APAE-Associação de Pais e Amigos dos Excepcionais",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.6,
+        "ang": -2.19
+      },
+      {
+        "nome": "Colégio Estadual Cívico-Militar Professora Adélia Antunes Lopes",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 2.2,
+        "ang": -2.15
+      },
+      {
+        "nome": "Escola Municipal Dom Pedro II",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 2.2,
+        "ang": -2.23
+      },
+      {
+        "nome": "Clínica",
+        "tipo": "saude",
+        "km": 2.2,
+        "ang": -1.75
+      },
+      {
+        "nome": "Supermercado",
+        "tipo": "compras",
+        "km": 1.6,
+        "ang": -1.52
+      },
+      {
+        "nome": "Restaurante e Lanchonete Catarina III",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.5,
+        "ang": -2.01
+      },
+      {
+        "nome": "Água Branca - Restaurante & Centro de Eventos",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 1.5,
+        "ang": 0.87
+      },
+      {
+        "nome": "Restaurante Uno",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 1.9,
+        "ang": -2.26
+      },
+      {
+        "nome": "Auto Posto Euro",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.5,
+        "ang": -2.04
+      },
+      {
+        "nome": "Auto Posto Água Branca",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2.3,
+        "ang": -2.37
+      },
+      {
+        "nome": "Auto Posto Jatay",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 2.3,
+        "ang": -2.35
+      }
+    ]
+  }
 }

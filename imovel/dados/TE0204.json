@@ -48,10 +48,10 @@
   "avisoDescricao": null,
   "caracteristicas": {
     "Imóvel": [
-      "Income",
-      "Sewer",
-      "Water",
-      "Electric energy"
+      "Imóvel com renda",
+      "Rede de esgoto",
+      "Água encanada",
+      "Energia elétrica"
     ],
     "Condomínio": []
   },

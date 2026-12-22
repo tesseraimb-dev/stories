@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-05-19",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 1300000,
@@ -45,7 +46,7 @@
   "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
   "caracteristicas": {
     "Imóvel": [
-      "Water"
+      "Água encanada"
     ],
     "Condomínio": []
   },
@@ -65,5 +66,119 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Paulista, em Londrina/PR. Num raio de 1,5 km há 6 escolas. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.33658,
+      "lng": -51.21464,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Municipal Ruth Ferreira de Souza",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": -2.01
+      },
+      {
+        "nome": "Fazenda Escola B",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": 0.92
+      },
+      {
+        "nome": "St. James International School",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.5,
+        "ang": 1.08
+      },
+      {
+        "nome": "Unidade Básica de Saúde Municipal Avelino Vieira",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 1.7,
+        "ang": -2.16
+      },
+      {
+        "nome": "Farmácia Escola",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 2.4,
+        "ang": -0.54
+      },
+      {
+        "nome": "Ambulatório do Hospital das Clínicas",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 2.4,
+        "ang": -0.59
+      },
+      {
+        "nome": "Mercado do Paraiba",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 1.6,
+        "ang": -2.42
+      },
+      {
+        "nome": "Sagrado Boulangerie",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 2,
+        "ang": 0.86
+      },
+      {
+        "nome": "Topiaria da UEL",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1.9,
+        "ang": -0.63
+      },
+      {
+        "nome": "Restaurante Universitário",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 1.9,
+        "ang": -0.77
+      },
+      {
+        "nome": "Praça Memorial da América Latina",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 2.1,
+        "ang": -0.57
+      },
+      {
+        "nome": "Posto Herrera",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.9,
+        "ang": -2.53
+      },
+      {
+        "nome": "Posto Cid",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.9,
+        "ang": -1.61
+      },
+      {
+        "nome": "Banco do Brasil",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 2,
+        "ang": -0.72
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 1.6,
+        "ang": 1.06
+      }
+    ]
+  }
 }

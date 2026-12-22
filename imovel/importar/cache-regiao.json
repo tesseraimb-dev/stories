@@ -603,6 +603,248 @@
    }
   ]
  },
+ "Andrade|Londrina|PR": {
+  "sobre": "Andrade, em Londrina/PR. Num raio de 1,5 km há 10 escolas, 10 farmácias e clínicas, 7 mercados e padarias e 16 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.32601,
+   "lng": -51.17722,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "Colégio Universitário",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.4,
+    "ang": -0.48
+   },
+   {
+    "nome": "Escola Municipal Norman Prochet",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.8,
+    "ang": 0.71
+   },
+   {
+    "nome": "Maxi Global School",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 1,
+    "ang": -1.59
+   },
+   {
+    "nome": "Droga Raia",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.5,
+    "ang": 1.67
+   },
+   {
+    "nome": "Hospital Araucária de Londrina",
+    "categoria": "Hospital",
+    "tipo": "saude",
+    "km": 0.7,
+    "ang": -2.53
+   },
+   {
+    "nome": "Unidade Básica de Saúde Pastor Ivo Luiz de Souza",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 0.7,
+    "ang": 0.84
+   },
+   {
+    "nome": "Aurora Shopping Londrina",
+    "categoria": "Shopping",
+    "tipo": "compras",
+    "km": 0.3,
+    "ang": 1.78
+   },
+   {
+    "nome": "Angeloni",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.4,
+    "ang": 0.93
+   },
+   {
+    "nome": "Panetteria Palhano",
+    "categoria": "Padaria",
+    "tipo": "compras",
+    "km": 0.8,
+    "ang": 1.66
+   },
+   {
+    "nome": "Café Mojo",
+    "categoria": "Café",
+    "tipo": "lazer",
+    "km": 0.2,
+    "ang": 1.72
+   },
+   {
+    "nome": "Praça Prefeito Goichi",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.3,
+    "ang": -0.55
+   },
+   {
+    "nome": "Praça Landulfo Mendes de Souza",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.6,
+    "ang": -1.05
+   },
+   {
+    "nome": "Auto Posto Ecos",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 1,
+    "ang": -0.34
+   },
+   {
+    "nome": "Caixa Econômica Federal",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 1.3,
+    "ang": 0.81
+   },
+   {
+    "nome": "Bradesco",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 1.5,
+    "ang": -0.7
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 0.7,
+    "ang": 1.59
+   }
+  ]
+ },
+ "Angelo Maggi|Ibiporã|PR": {
+  "sobre": "Angelo Maggi, em Ibiporã/PR. Num raio de 1,5 km há 4 escolas, 9 farmácias e clínicas, 8 mercados e padarias e 8 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.25485,
+   "lng": -51.04939,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "Colégio Estadual Teothônio Brandão Vilela",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.3,
+    "ang": 1.62
+   },
+   {
+    "nome": "Escola Municipal Professora Maria Inês Rodrigues de Mello",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.3,
+    "ang": 1.87
+   },
+   {
+    "nome": "Colégio Estadual Cívico-Militar Basílio de Lucca",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 1.1,
+    "ang": 2.61
+   },
+   {
+    "nome": "Farmácia Drogamais",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 1.1,
+    "ang": 1.71
+   },
+   {
+    "nome": "Unidade Basica de Saúde Doutor Antonio Carlos Gomes",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 1.1,
+    "ang": 2.84
+   },
+   {
+    "nome": "Clínica e Cirurgia Geral - Doutor Walter Hugo Barreto de Pinho Tavares",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 1.3,
+    "ang": 1.54
+   },
+   {
+    "nome": "Chaves Atacarejo",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.2,
+    "ang": 2.04
+   },
+   {
+    "nome": "Panificadora Suprema",
+    "categoria": "Padaria",
+    "tipo": "compras",
+    "km": 0.2,
+    "ang": 2.08
+   },
+   {
+    "nome": "Almeida Supermercados",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.9,
+    "ang": 1.76
+   },
+   {
+    "nome": "Ginásio Municipal Gnnan",
+    "categoria": "Centro esportivo",
+    "tipo": "lazer",
+    "km": 0.3,
+    "ang": 1.79
+   },
+   {
+    "nome": "Praça Jardim Cinquentenário",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.4,
+    "ang": -2.7
+   },
+   {
+    "nome": "Praça Jardim Canaã",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.4,
+    "ang": -1.93
+   },
+   {
+    "nome": "Auto Posto San Domingo",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 1,
+    "ang": 1.7
+   },
+   {
+    "nome": "Auto Posto Souza Naves",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 1.4,
+    "ang": 1.96
+   },
+   {
+    "nome": "Agência de Correios de Ibiporã",
+    "categoria": "Correios",
+    "tipo": "servicos",
+    "km": 1.5,
+    "ang": 1.29
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 0.1,
+    "ang": 3.12
+   }
+  ]
+ },
  "Antares|Londrina|PR": {
   "sobre": "Antares, em Londrina/PR. Num raio de 1,5 km há 11 escolas, 11 farmácias e clínicas, 12 mercados e padarias e 21 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
   "centro": {
@@ -963,6 +1205,91 @@
     "tipo": "transporte",
     "km": 0.6,
     "ang": -2.35
+   }
+  ]
+ },
+ "Bairro Rural|Sertaneja|PR": {
+  "sobre": "Bairro Rural, em Sertaneja/PR. Num raio de 1,5 km há 3 escolas, 2 farmácias e clínicas, 2 mercados e padarias e 4 opções de lazer e alimentação. Distâncias medidas a partir do centro de Sertaneja.",
+  "centro": {
+   "lat": -23.03676,
+   "lng": -50.8168,
+   "base": "cidade"
+  },
+  "proximidades": [
+   {
+    "nome": "Colégio Estadual Cecilia Meireles",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.3,
+    "ang": 0.95
+   },
+   {
+    "nome": "Escola Estadual Cívico-Militar Professor Antonio Bitonti",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.5,
+    "ang": 1.59
+   },
+   {
+    "nome": "Centro Municipal de Educação Infantil Maria Montessori",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.6,
+    "ang": 1.35
+   },
+   {
+    "nome": "Hospital Municipal",
+    "categoria": "Hospital",
+    "tipo": "saude",
+    "km": 0.1,
+    "ang": 0.06
+   },
+   {
+    "nome": "Centro de Saúde Doutor Waldemar Scardazzi",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 0.6,
+    "ang": 1.93
+   },
+   {
+    "nome": "Supermercado Dumar",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.7,
+    "ang": 1.87
+   },
+   {
+    "nome": "Parque",
+    "tipo": "lazer",
+    "km": 0.2,
+    "ang": 2.57
+   },
+   {
+    "nome": "Memorial à imigração japonesa 2",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.5,
+    "ang": 1.23
+   },
+   {
+    "nome": "Sertaneja Country Clube",
+    "categoria": "Centro esportivo",
+    "tipo": "lazer",
+    "km": 0.6,
+    "ang": 1.18
+   },
+   {
+    "nome": "Sicredi",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.1,
+    "ang": 2.01
+   },
+   {
+    "nome": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 0.6,
+    "ang": 1.68
    }
   ]
  },
@@ -2680,6 +3007,127 @@
    }
   ]
  },
+ "Cepil|Ibiporã|PR": {
+  "sobre": "Cepil, em Ibiporã/PR. Num raio de 1,5 km há 9 escolas, 28 farmácias e clínicas, 15 mercados e padarias e 20 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.26579,
+   "lng": -51.04423,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "CEEBJA Engenheiro Francisco Gutierrez Beltrão",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.3,
+    "ang": 2.27
+   },
+   {
+    "nome": "Centro Tecnológico do Trabalhador",
+    "categoria": "Faculdade",
+    "tipo": "educacao",
+    "km": 0.6,
+    "ang": 1.99
+   },
+   {
+    "nome": "Colégio Estadual Unidade Polo Karoline Verri Alves e Luan Augusto da Silva",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.7,
+    "ang": -0.37
+   },
+   {
+    "nome": "Gastro",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 0.2,
+    "ang": 1.87
+   },
+   {
+    "nome": "Hospital Santa Terezinha",
+    "categoria": "Hospital",
+    "tipo": "saude",
+    "km": 0.3,
+    "ang": 1.87
+   },
+   {
+    "nome": "Clínica Agnus Dei",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 0.3,
+    "ang": 1.83
+   },
+   {
+    "nome": "Supermercado Supersul",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.3,
+    "ang": 1.62
+   },
+   {
+    "nome": "In Natura Produtos Naturais",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.4,
+    "ang": 2.63
+   },
+   {
+    "nome": "Panificadora e Confeitaria Cia do Pão",
+    "categoria": "Padaria",
+    "tipo": "compras",
+    "km": 0.4,
+    "ang": 1.63
+   },
+   {
+    "nome": "Lá Em Minas Restaurante",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 0.2,
+    "ang": 2.91
+   },
+   {
+    "nome": "Rafa's Pastelaria e Restaurante",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 0.3,
+    "ang": 1.68
+   },
+   {
+    "nome": "Point Vita - Vitamina e sucos Natural",
+    "categoria": "Café",
+    "tipo": "lazer",
+    "km": 0.3,
+    "ang": 1.52
+   },
+   {
+    "nome": "Agência de Correios de Ibiporã",
+    "categoria": "Correios",
+    "tipo": "servicos",
+    "km": 0.2,
+    "ang": 2.03
+   },
+   {
+    "nome": "Banco do Brasil",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.3,
+    "ang": 1.72
+   },
+   {
+    "nome": "Auto Posto Ibiporã",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 0.3,
+    "ang": 1.51
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 0.5,
+    "ang": -3.11
+   }
+  ]
+ },
  "Cidade Industrial II|Londrina|PR": {
   "sobre": "Cidade Industrial II, em Londrina/PR. Num raio de 1,5 km há 1 opção de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
   "centro": {
@@ -3719,6 +4167,127 @@
    }
   ]
  },
+ "Condomínio Horizontal Marajoara|Ibiporã|PR": {
+  "sobre": "Condomínio Horizontal Marajoara, em Ibiporã/PR. Num raio de 1,5 km há 10 escolas, 29 farmácias e clínicas, 17 mercados e padarias e 21 opções de lazer e alimentação. Distâncias medidas a partir do centro de Ibiporã.",
+  "centro": {
+   "lat": -23.26841,
+   "lng": -51.04759,
+   "base": "cidade"
+  },
+  "proximidades": [
+   {
+    "nome": "CEEBJA Engenheiro Francisco Gutierrez Beltrão",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.1,
+    "ang": -0.29
+   },
+   {
+    "nome": "Centro Tecnológico do Trabalhador",
+    "categoria": "Faculdade",
+    "tipo": "educacao",
+    "km": 0.3,
+    "ang": 1.31
+   },
+   {
+    "nome": "Escola Municipal Aldivina Moreira de Paula",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.9,
+    "ang": 1.29
+   },
+   {
+    "nome": "Farmacias DrogaMais",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.1,
+    "ang": 2.34
+   },
+   {
+    "nome": "Drgarias - Ultra Popular",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.1,
+    "ang": 2.24
+   },
+   {
+    "nome": "Mauri Farma",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.2,
+    "ang": 3.02
+   },
+   {
+    "nome": "In Natura Produtos Naturais",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.1,
+    "ang": -1.59
+   },
+   {
+    "nome": "Shopping Terra Bonita",
+    "categoria": "Shopping",
+    "tipo": "compras",
+    "km": 0.2,
+    "ang": 2.33
+   },
+   {
+    "nome": "Supermercado Supersul",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.3,
+    "ang": 0.11
+   },
+   {
+    "nome": "Praça Pio XII",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.1,
+    "ang": -2.54
+   },
+   {
+    "nome": "Praça Diogo Moya Garcia",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.3,
+    "ang": 2.37
+   },
+   {
+    "nome": "Rafa's Pastelaria e Restaurante",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 0.3,
+    "ang": 0.16
+   },
+   {
+    "nome": "Caixa Econômica Federal",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.2,
+    "ang": 2.13
+   },
+   {
+    "nome": "Itaú",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.2,
+    "ang": 0.43
+   },
+   {
+    "nome": "Agência de Correios de Ibiporã",
+    "categoria": "Correios",
+    "tipo": "servicos",
+    "km": 0.2,
+    "ang": -0.3
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 0.1,
+    "ang": 0.73
+   }
+  ]
+ },
  "Condomínio Laguna Málaga|Londrina|PR": {
   "sobre": "Condomínio Laguna Málaga, em Londrina/PR. Num raio de 1,5 km há 11 escolas, 20 farmácias e clínicas, 20 mercados e padarias e 29 opções de lazer e alimentação. Distâncias medidas a partir do centro de Londrina.",
   "centro": {
@@ -4200,6 +4769,127 @@
     "tipo": "transporte",
     "km": 0.3,
     "ang": 1.67
+   }
+  ]
+ },
+ "Conjunto Habitacional Champagnat|Londrina|PR": {
+  "sobre": "Conjunto Habitacional Champagnat, em Londrina/PR. Num raio de 1,5 km há 9 escolas, 22 farmácias e clínicas, 18 mercados e padarias e 25 opções de lazer e alimentação. Distâncias medidas a partir do centro de Londrina.",
+  "centro": {
+   "lat": -23.31129,
+   "lng": -51.1595,
+   "base": "cidade"
+  },
+  "proximidades": [
+   {
+    "nome": "CINATEC Centro Iintegrado de  Aperfeiçoamento Técnico",
+    "categoria": "Faculdade",
+    "tipo": "educacao",
+    "km": 0.5,
+    "ang": -1.59
+   },
+   {
+    "nome": "Sesc Londrina",
+    "categoria": "Universidade",
+    "tipo": "educacao",
+    "km": 0.7,
+    "ang": -2.49
+   },
+   {
+    "nome": "SENAI Londrina",
+    "categoria": "Universidade",
+    "tipo": "educacao",
+    "km": 0.8,
+    "ang": -1.58
+   },
+   {
+    "nome": "Farmácias Vale Verde",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.5,
+    "ang": -2.12
+   },
+   {
+    "nome": "Nissei",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.5,
+    "ang": 1.2
+   },
+   {
+    "nome": "Pronto Atendimento Infantil - PAI",
+    "categoria": "Hospital",
+    "tipo": "saude",
+    "km": 0.5,
+    "ang": -0.72
+   },
+   {
+    "nome": "Shopping Royal Plaza",
+    "categoria": "Shopping",
+    "tipo": "compras",
+    "km": 0.3,
+    "ang": 0.08
+   },
+   {
+    "nome": "Tower Shopping",
+    "categoria": "Shopping",
+    "tipo": "compras",
+    "km": 0.3,
+    "ang": 0.4
+   },
+   {
+    "nome": "Camelódromo de Londrina",
+    "categoria": "Shopping",
+    "tipo": "compras",
+    "km": 0.4,
+    "ang": -0.38
+   },
+   {
+    "nome": "Praça Tomi Nakagawara",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.4,
+    "ang": -0.94
+   },
+   {
+    "nome": "Body by Brazil",
+    "categoria": "Centro esportivo",
+    "tipo": "lazer",
+    "km": 0.4,
+    "ang": 2.27
+   },
+   {
+    "nome": "Restaurante Popular Leonel Brizola",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 0.4,
+    "ang": -2.15
+   },
+   {
+    "nome": "Caixa Econômica Federal",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.1,
+    "ang": 0.58
+   },
+   {
+    "nome": "Bradesco",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.2,
+    "ang": 0.2
+   },
+   {
+    "nome": "Sicoob",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.2,
+    "ang": 0.3
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 0.3,
+    "ang": 2.24
    }
   ]
  },
@@ -4721,6 +5411,30 @@
     "tipo": "transporte",
     "km": 0.3,
     "ang": -1.99
+   }
+  ]
+ },
+ "Esperança|Ibiporã|PR": {
+  "sobre": "Esperança, em Ibiporã/PR. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.20771,
+   "lng": -51.05155,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "Concórdia Country Club",
+    "categoria": "Centro esportivo",
+    "tipo": "lazer",
+    "km": 1.7,
+    "ang": 1.67
+   },
+   {
+    "nome": "Arena Premium",
+    "categoria": "Centro esportivo",
+    "tipo": "lazer",
+    "km": 2.1,
+    "ang": 1.52
    }
   ]
  },
@@ -6373,6 +7087,127 @@
    }
   ]
  },
+ "Igapó|Londrina|PR": {
+  "sobre": "Igapó, em Londrina/PR. Num raio de 1,5 km há 10 escolas, 13 farmácias e clínicas, 9 mercados e padarias e 11 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.32781,
+   "lng": -51.17323,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "Colégio Universitário",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.4,
+    "ang": -1.61
+   },
+   {
+    "nome": "Colégio Estadual José de Anchieta",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.7,
+    "ang": -0.8
+   },
+   {
+    "nome": "Faculdade Arthur Thomas",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 1,
+    "ang": -2.29
+   },
+   {
+    "nome": "Unidade Básica de Saúde Pastor Ivo Luiz de Souza",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 0.4,
+    "ang": 1.33
+   },
+   {
+    "nome": "Droga Raia",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.6,
+    "ang": 2.51
+   },
+   {
+    "nome": "Uniort.e",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 0.8,
+    "ang": 0.79
+   },
+   {
+    "nome": "Angeloni",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.2,
+    "ang": 2.48
+   },
+   {
+    "nome": "Aurora Shopping Londrina",
+    "categoria": "Shopping",
+    "tipo": "compras",
+    "km": 0.5,
+    "ang": 2.89
+   },
+   {
+    "nome": "Panetteria Palhano",
+    "categoria": "Padaria",
+    "tipo": "compras",
+    "km": 0.7,
+    "ang": 2.28
+   },
+   {
+    "nome": "Parque Igapó 2",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.1,
+    "ang": 2.52
+   },
+   {
+    "nome": "Café Mojo",
+    "categoria": "Café",
+    "tipo": "lazer",
+    "km": 0.4,
+    "ang": -3.06
+   },
+   {
+    "nome": "Aterro do Lago Igapó",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.8,
+    "ang": -2.51
+   },
+   {
+    "nome": "Auto Posto Palhano",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 0.6,
+    "ang": 2.54
+   },
+   {
+    "nome": "Bradesco",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 1.4,
+    "ang": -1
+   },
+   {
+    "nome": "Shell",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 1.5,
+    "ang": -1.37
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 1.2,
+    "ang": -2.51
+   }
+  ]
+ },
  "Indústrias Leves|Londrina|PR": {
   "sobre": "Indústrias Leves, em Londrina/PR. Num raio de 1,5 km há 6 escolas, 4 farmácias e clínicas, 1 mercado ou padaria e 1 opção de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
   "centro": {
@@ -7888,6 +8723,310 @@
    }
   ]
  },
+ "Jardim Leblon|Ibiporã|PR": {
+  "sobre": "Jardim Leblon, em Ibiporã/PR. Num raio de 1,5 km há 5 escolas e 3 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.27935,
+   "lng": -51.01873,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "Escola Municipal Nelson João Sperandio",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.4,
+    "ang": 1.23
+   },
+   {
+    "nome": "Centro Municipal de Educação Infantil",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.4,
+    "ang": 1.44
+   },
+   {
+    "nome": "Colégio Estadual Cívico-Militar Ulysses Guimarães",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.8,
+    "ang": -3.08
+   },
+   {
+    "nome": "Centro esportivo",
+    "tipo": "lazer",
+    "km": 0.4,
+    "ang": 1.18
+   },
+   {
+    "nome": "ASMI - Associação dos Servidores Municipais de Ibiporã",
+    "categoria": "Centro esportivo",
+    "tipo": "lazer",
+    "km": 0.8,
+    "ang": -2.16
+   },
+   {
+    "nome": "Bom Bife",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 2.5,
+    "ang": -2.48
+   },
+   {
+    "nome": "Auto Posto San Domingos",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 1.9,
+    "ang": -2.69
+   },
+   {
+    "nome": "Auto Posto Florida (Petrobras)",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 2.4,
+    "ang": -2.48
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 0.1,
+    "ang": 0.58
+   }
+  ]
+ },
+ "Jardim Londrilar|Londrina|PR": {
+  "sobre": "Jardim Londrilar, em Londrina/PR. Num raio de 1,5 km há 9 escolas, 22 farmácias e clínicas, 18 mercados e padarias e 25 opções de lazer e alimentação. Distâncias medidas a partir do centro de Londrina.",
+  "centro": {
+   "lat": -23.31129,
+   "lng": -51.1595,
+   "base": "cidade"
+  },
+  "proximidades": [
+   {
+    "nome": "CINATEC Centro Iintegrado de  Aperfeiçoamento Técnico",
+    "categoria": "Faculdade",
+    "tipo": "educacao",
+    "km": 0.5,
+    "ang": -1.59
+   },
+   {
+    "nome": "Sesc Londrina",
+    "categoria": "Universidade",
+    "tipo": "educacao",
+    "km": 0.7,
+    "ang": -2.49
+   },
+   {
+    "nome": "SENAI Londrina",
+    "categoria": "Universidade",
+    "tipo": "educacao",
+    "km": 0.8,
+    "ang": -1.58
+   },
+   {
+    "nome": "Farmácias Vale Verde",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.5,
+    "ang": -2.12
+   },
+   {
+    "nome": "Nissei",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.5,
+    "ang": 1.2
+   },
+   {
+    "nome": "Pronto Atendimento Infantil - PAI",
+    "categoria": "Hospital",
+    "tipo": "saude",
+    "km": 0.5,
+    "ang": -0.72
+   },
+   {
+    "nome": "Shopping Royal Plaza",
+    "categoria": "Shopping",
+    "tipo": "compras",
+    "km": 0.3,
+    "ang": 0.08
+   },
+   {
+    "nome": "Tower Shopping",
+    "categoria": "Shopping",
+    "tipo": "compras",
+    "km": 0.3,
+    "ang": 0.4
+   },
+   {
+    "nome": "Camelódromo de Londrina",
+    "categoria": "Shopping",
+    "tipo": "compras",
+    "km": 0.4,
+    "ang": -0.38
+   },
+   {
+    "nome": "Praça Tomi Nakagawara",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.4,
+    "ang": -0.94
+   },
+   {
+    "nome": "Body by Brazil",
+    "categoria": "Centro esportivo",
+    "tipo": "lazer",
+    "km": 0.4,
+    "ang": 2.27
+   },
+   {
+    "nome": "Restaurante Popular Leonel Brizola",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 0.4,
+    "ang": -2.15
+   },
+   {
+    "nome": "Caixa Econômica Federal",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.1,
+    "ang": 0.58
+   },
+   {
+    "nome": "Bradesco",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.2,
+    "ang": 0.2
+   },
+   {
+    "nome": "Sicoob",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.2,
+    "ang": 0.3
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 0.3,
+    "ang": 2.24
+   }
+  ]
+ },
+ "Jardim Maria Júlia|Jataizinho|PR": {
+  "sobre": "Jardim Maria Júlia, em Jataizinho/PR. Num raio de 1,5 km há 7 escolas, 3 farmácias e clínicas, 3 mercados e padarias e 15 opções de lazer e alimentação. Distâncias medidas a partir do centro de Jataizinho.",
+  "centro": {
+   "lat": -23.25781,
+   "lng": -50.97775,
+   "base": "cidade"
+  },
+  "proximidades": [
+   {
+    "nome": "Escola Municipal Dom Pedro II",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.1,
+    "ang": -2.6
+   },
+   {
+    "nome": "Colégio Estadual Cívico-Militar Professora Adélia Antunes Lopes",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.2,
+    "ang": -0.92
+   },
+   {
+    "nome": "Colégio Estadual Professor Pedro Viriato Parigot de Souza",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.4,
+    "ang": -1.33
+   },
+   {
+    "nome": "Farmácia Popular",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.4,
+    "ang": -2.4
+   },
+   {
+    "nome": "Farmácias Vale Verde",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.5,
+    "ang": -2.14
+   },
+   {
+    "nome": "Clínica",
+    "tipo": "saude",
+    "km": 1,
+    "ang": -0.49
+   },
+   {
+    "nome": "Supermercado Baza",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.5,
+    "ang": -2.46
+   },
+   {
+    "nome": "Supermercado",
+    "tipo": "compras",
+    "km": 1.2,
+    "ang": 0.13
+   },
+   {
+    "nome": "Jin Jin Wok",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 0.2,
+    "ang": 1.63
+   },
+   {
+    "nome": "Pizzaria e Pastelaria Madagascar",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 0.3,
+    "ang": -1.49
+   },
+   {
+    "nome": "Restaurante Uno",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 0.3,
+    "ang": 1.18
+   },
+   {
+    "nome": "Banco do Brasil",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.4,
+    "ang": -2.65
+   },
+   {
+    "nome": "Auto Posto Jatay",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 0.4,
+    "ang": 3.01
+   },
+   {
+    "nome": "Auto Posto Água Branca",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 0.4,
+    "ang": 2.88
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 2.1,
+    "ang": 2.99
+   }
+  ]
+ },
  "Jardim Monte Sinai|Londrina|PR": {
   "sobre": "Jardim Monte Sinai, em Londrina/PR. Num raio de 1,5 km há 13 escolas, 22 farmácias e clínicas, 19 mercados e padarias e 28 opções de lazer e alimentação. Distâncias medidas a partir do centro de Londrina.",
   "centro": {
@@ -8613,6 +9752,198 @@
    }
   ]
  },
+ "Jardim Progesso I|Rondon|PR": {
+  "sobre": "Jardim Progesso I, em Rondon/PR. Num raio de 1,5 km há 2 escolas, 1 farmácia ou clínica e 10 opções de lazer e alimentação. Distâncias medidas a partir do centro de Rondon.",
+  "centro": {
+   "lat": -23.41718,
+   "lng": -52.77222,
+   "base": "cidade"
+  },
+  "proximidades": [
+   {
+    "nome": "Colégio Estadual Cívico-Militar Castro Alves",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.3,
+    "ang": 2.44
+   },
+   {
+    "nome": "Colégio Estadual Almirante Barroso",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.5,
+    "ang": 2.26
+   },
+   {
+    "nome": "RondoFarma.",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.2,
+    "ang": -0.63
+   },
+   {
+    "nome": "Av. Brasil.",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.3,
+    "ang": -0.7
+   },
+   {
+    "nome": "Praça Av. Espanha.",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.4,
+    "ang": -0.23
+   },
+   {
+    "nome": "Praça Rondon",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.4,
+    "ang": 2.76
+   },
+   {
+    "nome": "Itaú",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.2,
+    "ang": -0.66
+   },
+   {
+    "nome": "Correios",
+    "tipo": "servicos",
+    "km": 0.3,
+    "ang": -0.38
+   },
+   {
+    "nome": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 0.3,
+    "ang": -0.58
+   }
+  ]
+ },
+ "Jardim Rosicler|Londrina|PR": {
+  "sobre": "Jardim Rosicler, em Londrina/PR. Num raio de 1,5 km há 9 escolas, 22 farmácias e clínicas, 18 mercados e padarias e 25 opções de lazer e alimentação. Distâncias medidas a partir do centro de Londrina.",
+  "centro": {
+   "lat": -23.31129,
+   "lng": -51.1595,
+   "base": "cidade"
+  },
+  "proximidades": [
+   {
+    "nome": "CINATEC Centro Iintegrado de  Aperfeiçoamento Técnico",
+    "categoria": "Faculdade",
+    "tipo": "educacao",
+    "km": 0.5,
+    "ang": -1.59
+   },
+   {
+    "nome": "Sesc Londrina",
+    "categoria": "Universidade",
+    "tipo": "educacao",
+    "km": 0.7,
+    "ang": -2.49
+   },
+   {
+    "nome": "SENAI Londrina",
+    "categoria": "Universidade",
+    "tipo": "educacao",
+    "km": 0.8,
+    "ang": -1.58
+   },
+   {
+    "nome": "Farmácias Vale Verde",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.5,
+    "ang": -2.12
+   },
+   {
+    "nome": "Nissei",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.5,
+    "ang": 1.2
+   },
+   {
+    "nome": "Pronto Atendimento Infantil - PAI",
+    "categoria": "Hospital",
+    "tipo": "saude",
+    "km": 0.5,
+    "ang": -0.72
+   },
+   {
+    "nome": "Shopping Royal Plaza",
+    "categoria": "Shopping",
+    "tipo": "compras",
+    "km": 0.3,
+    "ang": 0.08
+   },
+   {
+    "nome": "Tower Shopping",
+    "categoria": "Shopping",
+    "tipo": "compras",
+    "km": 0.3,
+    "ang": 0.4
+   },
+   {
+    "nome": "Camelódromo de Londrina",
+    "categoria": "Shopping",
+    "tipo": "compras",
+    "km": 0.4,
+    "ang": -0.38
+   },
+   {
+    "nome": "Praça Tomi Nakagawara",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.4,
+    "ang": -0.94
+   },
+   {
+    "nome": "Body by Brazil",
+    "categoria": "Centro esportivo",
+    "tipo": "lazer",
+    "km": 0.4,
+    "ang": 2.27
+   },
+   {
+    "nome": "Restaurante Popular Leonel Brizola",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 0.4,
+    "ang": -2.15
+   },
+   {
+    "nome": "Caixa Econômica Federal",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.1,
+    "ang": 0.58
+   },
+   {
+    "nome": "Bradesco",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.2,
+    "ang": 0.2
+   },
+   {
+    "nome": "Sicoob",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.2,
+    "ang": 0.3
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 0.3,
+    "ang": 2.24
+   }
+  ]
+ },
  "Jardim Santa Alice|Londrina|PR": {
   "sobre": "Jardim Santa Alice, em Londrina/PR. Num raio de 1,5 km há 11 escolas, 20 farmácias e clínicas, 20 mercados e padarias e 29 opções de lazer e alimentação. Distâncias medidas a partir do centro de Londrina.",
   "centro": {
@@ -8973,6 +10304,120 @@
     "tipo": "transporte",
     "km": 0.3,
     "ang": 0.82
+   }
+  ]
+ },
+ "Jardim São Jorge|Londrina|PR": {
+  "sobre": "Jardim São Jorge, em Londrina/PR. Num raio de 1,5 km há 5 escolas, 3 farmácias e clínicas, 5 mercados e padarias e 4 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.2522,
+   "lng": -51.18999,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "Escola Municipal Atanázio Leonel",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.1,
+    "ang": 0.44
+   },
+   {
+    "nome": "Projeto Viva Vida",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.3,
+    "ang": -0.2
+   },
+   {
+    "nome": "Colégio Estadual Professora Roseli Piotto Roehrig",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 1,
+    "ang": 0.64
+   },
+   {
+    "nome": "Droga Mais",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 1.2,
+    "ang": 0.95
+   },
+   {
+    "nome": "Unidade Básica de Saúde Doutor  Bruno Piancastelli Filho",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 1.4,
+    "ang": 1.44
+   },
+   {
+    "nome": "Farmácia Super Popular",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 1.7,
+    "ang": 2.11
+   },
+   {
+    "nome": "Padaria Souza",
+    "categoria": "Padaria",
+    "tipo": "compras",
+    "km": 0.3,
+    "ang": 1.67
+   },
+   {
+    "nome": "Oba Oba Queijos e Iogurtes",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 1.1,
+    "ang": 1.09
+   },
+   {
+    "nome": "Tonhão Maxi Supermercados",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 1.2,
+    "ang": 0.96
+   },
+   {
+    "nome": "Parque Cras",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 1.1,
+    "ang": 0.98
+   },
+   {
+    "nome": "Praça Alexandre Santoro",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 1.2,
+    "ang": 0.54
+   },
+   {
+    "nome": "Praça Máximo Menghini",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 1.3,
+    "ang": 0.32
+   },
+   {
+    "nome": "Posto Delta",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 1.6,
+    "ang": 2.56
+   },
+   {
+    "nome": "Posto Ipiranga",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 1.8,
+    "ang": 0.58
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 0.3,
+    "ang": -0.68
    }
   ]
  },
@@ -9574,6 +11019,212 @@
    }
   ]
  },
+ "Jataizinho|Jataizinho|PR": {
+  "sobre": "Jataizinho, em Jataizinho/PR. Num raio de 1,5 km há 3 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.27318,
+   "lng": -50.96508,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "APAE-Associação de Pais e Amigos dos Excepcionais",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 1.6,
+    "ang": -2.19
+   },
+   {
+    "nome": "Colégio Estadual Cívico-Militar Professora Adélia Antunes Lopes",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 2.2,
+    "ang": -2.15
+   },
+   {
+    "nome": "Escola Municipal Dom Pedro II",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 2.2,
+    "ang": -2.23
+   },
+   {
+    "nome": "Clínica",
+    "tipo": "saude",
+    "km": 2.2,
+    "ang": -1.75
+   },
+   {
+    "nome": "Supermercado",
+    "tipo": "compras",
+    "km": 1.6,
+    "ang": -1.52
+   },
+   {
+    "nome": "Restaurante e Lanchonete Catarina III",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 0.5,
+    "ang": -2.01
+   },
+   {
+    "nome": "Água Branca - Restaurante & Centro de Eventos",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 1.5,
+    "ang": 0.87
+   },
+   {
+    "nome": "Restaurante Uno",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 1.9,
+    "ang": -2.26
+   },
+   {
+    "nome": "Auto Posto Euro",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 0.5,
+    "ang": -2.04
+   },
+   {
+    "nome": "Auto Posto Água Branca",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 2.3,
+    "ang": -2.37
+   },
+   {
+    "nome": "Auto Posto Jatay",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 2.3,
+    "ang": -2.35
+   }
+  ]
+ },
+ "José Pires de Godoy|Ibiporã|PR": {
+  "sobre": "José Pires de Godoy, em Ibiporã/PR. Num raio de 1,5 km há 6 escolas, 23 farmácias e clínicas, 11 mercados e padarias e 16 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.26055,
+   "lng": -51.04049,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "Colégio Estadual Unidade Polo Karoline Verri Alves e Luan Augusto da Silva",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.4,
+    "ang": 0.94
+   },
+   {
+    "nome": "Escola Municipal Prefeito Mário de Menezes",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.8,
+    "ang": 0.83
+   },
+   {
+    "nome": "CEEBJA Engenheiro Francisco Gutierrez Beltrão",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 1,
+    "ang": 2.19
+   },
+   {
+    "nome": "Gastro",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 0.9,
+    "ang": 2.09
+   },
+   {
+    "nome": "Hospital Santa Terezinha",
+    "categoria": "Hospital",
+    "tipo": "saude",
+    "km": 1,
+    "ang": 2.07
+   },
+   {
+    "nome": "Clínica Agnus Dei",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 1,
+    "ang": 2.05
+   },
+   {
+    "nome": "Supermercado Supersul",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 1,
+    "ang": 1.98
+   },
+   {
+    "nome": "Chaves Atacarejo",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 1.1,
+    "ang": -2.76
+   },
+   {
+    "nome": "In Natura Produtos Naturais",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 1.1,
+    "ang": 2.32
+   },
+   {
+    "nome": "Bola Brasil",
+    "categoria": "Centro esportivo",
+    "tipo": "lazer",
+    "km": 0.1,
+    "ang": 0
+   },
+   {
+    "nome": "Praça Enedino Mariano da Silva",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.3,
+    "ang": 1.07
+   },
+   {
+    "nome": "Bom Bife",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 0.6,
+    "ang": 1.1
+   },
+   {
+    "nome": "Auto Posto Florida (Petrobras)",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 0.7,
+    "ang": 1.07
+   },
+   {
+    "nome": "Agência de Correios de Ibiporã",
+    "categoria": "Correios",
+    "tipo": "servicos",
+    "km": 0.9,
+    "ang": 2.12
+   },
+   {
+    "nome": "Banco do Brasil",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 1,
+    "ang": 2.01
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 0.7,
+    "ang": 2.27
+   }
+  ]
+ },
  "Judith|Londrina|PR": {
   "sobre": "Judith, em Londrina/PR. Num raio de 1,5 km há 8 escolas, 9 farmácias e clínicas, 5 mercados e padarias e 10 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
   "centro": {
@@ -9692,6 +11343,248 @@
     "tipo": "transporte",
     "km": 0.4,
     "ang": 3.1
+   }
+  ]
+ },
+ "Kennedy|Londrina|PR": {
+  "sobre": "Kennedy, em Londrina/PR. Num raio de 1,5 km há 9 escolas, 4 farmácias e clínicas, 3 mercados e padarias e 2 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.29535,
+   "lng": -51.15892,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "Centro Estadual de Educação Básica de Jovens e Adultos Herbert de Souza",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.7,
+    "ang": 2.88
+   },
+   {
+    "nome": "UNOPAR - Universidade Norte do Paraná",
+    "categoria": "Universidade",
+    "tipo": "educacao",
+    "km": 0.7,
+    "ang": -3.08
+   },
+   {
+    "nome": "Colégio Estadual Benjamim Constant",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.8,
+    "ang": 1.44
+   },
+   {
+    "nome": "Unidade Básica de Saúde Doutor Ody Silveira",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 0.5,
+    "ang": 0.79
+   },
+   {
+    "nome": "Unidade Básica de Saúde Luiz Maques de Mendonça",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 1.2,
+    "ang": 2.65
+   },
+   {
+    "nome": "Unidade Básica de Saúde Doutor Newton Leopoldo da Câmara",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 1.4,
+    "ang": 0.23
+   },
+   {
+    "nome": "Supermercados Viscardi",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.7,
+    "ang": 2.12
+   },
+   {
+    "nome": "Londrina Norte Shopping",
+    "categoria": "Shopping",
+    "tipo": "compras",
+    "km": 1.2,
+    "ang": -1
+   },
+   {
+    "nome": "Viscardi",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 1.5,
+    "ang": 2.35
+   },
+   {
+    "nome": "Praça Rocha Pombo",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 1.5,
+    "ang": 1.62
+   },
+   {
+    "nome": "Praça Jorge Jobim",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 1.5,
+    "ang": -3.01
+   },
+   {
+    "nome": "Estádio do Café",
+    "categoria": "Centro esportivo",
+    "tipo": "lazer",
+    "km": 1.5,
+    "ang": -1.96
+   },
+   {
+    "nome": "Shell",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 0.5,
+    "ang": -0.52
+   },
+   {
+    "nome": "Auto Posto Vitória",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 0.6,
+    "ang": 2.39
+   },
+   {
+    "nome": "BR;Petrobras",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 1.5,
+    "ang": -2.88
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 1.1,
+    "ang": 2.39
+   }
+  ]
+ },
+ "Las Vegas|Ibiporã|PR": {
+  "sobre": "Las Vegas, em Ibiporã/PR. Num raio de 1,5 km há 5 escolas, 29 farmácias e clínicas, 14 mercados e padarias e 16 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.25841,
+   "lng": -51.04943,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "Colégio Estadual Teothônio Brandão Vilela",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.1,
+    "ang": -1.65
+   },
+   {
+    "nome": "Colégio Estadual Cívico-Militar Basílio de Lucca",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.9,
+    "ang": 2.98
+   },
+   {
+    "nome": "CEEBJA Engenheiro Francisco Gutierrez Beltrão",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 1.1,
+    "ang": 1.28
+   },
+   {
+    "nome": "Farmácia Drogamais",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.7,
+    "ang": 1.79
+   },
+   {
+    "nome": "Clínica e Cirurgia Geral - Doutor Walter Hugo Barreto de Pinho Tavares",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 0.9,
+    "ang": 1.52
+   },
+   {
+    "nome": "Clínica dos Olhos",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 0.9,
+    "ang": 1.53
+   },
+   {
+    "nome": "Chaves Atacarejo",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.2,
+    "ang": -2.12
+   },
+   {
+    "nome": "Panificadora Suprema",
+    "categoria": "Padaria",
+    "tipo": "compras",
+    "km": 0.2,
+    "ang": -2.04
+   },
+   {
+    "nome": "Almeida Supermercados",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.6,
+    "ang": 1.88
+   },
+   {
+    "nome": "Ginásio Municipal Gnnan",
+    "categoria": "Centro esportivo",
+    "tipo": "lazer",
+    "km": 0.1,
+    "ang": -2.04
+   },
+   {
+    "nome": "Praça Jardim Cinquentenário",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.7,
+    "ang": -2.16
+   },
+   {
+    "nome": "Praça Jardim Canaã",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.7,
+    "ang": -1.73
+   },
+   {
+    "nome": "Auto Posto San Domingo",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 0.6,
+    "ang": 1.78
+   },
+   {
+    "nome": "Auto Posto Souza Naves",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 1.1,
+    "ang": 2.1
+   },
+   {
+    "nome": "Agência de Correios de Ibiporã",
+    "categoria": "Correios",
+    "tipo": "servicos",
+    "km": 1.1,
+    "ang": 1.18
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 0.4,
+    "ang": -1.87
    }
   ]
  },
@@ -10044,6 +11937,126 @@
    }
   ]
  },
+ "Loteamento Terras de Canaã|Cambé|PR": {
+  "sobre": "Loteamento Terras de Canaã, em Cambé/PR. Num raio de 1,5 km há 10 escolas, 8 farmácias e clínicas, 7 mercados e padarias e 16 opções de lazer e alimentação. Distâncias medidas a partir do centro de Cambé.",
+  "centro": {
+   "lat": -23.2782,
+   "lng": -51.27796,
+   "base": "cidade"
+  },
+  "proximidades": [
+   {
+    "nome": "Colégio Estadual Olavo Bilac",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.1,
+    "ang": -1.87
+   },
+   {
+    "nome": "Colégio Estadual Cívico-Militar Érico Veríssimo",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.8,
+    "ang": -2.63
+   },
+   {
+    "nome": "Instituto Nossa Senhora Auxiliadora",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.9,
+    "ang": 2.31
+   },
+   {
+    "nome": "Droga Raia",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.3,
+    "ang": 2.32
+   },
+   {
+    "nome": "Hospital São Francisco Instituto Vida",
+    "categoria": "Hospital",
+    "tipo": "saude",
+    "km": 0.3,
+    "ang": 1.85
+   },
+   {
+    "nome": "Panvel",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.4,
+    "ang": 2.44
+   },
+   {
+    "nome": "Pop Shop",
+    "categoria": "Shopping",
+    "tipo": "compras",
+    "km": 0.3,
+    "ang": -2.73
+   },
+   {
+    "nome": "Supermercado Super Golf",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.7,
+    "ang": 1.73
+   },
+   {
+    "nome": "Super Golff",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.8,
+    "ang": -2.75
+   },
+   {
+    "nome": "Master Pizzas e Lanches",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 0.1,
+    "ang": 2.54
+   },
+   {
+    "nome": "Praça Vila Mesquita",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.2,
+    "ang": 2.62
+   },
+   {
+    "nome": "Academia ao ar livre da Rua Curitiba",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.4,
+    "ang": -0.91
+   },
+   {
+    "nome": "Caixa Econômica Federal",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.1,
+    "ang": -2.47
+   },
+   {
+    "nome": "Ipiranga",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 0.6,
+    "ang": -0.27
+   },
+   {
+    "nome": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 1,
+    "ang": -0.02
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 1.1,
+    "ang": 0.05
+   }
+  ]
+ },
  "Maria Celina|Londrina|PR": {
   "sobre": "Maria Celina, em Londrina/PR. Num raio de 1,5 km há 5 escolas, 5 farmácias e clínicas, 6 mercados e padarias e 6 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
   "centro": {
@@ -10162,6 +12175,239 @@
     "tipo": "transporte",
     "km": 0.5,
     "ang": -0.13
+   }
+  ]
+ },
+ "Maringá|Londrina|PR": {
+  "sobre": "Maringá, em Londrina/PR. Num raio de 1,5 km há 11 escolas, 7 farmácias e clínicas, 10 mercados e padarias e 18 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.30499,
+   "lng": -51.17873,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "Colégio Marista de Londrina",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.3,
+    "ang": -1.96
+   },
+   {
+    "nome": "SESI",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.3,
+    "ang": -2.9
+   },
+   {
+    "nome": "Colégio Estadual Doutor Gabriel Carneiro Martins",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.5,
+    "ang": -2.93
+   },
+   {
+    "nome": "UPA Centro-Oeste (FECHADA)",
+    "categoria": "Hospital",
+    "tipo": "saude",
+    "km": 0.8,
+    "ang": -1.48
+   },
+   {
+    "nome": "Unimed",
+    "categoria": "Hospital",
+    "tipo": "saude",
+    "km": 1,
+    "ang": 1.4
+   },
+   {
+    "nome": "Unidade Básica de Saúde Municipal Doutor Carlos da Costa Branco",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 1,
+    "ang": -2.75
+   },
+   {
+    "nome": "Mercado Dom Bosco",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.3,
+    "ang": 1.64
+   },
+   {
+    "nome": "Atacadão",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.4,
+    "ang": -0.93
+   },
+   {
+    "nome": "Amigão Supermercados",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.5,
+    "ang": 1.51
+   },
+   {
+    "nome": "O Casarão",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 0.5,
+    "ang": 1.39
+   },
+   {
+    "nome": "Praça Gomes de Souza",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.7,
+    "ang": -1.15
+   },
+   {
+    "nome": "Praça Francisca Rodrigues do Amaral",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.8,
+    "ang": -1.15
+   },
+   {
+    "nome": "Ipiranga",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 0.1,
+    "ang": -1.85
+   },
+   {
+    "nome": "Posto Shangri-lá",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 0.6,
+    "ang": -0.63
+   },
+   {
+    "nome": "Itaú",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.7,
+    "ang": -2.47
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 1.7,
+    "ang": 0.53
+   }
+  ]
+ },
+ "Marumbi|Londrina|PR": {
+  "sobre": "Marumbi, em Londrina/PR. Num raio de 1,5 km há 2 escolas e 1 mercado ou padaria. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.35014,
+   "lng": -51.20875,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "St. James International School",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.2,
+    "ang": -1.2
+   },
+   {
+    "nome": "Fazenda Escola B",
+    "categoria": "Universidade",
+    "tipo": "educacao",
+    "km": 1,
+    "ang": -1.78
+   },
+   {
+    "nome": "Fazenda Escola A",
+    "categoria": "Universidade",
+    "tipo": "educacao",
+    "km": 2,
+    "ang": -1.57
+   },
+   {
+    "nome": "HO Londrina - Hospital de Olhos",
+    "categoria": "Hospital",
+    "tipo": "saude",
+    "km": 2.1,
+    "ang": -0.33
+   },
+   {
+    "nome": "Panvel",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 2.2,
+    "ang": -0.38
+   },
+   {
+    "nome": "Droga Raia",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 2.3,
+    "ang": -0.43
+   },
+   {
+    "nome": "Sagrado Boulangerie",
+    "categoria": "Padaria",
+    "tipo": "compras",
+    "km": 0.7,
+    "ang": -0.02
+   },
+   {
+    "nome": "Padaria Santa Ana",
+    "categoria": "Padaria",
+    "tipo": "compras",
+    "km": 2.2,
+    "ang": -0.4
+   },
+   {
+    "nome": "Carrefour",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 2.5,
+    "ang": -0.42
+   },
+   {
+    "nome": "Parque",
+    "tipo": "lazer",
+    "km": 2,
+    "ang": -0.51
+   },
+   {
+    "nome": "Área de Lazer - Alphaville Londrina 2",
+    "categoria": "Centro esportivo",
+    "tipo": "lazer",
+    "km": 2.2,
+    "ang": 0.32
+   },
+   {
+    "nome": "Alphaville Londrina Clube",
+    "categoria": "Centro esportivo",
+    "tipo": "lazer",
+    "km": 2.5,
+    "ang": -0.07
+   },
+   {
+    "nome": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 1.7,
+    "ang": 1.5
+   },
+   {
+    "nome": "Posto Herrera",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 2.4,
+    "ang": -2.15
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 0.2,
+    "ang": -0.38
    }
   ]
  },
@@ -10617,6 +12863,127 @@
     "tipo": "transporte",
     "km": 0.3,
     "ang": -1.99
+   }
+  ]
+ },
+ "Nova|Londrina|PR": {
+  "sobre": "Nova, em Londrina/PR. Num raio de 1,5 km há 2 escolas, 1 farmácia ou clínica, 2 mercados e padarias e 1 opção de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.24263,
+   "lng": -51.15973,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "Escola Municipal Professora Vilma Rodrigues Romero",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.6,
+    "ang": 1.23
+   },
+   {
+    "nome": "Escola Municipal Padre Anchieta",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 1.1,
+    "ang": 1.2
+   },
+   {
+    "nome": "Escola Municipal Professor Moacyr Teixeira",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 1.9,
+    "ang": 0.89
+   },
+   {
+    "nome": "Unidade Básica de Saúde Doutor Humberto Botura",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 1.3,
+    "ang": 0.57
+   },
+   {
+    "nome": "Droga Raia",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 1.8,
+    "ang": 1.21
+   },
+   {
+    "nome": "Farmácia Roberto",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 1.9,
+    "ang": 1.17
+   },
+   {
+    "nome": "Supermercado Montreal",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 1.3,
+    "ang": 0.37
+   },
+   {
+    "nome": "Nadyne II",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 1.3,
+    "ang": 0.39
+   },
+   {
+    "nome": "Shopping Saul Elkind",
+    "categoria": "Shopping",
+    "tipo": "compras",
+    "km": 1.7,
+    "ang": 1.34
+   },
+   {
+    "nome": "Praça Guilherme Kernkamp",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 1.1,
+    "ang": 1.36
+   },
+   {
+    "nome": "Pizzaria Felicitá",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 1.7,
+    "ang": 1.33
+   },
+   {
+    "nome": "Praça Ângelo Kretã",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 1.9,
+    "ang": 0.45
+   },
+   {
+    "nome": "Posto Cincão",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 1.7,
+    "ang": 1.31
+   },
+   {
+    "nome": "Caixa Econômica Federal",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 1.8,
+    "ang": 1.15
+   },
+   {
+    "nome": "Auto Posto Leblon",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 1.8,
+    "ang": 1.49
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 0.3,
+    "ang": -0.44
    }
   ]
  },
@@ -12282,6 +14649,126 @@
    }
   ]
  },
+ "Parque Residencial Manela|Cambé|PR": {
+  "sobre": "Parque Residencial Manela, em Cambé/PR. Num raio de 1,5 km há 10 escolas, 8 farmácias e clínicas, 7 mercados e padarias e 16 opções de lazer e alimentação. Distâncias medidas a partir do centro de Cambé.",
+  "centro": {
+   "lat": -23.2782,
+   "lng": -51.27796,
+   "base": "cidade"
+  },
+  "proximidades": [
+   {
+    "nome": "Colégio Estadual Olavo Bilac",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.1,
+    "ang": -1.87
+   },
+   {
+    "nome": "Colégio Estadual Cívico-Militar Érico Veríssimo",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.8,
+    "ang": -2.63
+   },
+   {
+    "nome": "Instituto Nossa Senhora Auxiliadora",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.9,
+    "ang": 2.31
+   },
+   {
+    "nome": "Droga Raia",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.3,
+    "ang": 2.32
+   },
+   {
+    "nome": "Hospital São Francisco Instituto Vida",
+    "categoria": "Hospital",
+    "tipo": "saude",
+    "km": 0.3,
+    "ang": 1.85
+   },
+   {
+    "nome": "Panvel",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.4,
+    "ang": 2.44
+   },
+   {
+    "nome": "Pop Shop",
+    "categoria": "Shopping",
+    "tipo": "compras",
+    "km": 0.3,
+    "ang": -2.73
+   },
+   {
+    "nome": "Supermercado Super Golf",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.7,
+    "ang": 1.73
+   },
+   {
+    "nome": "Super Golff",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.8,
+    "ang": -2.75
+   },
+   {
+    "nome": "Master Pizzas e Lanches",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 0.1,
+    "ang": 2.54
+   },
+   {
+    "nome": "Praça Vila Mesquita",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.2,
+    "ang": 2.62
+   },
+   {
+    "nome": "Academia ao ar livre da Rua Curitiba",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.4,
+    "ang": -0.91
+   },
+   {
+    "nome": "Caixa Econômica Federal",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.1,
+    "ang": -2.47
+   },
+   {
+    "nome": "Ipiranga",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 0.6,
+    "ang": -0.27
+   },
+   {
+    "nome": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 1,
+    "ang": -0.02
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 1.1,
+    "ang": 0.05
+   }
+  ]
+ },
  "Parque Tauá - Aranguá|Londrina|PR": {
   "sobre": "Parque Tauá - Aranguá, em Londrina/PR. Num raio de 1,5 km há 11 escolas, 20 farmácias e clínicas, 20 mercados e padarias e 29 opções de lazer e alimentação. Distâncias medidas a partir do centro de Londrina.",
   "centro": {
@@ -12766,6 +15253,120 @@
    }
   ]
  },
+ "Paulista|Londrina|PR": {
+  "sobre": "Paulista, em Londrina/PR. Num raio de 1,5 km há 6 escolas. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.33658,
+   "lng": -51.21464,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "Escola Municipal Ruth Ferreira de Souza",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.6,
+    "ang": -2.01
+   },
+   {
+    "nome": "Fazenda Escola B",
+    "categoria": "Universidade",
+    "tipo": "educacao",
+    "km": 0.6,
+    "ang": 0.92
+   },
+   {
+    "nome": "St. James International School",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 1.5,
+    "ang": 1.08
+   },
+   {
+    "nome": "Unidade Básica de Saúde Municipal Avelino Vieira",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 1.7,
+    "ang": -2.16
+   },
+   {
+    "nome": "Farmácia Escola",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 2.4,
+    "ang": -0.54
+   },
+   {
+    "nome": "Ambulatório do Hospital das Clínicas",
+    "categoria": "Hospital",
+    "tipo": "saude",
+    "km": 2.4,
+    "ang": -0.59
+   },
+   {
+    "nome": "Mercado do Paraiba",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 1.6,
+    "ang": -2.42
+   },
+   {
+    "nome": "Sagrado Boulangerie",
+    "categoria": "Padaria",
+    "tipo": "compras",
+    "km": 2,
+    "ang": 0.86
+   },
+   {
+    "nome": "Topiaria da UEL",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 1.9,
+    "ang": -0.63
+   },
+   {
+    "nome": "Restaurante Universitário",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 1.9,
+    "ang": -0.77
+   },
+   {
+    "nome": "Praça Memorial da América Latina",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 2.1,
+    "ang": -0.57
+   },
+   {
+    "nome": "Posto Herrera",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 0.9,
+    "ang": -2.53
+   },
+   {
+    "nome": "Posto Cid",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 1.9,
+    "ang": -1.61
+   },
+   {
+    "nome": "Banco do Brasil",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 2,
+    "ang": -0.72
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 1.6,
+    "ang": 1.06
+   }
+  ]
+ },
  "Pedro Baize|Ibiporã|PR": {
   "sobre": "Pedro Baize, em Ibiporã/PR. Num raio de 1,5 km há 9 escolas, 10 farmácias e clínicas, 5 mercados e padarias e 13 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
   "centro": {
@@ -13126,6 +15727,90 @@
     "tipo": "transporte",
     "km": 0.3,
     "ang": -1.99
+   }
+  ]
+ },
+ "Porto das Águas|Porecatu|PR": {
+  "sobre": "Porto das Águas, em Porecatu/PR. Num raio de 1,5 km há 6 escolas, 4 farmácias e clínicas e 6 opções de lazer e alimentação. Distâncias medidas a partir do centro de Porecatu.",
+  "centro": {
+   "lat": -22.75372,
+   "lng": -51.37949,
+   "base": "cidade"
+  },
+  "proximidades": [
+   {
+    "nome": "Escola Padre Franco Pasini",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.2,
+    "ang": -2.37
+   },
+   {
+    "nome": "Creche",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.4,
+    "ang": -0.83
+   },
+   {
+    "nome": "Colégio Estadual Professor Malvino de Oliveira",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.7,
+    "ang": 0.81
+   },
+   {
+    "nome": "Hospital Municipal",
+    "categoria": "Hospital",
+    "tipo": "saude",
+    "km": 0.4,
+    "ang": 3.03
+   },
+   {
+    "nome": "Clínica",
+    "tipo": "saude",
+    "km": 0.4,
+    "ang": -2.01
+   },
+   {
+    "nome": "Praça Padre Calógero Gaziano",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.4,
+    "ang": 1.61
+   },
+   {
+    "nome": "Praça João Paulo I",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.5,
+    "ang": -0.3
+   },
+   {
+    "nome": "Praça Clóvis de Abreu Cardoso",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.5,
+    "ang": 0.76
+   },
+   {
+    "nome": "Banco do Brasil",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.5,
+    "ang": 1.4
+   },
+   {
+    "nome": "Correios",
+    "tipo": "servicos",
+    "km": 0.5,
+    "ang": 1.2
+   },
+   {
+    "nome": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 1.1,
+    "ang": 1
    }
   ]
  },
@@ -13667,6 +16352,248 @@
     "tipo": "transporte",
     "km": 1.1,
     "ang": -0.68
+   }
+  ]
+ },
+ "Residencial Frangão|Ibiporã|PR": {
+  "sobre": "Residencial Frangão, em Ibiporã/PR. Num raio de 1,5 km há 10 escolas, 7 farmácias e clínicas, 3 mercados e padarias e 10 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.27661,
+   "lng": -51.03528,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "CAIC - Centro de Atenção Integral a Criança e ao Adolescente",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.6,
+    "ang": -0.6
+   },
+   {
+    "nome": "Colégio Estadual Cívico-Militar Ulysses Guimarães",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.9,
+    "ang": 0.28
+   },
+   {
+    "nome": "Centro Estadual de Educação Profissional Professora Eleuza Maria Alício Semprebom",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 1,
+    "ang": 2.96
+   },
+   {
+    "nome": "Farmácia Nissei",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 1.2,
+    "ang": -2.43
+   },
+   {
+    "nome": "Farmácia Nossa Senhora Aparecida",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 1.2,
+    "ang": -2.46
+   },
+   {
+    "nome": "Clínica Agnus Dei",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 1.3,
+    "ang": -2.4
+   },
+   {
+    "nome": "Panificadora e Confeitaria Cia do Pão",
+    "categoria": "Padaria",
+    "tipo": "compras",
+    "km": 1.2,
+    "ang": -2.45
+   },
+   {
+    "nome": "Supermercado Supersul",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 1.3,
+    "ang": -2.39
+   },
+   {
+    "nome": "In Natura Produtos Naturais",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 1.6,
+    "ang": -2.47
+   },
+   {
+    "nome": "S.E.R.I - Sociedade Esportiva de Ibiporã",
+    "categoria": "Centro esportivo",
+    "tipo": "lazer",
+    "km": 1,
+    "ang": -2.46
+   },
+   {
+    "nome": "Praça Eugênio Esperandio",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 1.1,
+    "ang": -2.5
+   },
+   {
+    "nome": "Ginásio de Esportes Fioravante Pedro Scolari",
+    "categoria": "Centro esportivo",
+    "tipo": "lazer",
+    "km": 1.1,
+    "ang": -2.98
+   },
+   {
+    "nome": "Auto Posto San Domingos",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 0.5,
+    "ang": -1.65
+   },
+   {
+    "nome": "Auto Posto Ibiporã",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 1.2,
+    "ang": -2.38
+   },
+   {
+    "nome": "Auto Posto Florida (Petrobras)",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 1.2,
+    "ang": -1.74
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 1.2,
+    "ang": -0.2
+   }
+  ]
+ },
+ "Residencial Granville|Ibiporã|PR": {
+  "sobre": "Residencial Granville, em Ibiporã/PR. Num raio de 1,5 km há 8 escolas, 31 farmácias e clínicas, 17 mercados e padarias e 15 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.26663,
+   "lng": -51.0576,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "Colégio Estadual Olavo Bilac",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.4,
+    "ang": 0.6
+   },
+   {
+    "nome": "Colégio Ética",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.8,
+    "ang": -2.08
+   },
+   {
+    "nome": "Colégio Estadual Cívico-Militar Basílio de Lucca",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.8,
+    "ang": -1.7
+   },
+   {
+    "nome": "Hospital Cristo Rei",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 0.3,
+    "ang": 0.84
+   },
+   {
+    "nome": "UPA 24 horas",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 0.4,
+    "ang": -1.66
+   },
+   {
+    "nome": "Farmácia Drogamais",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.7,
+    "ang": -0.34
+   },
+   {
+    "nome": "Mercearia Estoril",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.3,
+    "ang": -1.49
+   },
+   {
+    "nome": "Supersul",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.5,
+    "ang": 1.89
+   },
+   {
+    "nome": "Bakoffe Padaria e Cafeteria",
+    "categoria": "Padaria",
+    "tipo": "compras",
+    "km": 0.7,
+    "ang": 0.23
+   },
+   {
+    "nome": "Restaurante Souza Naves",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 0.4,
+    "ang": 0.34
+   },
+   {
+    "nome": "Praça Jacob Casagrande",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.6,
+    "ang": 1.82
+   },
+   {
+    "nome": "Pizza House - Casa D'Itália Pizzaria",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 0.6,
+    "ang": 0.07
+   },
+   {
+    "nome": "Auto Posto Souza Naves",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 0.3,
+    "ang": 0
+   },
+   {
+    "nome": "Auto Posto San Domingo",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 0.8,
+    "ang": -0.42
+   },
+   {
+    "nome": "Auto Posto Zapa",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 0.8,
+    "ang": 1.38
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 0.5,
+    "ang": 1.97
    }
   ]
  },
@@ -14468,6 +17395,7 @@
    }
   ]
  },
+ "Rodovia|Sertanópolis|PR": null,
  "Royal Boulevard Residence & Resort|Ibiporã|PR": {
   "sobre": "Royal Boulevard Residence & Resort, em Ibiporã/PR. Num raio de 1,5 km há 9 escolas, 29 farmácias e clínicas, 17 mercados e padarias e 21 opções de lazer e alimentação. Distâncias medidas a partir do centro de Ibiporã.",
   "centro": {
@@ -14953,6 +17881,92 @@
   ]
  },
  "Santa Luzia|Ibiporã|PR": null,
+ "Santa Paula|Ibiporã|PR": {
+  "sobre": "Santa Paula, em Ibiporã/PR. Num raio de 1,5 km há 6 escolas e 2 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.28985,
+   "lng": -51.07443,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "Escola Municipal Professora Vanildes Gonçalves Nalin E.I.E.F",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.2,
+    "ang": -1.5
+   },
+   {
+    "nome": "Colégio Estadual do Jardim San Rafael",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 1.1,
+    "ang": -1.4
+   },
+   {
+    "nome": "Escola Municipal Profª. Alice Roma Bott Schmitt",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 1.3,
+    "ang": -1.31
+   },
+   {
+    "nome": "Drogamais",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 2.2,
+    "ang": -0.85
+   },
+   {
+    "nome": "Cirurgia Plástica",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 2.3,
+    "ang": -1.04
+   },
+   {
+    "nome": "Super Muffato",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 2.2,
+    "ang": -0.87
+   },
+   {
+    "nome": "Associação Cultural e Esportiva de Ibiporã (Acei)",
+    "categoria": "Centro esportivo",
+    "tipo": "lazer",
+    "km": 0.3,
+    "ang": -0.39
+   },
+   {
+    "nome": "Praça Jardim San Rafael",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 1.3,
+    "ang": -1.62
+   },
+   {
+    "nome": "Ginásio de Esportes Hélio Silva",
+    "categoria": "Centro esportivo",
+    "tipo": "lazer",
+    "km": 2.2,
+    "ang": -0.38
+   },
+   {
+    "nome": "Auto Posto Castelo Branco",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 2.1,
+    "ang": -0.82
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 0.4,
+    "ang": -2.32
+   }
+  ]
+ },
  "Santa Rita 3|Londrina|PR": {
   "sobre": "Santa Rita 3, em Londrina/PR. Num raio de 1,5 km há 9 escolas, 7 farmácias e clínicas, 7 mercados e padarias e 7 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
   "centro": {
@@ -17610,6 +20624,127 @@
    }
   ]
  },
+ "Vila Larsen 1|Londrina|PR": {
+  "sobre": "Vila Larsen 1, em Londrina/PR. Num raio de 1,5 km há 9 escolas, 22 farmácias e clínicas, 18 mercados e padarias e 25 opções de lazer e alimentação. Distâncias medidas a partir do centro de Londrina.",
+  "centro": {
+   "lat": -23.31129,
+   "lng": -51.1595,
+   "base": "cidade"
+  },
+  "proximidades": [
+   {
+    "nome": "CINATEC Centro Iintegrado de  Aperfeiçoamento Técnico",
+    "categoria": "Faculdade",
+    "tipo": "educacao",
+    "km": 0.5,
+    "ang": -1.59
+   },
+   {
+    "nome": "Sesc Londrina",
+    "categoria": "Universidade",
+    "tipo": "educacao",
+    "km": 0.7,
+    "ang": -2.49
+   },
+   {
+    "nome": "SENAI Londrina",
+    "categoria": "Universidade",
+    "tipo": "educacao",
+    "km": 0.8,
+    "ang": -1.58
+   },
+   {
+    "nome": "Farmácias Vale Verde",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.5,
+    "ang": -2.12
+   },
+   {
+    "nome": "Nissei",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.5,
+    "ang": 1.2
+   },
+   {
+    "nome": "Pronto Atendimento Infantil - PAI",
+    "categoria": "Hospital",
+    "tipo": "saude",
+    "km": 0.5,
+    "ang": -0.72
+   },
+   {
+    "nome": "Shopping Royal Plaza",
+    "categoria": "Shopping",
+    "tipo": "compras",
+    "km": 0.3,
+    "ang": 0.08
+   },
+   {
+    "nome": "Tower Shopping",
+    "categoria": "Shopping",
+    "tipo": "compras",
+    "km": 0.3,
+    "ang": 0.4
+   },
+   {
+    "nome": "Camelódromo de Londrina",
+    "categoria": "Shopping",
+    "tipo": "compras",
+    "km": 0.4,
+    "ang": -0.38
+   },
+   {
+    "nome": "Praça Tomi Nakagawara",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.4,
+    "ang": -0.94
+   },
+   {
+    "nome": "Body by Brazil",
+    "categoria": "Centro esportivo",
+    "tipo": "lazer",
+    "km": 0.4,
+    "ang": 2.27
+   },
+   {
+    "nome": "Restaurante Popular Leonel Brizola",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 0.4,
+    "ang": -2.15
+   },
+   {
+    "nome": "Caixa Econômica Federal",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.1,
+    "ang": 0.58
+   },
+   {
+    "nome": "Bradesco",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.2,
+    "ang": 0.2
+   },
+   {
+    "nome": "Sicoob",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 0.2,
+    "ang": 0.3
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 0.3,
+    "ang": 2.24
+   }
+  ]
+ },
  "Vila Martins|Ibiporã|PR": {
   "sobre": "Vila Martins, em Ibiporã/PR. Num raio de 1,5 km há 9 escolas, 30 farmácias e clínicas, 15 mercados e padarias e 18 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
   "centro": {
@@ -18454,6 +21589,340 @@
     "tipo": "transporte",
     "km": 0.3,
     "ang": -1.99
+   }
+  ]
+ },
+ "Vitória|Londrina|PR": {
+  "sobre": "Vitória, em Londrina/PR. Num raio de 1,5 km há 6 escolas, 2 farmácias e clínicas e 1 opção de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.38603,
+   "lng": -51.12295,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "Centro Municipal de Educação Infantil Pastor Francisco Seixas",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.4,
+    "ang": -2.26
+   },
+   {
+    "nome": "Colégio Estadual Cívico-Militar Thiago Terra",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.5,
+    "ang": -2.29
+   },
+   {
+    "nome": "Escola Municipal Professora Tereza Canhadas Bertan",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.7,
+    "ang": 2.94
+   },
+   {
+    "nome": "Unidade Básica de Saúde Orlando Cestari",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 0.7,
+    "ang": 3.06
+   },
+   {
+    "nome": "Unidade Básica de Saúde João Turetta",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 1.5,
+    "ang": 2.95
+   },
+   {
+    "nome": "Unidade Básica de Saúde W. K. Kellogg",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 1.8,
+    "ang": -2.32
+   },
+   {
+    "nome": "Supermercados Superhora",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 1.8,
+    "ang": -2.28
+   },
+   {
+    "nome": "Parque",
+    "tipo": "lazer",
+    "km": 1.3,
+    "ang": -2.81
+   },
+   {
+    "nome": "The Yellow Deli",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 1.7,
+    "ang": -0.45
+   },
+   {
+    "nome": "Sabo Sul Restaurante",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 1.9,
+    "ang": -2.25
+   },
+   {
+    "nome": "Posto Ouro Branco",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 2.5,
+    "ang": -2.33
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 0.7,
+    "ang": 3.08
+   }
+  ]
+ },
+ "Vivendas Do Arvoredo|Londrina|PR": {
+  "sobre": "Vivendas Do Arvoredo, em Londrina/PR. Num raio de 1,5 km há 2 escolas, 7 farmácias e clínicas, 4 mercados e padarias e 4 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.35228,
+   "lng": -51.17958,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "Universidade Positivo",
+    "categoria": "Universidade",
+    "tipo": "educacao",
+    "km": 0.6,
+    "ang": -1.11
+   },
+   {
+    "nome": "Unopar - Unidade Catuaí",
+    "categoria": "Universidade",
+    "tipo": "educacao",
+    "km": 0.9,
+    "ang": -1.65
+   },
+   {
+    "nome": "Faculdade Teológica Sul Americana",
+    "categoria": "Universidade",
+    "tipo": "educacao",
+    "km": 2,
+    "ang": -1.98
+   },
+   {
+    "nome": "Droga Raia",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.5,
+    "ang": 3.08
+   },
+   {
+    "nome": "Farmácia São João",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 1.2,
+    "ang": -0.6
+   },
+   {
+    "nome": "Hospital Unimed Londrina",
+    "categoria": "Hospital",
+    "tipo": "saude",
+    "km": 1.3,
+    "ang": 0.31
+   },
+   {
+    "nome": "Shopping Catuaí",
+    "categoria": "Shopping",
+    "tipo": "compras",
+    "km": 1.3,
+    "ang": -2.05
+   },
+   {
+    "nome": "Carrefour",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 1.4,
+    "ang": -2.09
+   },
+   {
+    "nome": "Padaria Santa Ana",
+    "categoria": "Padaria",
+    "tipo": "compras",
+    "km": 1.4,
+    "ang": -2.28
+   },
+   {
+    "nome": "Alphaville Londrina Clube",
+    "categoria": "Centro esportivo",
+    "tipo": "lazer",
+    "km": 0.7,
+    "ang": -2.5
+   },
+   {
+    "nome": "Área de Lazer - Alphaville Londrina 2",
+    "categoria": "Centro esportivo",
+    "tipo": "lazer",
+    "km": 1,
+    "ang": 2.66
+   },
+   {
+    "nome": "Outback Steakhouse",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 1,
+    "ang": -1.91
+   },
+   {
+    "nome": "Shell",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 1,
+    "ang": -0.65
+   },
+   {
+    "nome": "Agência dos Correios Catuaí",
+    "categoria": "Correios",
+    "tipo": "servicos",
+    "km": 1.4,
+    "ang": -2.06
+   },
+   {
+    "nome": "Caixa Econômica Federal",
+    "categoria": "Banco",
+    "tipo": "servicos",
+    "km": 2.3,
+    "ang": -1.03
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 0.7,
+    "ang": -1.05
+   }
+  ]
+ },
+ "Vivi Xavier|Londrina|PR": {
+  "sobre": "Vivi Xavier, em Londrina/PR. Num raio de 1,5 km há 3 escolas, 8 farmácias e clínicas, 9 mercados e padarias e 6 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+  "centro": {
+   "lat": -23.2559,
+   "lng": -51.16991,
+   "base": "bairro"
+  },
+  "proximidades": [
+   {
+    "nome": "Escola Municipal Ignez Corso Andreazza",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.3,
+    "ang": 2.08
+   },
+   {
+    "nome": "Colégio Estadual Lúcia Barros Lisboa",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 0.6,
+    "ang": 0.72
+   },
+   {
+    "nome": "Escola Municipal Professora Jovita Kaiser",
+    "categoria": "Escola",
+    "tipo": "educacao",
+    "km": 1.1,
+    "ang": 1.63
+   },
+   {
+    "nome": "Farmácia do Roberto",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.3,
+    "ang": 0.9
+   },
+   {
+    "nome": "Unidade Básica de Saúde Doutor Justiniano Clímaco da Silva",
+    "categoria": "Clínica",
+    "tipo": "saude",
+    "km": 0.3,
+    "ang": 1.09
+   },
+   {
+    "nome": "Farmacias Nissei",
+    "categoria": "Farmácia",
+    "tipo": "saude",
+    "km": 0.6,
+    "ang": 1.87
+   },
+   {
+    "nome": "Em breve novo estabelecimento",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.3,
+    "ang": 0.88
+   },
+   {
+    "nome": "Padaria PoliPães",
+    "categoria": "Padaria",
+    "tipo": "compras",
+    "km": 0.6,
+    "ang": 1.54
+   },
+   {
+    "nome": "Supermercados Santarém",
+    "categoria": "Supermercado",
+    "tipo": "compras",
+    "km": 0.7,
+    "ang": 2.29
+   },
+   {
+    "nome": "Fish King",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 0.6,
+    "ang": 1.69
+   },
+   {
+    "nome": "Academia Pública - Praça",
+    "categoria": "Parque",
+    "tipo": "lazer",
+    "km": 0.7,
+    "ang": 1.02
+   },
+   {
+    "nome": "Mestre Brasileiro Costelaria",
+    "categoria": "Restaurante",
+    "tipo": "lazer",
+    "km": 0.7,
+    "ang": 1.69
+   },
+   {
+    "nome": "Posto Cincão",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 0.8,
+    "ang": 0.34
+   },
+   {
+    "nome": "Posto Ipiranga",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 0.8,
+    "ang": 2.29
+   },
+   {
+    "nome": "Auto Posto Leblon",
+    "categoria": "Posto de combustível",
+    "tipo": "servicos",
+    "km": 1.2,
+    "ang": 0.26
+   },
+   {
+    "nome": "Ponto de ônibus",
+    "tipo": "transporte",
+    "km": 0.2,
+    "ang": 1.38
    }
   ]
  },

@@ -53,14 +53,13 @@
   "caracteristicas": {
     "Imóvel": [
       "Churrasqueira",
-      "Maid bathroom",
+      "Banheiro de serviço",
       "Despensa",
       "Cozinha",
-      "Laundry room",
-      "Laundry room br",
-      "Cabinet bedroom",
-      "Cabinet bathroom",
-      "Cabinet kitchen"
+      "Lavanderia",
+      "Armários nos quartos",
+      "Armários nos banheiros",
+      "Armários na cozinha"
     ],
     "Condomínio": [
       "Elevador"

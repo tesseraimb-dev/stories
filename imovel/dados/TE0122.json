@@ -43,12 +43,11 @@
   "caracteristicas": {
     "Imóvel": [
       "Condomínio fechado",
-      "Exchange",
       "Alarme",
-      "Sewer",
-      "Electric gate",
-      "Water",
-      "Electric energy"
+      "Rede de esgoto",
+      "Portão eletrônico",
+      "Água encanada",
+      "Energia elétrica"
     ],
     "Condomínio": []
   },

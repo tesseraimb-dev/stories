@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-08-10",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": null,
@@ -49,9 +50,7 @@
   ],
   "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia. Para mais informações, entre em contato. Entre em contato conosco para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!",
   "caracteristicas": {
-    "Imóvel": [
-      "Featured"
-    ],
+    "Imóvel": [],
     "Condomínio": []
   },
   "fotos": [
@@ -85,5 +84,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Vivi Xavier, em Londrina/PR. Num raio de 1,5 km há 3 escolas, 8 farmácias e clínicas, 9 mercados e padarias e 6 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.2559,
+      "lng": -51.16991,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Municipal Ignez Corso Andreazza",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": 2.08
+      },
+      {
+        "nome": "Colégio Estadual Lúcia Barros Lisboa",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": 0.72
+      },
+      {
+        "nome": "Escola Municipal Professora Jovita Kaiser",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.1,
+        "ang": 1.63
+      },
+      {
+        "nome": "Farmácia do Roberto",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": 0.9
+      },
+      {
+        "nome": "Unidade Básica de Saúde Doutor Justiniano Clímaco da Silva",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": 1.09
+      },
+      {
+        "nome": "Farmacias Nissei",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": 1.87
+      },
+      {
+        "nome": "Em breve novo estabelecimento",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 0.88
+      },
+      {
+        "nome": "Padaria PoliPães",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.6,
+        "ang": 1.54
+      },
+      {
+        "nome": "Supermercados Santarém",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": 2.29
+      },
+      {
+        "nome": "Fish King",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": 1.69
+      },
+      {
+        "nome": "Academia Pública - Praça",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.7,
+        "ang": 1.02
+      },
+      {
+        "nome": "Mestre Brasileiro Costelaria",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.7,
+        "ang": 1.69
+      },
+      {
+        "nome": "Posto Cincão",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.8,
+        "ang": 0.34
+      },
+      {
+        "nome": "Posto Ipiranga",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.8,
+        "ang": 2.29
+      },
+      {
+        "nome": "Auto Posto Leblon",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.2,
+        "ang": 0.26
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.2,
+        "ang": 1.38
+      }
+    ]
+  }
 }

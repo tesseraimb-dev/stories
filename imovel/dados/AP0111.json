@@ -52,15 +52,14 @@
   "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato para mais informações e agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
   "caracteristicas": {
     "Imóvel": [
-      "Income",
+      "Imóvel com renda",
       "Churrasqueira",
-      "Interphone",
-      "Electric gate",
+      "Interfone",
+      "Portão eletrônico",
       "Cozinha",
-      "Laundry room",
-      "Laundry room br",
-      "Cabinet bedroom",
-      "Cabinet kitchen"
+      "Lavanderia",
+      "Armários nos quartos",
+      "Armários na cozinha"
     ],
     "Condomínio": [
       "Elevador"

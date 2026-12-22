@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-08-26",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": null,
@@ -63,8 +64,8 @@
   "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
   "caracteristicas": {
     "Imóvel": [
-      "Breakfast nook",
-      "Cabinet kitchen",
+      "Copa",
+      "Armários na cozinha",
       "Porcelanato"
     ],
     "Condomínio": []
@@ -215,5 +216,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Andrade, em Londrina/PR. Num raio de 1,5 km há 10 escolas, 10 farmácias e clínicas, 7 mercados e padarias e 16 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.32601,
+      "lng": -51.17722,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Universitário",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": -0.48
+      },
+      {
+        "nome": "Escola Municipal Norman Prochet",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": 0.71
+      },
+      {
+        "nome": "Maxi Global School",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1,
+        "ang": -1.59
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": 1.67
+      },
+      {
+        "nome": "Hospital Araucária de Londrina",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.7,
+        "ang": -2.53
+      },
+      {
+        "nome": "Unidade Básica de Saúde Pastor Ivo Luiz de Souza",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.7,
+        "ang": 0.84
+      },
+      {
+        "nome": "Aurora Shopping Londrina",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 1.78
+      },
+      {
+        "nome": "Angeloni",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.4,
+        "ang": 0.93
+      },
+      {
+        "nome": "Panetteria Palhano",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.8,
+        "ang": 1.66
+      },
+      {
+        "nome": "Café Mojo",
+        "categoria": "Café",
+        "tipo": "lazer",
+        "km": 0.2,
+        "ang": 1.72
+      },
+      {
+        "nome": "Praça Prefeito Goichi",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": -0.55
+      },
+      {
+        "nome": "Praça Landulfo Mendes de Souza",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": -1.05
+      },
+      {
+        "nome": "Auto Posto Ecos",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1,
+        "ang": -0.34
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 1.3,
+        "ang": 0.81
+      },
+      {
+        "nome": "Bradesco",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 1.5,
+        "ang": -0.7
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.7,
+        "ang": 1.59
+      }
+    ]
+  }
 }

@@ -60,17 +60,16 @@
   "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
   "caracteristicas": {
     "Imóvel": [
-      "Income",
-      "Water",
+      "Imóvel com renda",
+      "Água encanada",
       "Despensa",
       "Cozinha",
-      "Laundry room",
-      "Laundry room br",
-      "Backyard",
-      "Halfbath",
-      "Cabinet bedroom",
-      "Cabinet closet",
-      "Cabinet bathroom"
+      "Lavanderia",
+      "Quintal",
+      "Lavabo",
+      "Armários nos quartos",
+      "Armários no closet",
+      "Armários nos banheiros"
     ],
     "Condomínio": []
   },

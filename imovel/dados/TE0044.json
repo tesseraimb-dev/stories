@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-06-23",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 1300000,
@@ -106,5 +107,29 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Esperança, em Ibiporã/PR. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.20771,
+      "lng": -51.05155,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Concórdia Country Club",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 1.7,
+        "ang": 1.67
+      },
+      {
+        "nome": "Arena Premium",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 2.1,
+        "ang": 1.52
+      }
+    ]
+  }
 }

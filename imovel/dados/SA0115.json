@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-08-26",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": null,
@@ -101,5 +102,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Vila Larsen 1, em Londrina/PR. Num raio de 1,5 km há 9 escolas, 22 farmácias e clínicas, 18 mercados e padarias e 25 opções de lazer e alimentação. Distâncias medidas a partir do centro de Londrina.",
+    "centro": {
+      "lat": -23.31129,
+      "lng": -51.1595,
+      "base": "cidade"
+    },
+    "proximidades": [
+      {
+        "nome": "CINATEC Centro Iintegrado de  Aperfeiçoamento Técnico",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": -1.59
+      },
+      {
+        "nome": "Sesc Londrina",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": -2.49
+      },
+      {
+        "nome": "SENAI Londrina",
+        "categoria": "Universidade",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": -1.58
+      },
+      {
+        "nome": "Farmácias Vale Verde",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": -2.12
+      },
+      {
+        "nome": "Nissei",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": 1.2
+      },
+      {
+        "nome": "Pronto Atendimento Infantil - PAI",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": -0.72
+      },
+      {
+        "nome": "Shopping Royal Plaza",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 0.08
+      },
+      {
+        "nome": "Tower Shopping",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 0.4
+      },
+      {
+        "nome": "Camelódromo de Londrina",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.4,
+        "ang": -0.38
+      },
+      {
+        "nome": "Praça Tomi Nakagawara",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": -0.94
+      },
+      {
+        "nome": "Body by Brazil",
+        "categoria": "Centro esportivo",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": 2.27
+      },
+      {
+        "nome": "Restaurante Popular Leonel Brizola",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": -2.15
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.1,
+        "ang": 0.58
+      },
+      {
+        "nome": "Bradesco",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.2,
+        "ang": 0.2
+      },
+      {
+        "nome": "Sicoob",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.2,
+        "ang": 0.3
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.3,
+        "ang": 2.24
+      }
+    ]
+  }
 }

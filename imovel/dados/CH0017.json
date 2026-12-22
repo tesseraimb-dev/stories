@@ -48,15 +48,15 @@
   "caracteristicas": {
     "Imóvel": [
       "Piscina",
-      "Sewer",
-      "Water",
-      "Electric energy",
-      "Fruit growing",
-      "Main house",
-      "Internal road",
-      "Shed",
-      "Orchard",
-      "Local reservation"
+      "Rede de esgoto",
+      "Água encanada",
+      "Energia elétrica",
+      "Fruticultura",
+      "Casa sede",
+      "Estradas internas",
+      "Galpão",
+      "Pomar",
+      "Reserva legal"
     ],
     "Condomínio": []
   },
