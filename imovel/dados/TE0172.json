@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-09-24",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 420000,
@@ -68,5 +69,21 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Ecovillas do Lago, em Sertanópolis/PR. Num raio de 1,5 km há 1 opção de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.13185,
+      "lng": -51.1602,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Restaurante",
+        "tipo": "lazer",
+        "km": 1.2,
+        "ang": 0.97
+      }
+    ]
+  }
 }

@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-10-14",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 1500000,
@@ -68,5 +69,43 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Ilha do Sol , em Primeiro de Maio/PR. Num raio de 1,5 km há 2 escolas e 1 opção de lazer e alimentação. Distâncias medidas a partir do centro de Primeiro de Maio.",
+    "centro": {
+      "lat": -22.85171,
+      "lng": -51.02925,
+      "base": "cidade"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Municipal Cecília Meireles",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.2,
+        "ang": 0.36
+      },
+      {
+        "nome": "Colégio Estadual Marechal Castelo Branco",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": -0.51
+      },
+      {
+        "nome": "Praça Matriz",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.2,
+        "ang": 0
+      },
+      {
+        "nome": "Auto Posto Ipiranga - Posto Moreirão",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.2,
+        "ang": 2.35
+      }
+    ]
+  }
 }

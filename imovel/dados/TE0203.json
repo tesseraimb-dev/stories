@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-11-10",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 699000,
@@ -111,5 +112,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Residencial Maanaim, em Londrina/PR. Num raio de 1,5 km há 13 escolas, 23 farmácias e clínicas, 18 mercados e padarias e 28 opções de lazer e alimentação. Distâncias medidas a partir do centro de Londrina.",
+    "centro": {
+      "lat": -23.31129,
+      "lng": -51.1595,
+      "base": "cidade"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Mãe de Deus",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": 1.59
+      },
+      {
+        "nome": "Centro Municipal de Educação Infantil Valéria Veronesi",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": -1.24
+      },
+      {
+        "nome": "CINATEC Centro Iintegrado de  Aperfeiçoamento Técnico",
+        "categoria": "Faculdade",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": -1.59
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": 1.16
+      },
+      {
+        "nome": "Vale Verde",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": -2.99
+      },
+      {
+        "nome": "Nissei",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": 1.2
+      },
+      {
+        "nome": "Shopping Royal Plaza",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 0.08
+      },
+      {
+        "nome": "Tower Shopping",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": 0.4
+      },
+      {
+        "nome": "Camelódromo de Londrina",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.4,
+        "ang": -0.38
+      },
+      {
+        "nome": "Praça Rocha Pombo",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.2,
+        "ang": -1.62
+      },
+      {
+        "nome": "Praça Sete de Setembro",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 2.33
+      },
+      {
+        "nome": "Kiberama",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": -0.27
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.1,
+        "ang": 0.58
+      },
+      {
+        "nome": "Bradesco",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.2,
+        "ang": 0.2
+      },
+      {
+        "nome": "Sicoob",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.2,
+        "ang": 0.3
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.2,
+        "ang": 0.06
+      }
+    ]
+  }
 }

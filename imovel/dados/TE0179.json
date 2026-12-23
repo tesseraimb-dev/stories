@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-09-28",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 1499000,
@@ -83,5 +84,125 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Gleba Fazenda Palhano, em Cambé/PR. Num raio de 1,5 km há 10 escolas, 8 farmácias e clínicas, 7 mercados e padarias e 15 opções de lazer e alimentação. Distâncias medidas a partir do centro de Cambé.",
+    "centro": {
+      "lat": -23.2782,
+      "lng": -51.27796,
+      "base": "cidade"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Olavo Bilac",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.1,
+        "ang": -1.87
+      },
+      {
+        "nome": "Colégio Estadual Cívico-Militar Érico Veríssimo",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": -2.63
+      },
+      {
+        "nome": "Instituto Nossa Senhora Auxiliadora",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.9,
+        "ang": 2.31
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": 2.32
+      },
+      {
+        "nome": "Hospital São Francisco Instituto Vida",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": 1.85
+      },
+      {
+        "nome": "Panvel",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.4,
+        "ang": 2.44
+      },
+      {
+        "nome": "Pop Shop",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": -2.73
+      },
+      {
+        "nome": "Supermercado Super Golf",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.7,
+        "ang": 1.73
+      },
+      {
+        "nome": "Super Golff",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.8,
+        "ang": -2.75
+      },
+      {
+        "nome": "Master Pizzas e Lanches",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": 2.54
+      },
+      {
+        "nome": "Praça Santo Antônio",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": 2.68
+      },
+      {
+        "nome": "Academia ao ar livre da Rua Curitiba",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": -0.91
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.1,
+        "ang": -2.47
+      },
+      {
+        "nome": "Ipiranga",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.6,
+        "ang": -0.27
+      },
+      {
+        "nome": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1,
+        "ang": -0.02
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 1.1,
+        "ang": 0.05
+      }
+    ]
+  }
 }

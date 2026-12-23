@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-09-28",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 1599000,
@@ -88,5 +89,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Dom Pedro I, em Londrina/PR. Num raio de 1,5 km há 9 escolas, 7 farmácias e clínicas, 9 mercados e padarias e 10 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.30102,
+      "lng": -51.17834,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Sagrada Família",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": -1.63
+      },
+      {
+        "nome": "Escola Municipal Carlos Dietz",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": 0.36
+      },
+      {
+        "nome": "CEI Haydee Colli Monteiro",
+        "categoria": "Escola de educação infantil",
+        "tipo": "educacao",
+        "km": 0.8,
+        "ang": -2.41
+      },
+      {
+        "nome": "UPA Centro-Oeste (FECHADA)",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": -1.47
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.6,
+        "ang": 0.19
+      },
+      {
+        "nome": "Unidade Básica de Saúde Municipal  Doutor Anísio Figueiredo",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": -1.82
+      },
+      {
+        "nome": "Atacadão",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.2,
+        "ang": 0.56
+      },
+      {
+        "nome": "Mercado Dom Bosco",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.8,
+        "ang": 1.65
+      },
+      {
+        "nome": "Super Muffato Quintino",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.8,
+        "ang": 0.45
+      },
+      {
+        "nome": "Praça Dom Pedro I",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": 0
+      },
+      {
+        "nome": "Praça Raimundo Correia",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": -1.95
+      },
+      {
+        "nome": "Praça Gomes de Souza",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": -0.68
+      },
+      {
+        "nome": "Sicredi",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.1,
+        "ang": 2.22
+      },
+      {
+        "nome": "Ipiranga",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.4,
+        "ang": 1.74
+      },
+      {
+        "nome": "Posto Shangri-lá",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.5,
+        "ang": 0.16
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 2,
+        "ang": 0.43
+      }
+    ]
+  }
 }

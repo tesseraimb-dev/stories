@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-12-14",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 520000,
@@ -77,5 +78,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Champagnat, em Londrina/PR. Num raio de 1,5 km há 7 escolas, 9 farmácias e clínicas, 9 mercados e padarias e 15 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.30853,
+      "lng": -51.18766,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Municipal  Corveta Camaquã",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": -2.42
+      },
+      {
+        "nome": "Colégio Estadual Doutor Gabriel Carneiro Martins",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.6,
+        "ang": -0.91
+      },
+      {
+        "nome": "Escola Municipal Melvin Jones",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": 1.22
+      },
+      {
+        "nome": "Unidade Básica de Saúde Municipal Carlos Augusto Mungo Genez",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.7,
+        "ang": 3
+      },
+      {
+        "nome": "Unidade Básica de Saúde Municipal Doutor Carlos da Costa Branco",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.8,
+        "ang": -1.63
+      },
+      {
+        "nome": "Nissei",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 1.1,
+        "ang": -0.92
+      },
+      {
+        "nome": "Padoka Panificadora e Confeitaria",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": -0.66
+      },
+      {
+        "nome": "Almeida Supermercados",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.8,
+        "ang": -1.8
+      },
+      {
+        "nome": "Shopping Com-Tour",
+        "categoria": "Shopping",
+        "tipo": "compras",
+        "km": 0.8,
+        "ang": -1.39
+      },
+      {
+        "nome": "Praça do Maçon",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.2,
+        "ang": 1.96
+      },
+      {
+        "nome": "Restaurante Cozinha Paraense",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.4,
+        "ang": -2.57
+      },
+      {
+        "nome": "Piatto D'oro",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.9,
+        "ang": 0.06
+      },
+      {
+        "nome": "Itaú",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.9,
+        "ang": -1.17
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.9,
+        "ang": -1.63
+      },
+      {
+        "nome": "Bradesco",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.9,
+        "ang": -1.27
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 1.1,
+        "ang": -0.64
+      }
+    ]
+  }
 }

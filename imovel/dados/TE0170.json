@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-09-28",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 3700000,
@@ -66,5 +67,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Conjunto Vivi Xavier, em Londrina/PR. Num raio de 1,5 km há 6 escolas, 7 farmácias e clínicas, 9 mercados e padarias e 4 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.26039,
+      "lng": -51.16908,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Municipal Ignez Corso Andreazza",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": -2.25
+      },
+      {
+        "nome": "Colégio Estadual Lúcia Barros Lisboa",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": -0.19
+      },
+      {
+        "nome": "ESCOLA MUNICIPAL MARISA ARRUDA DOS SANTOS",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 1.2,
+        "ang": 1.67
+      },
+      {
+        "nome": "Farmacias Nissei",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": 2.73
+      },
+      {
+        "nome": "Unidade Básica de Saúde Doutor Justiniano Clímaco da Silva",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": -1.41
+      },
+      {
+        "nome": "Droga Raia",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": 3.05
+      },
+      {
+        "nome": "Padaria PoliPães",
+        "categoria": "Padaria",
+        "tipo": "compras",
+        "km": 0.1,
+        "ang": 2.37
+      },
+      {
+        "nome": "Em breve novo estabelecimento",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.3,
+        "ang": -1.11
+      },
+      {
+        "nome": "Supermercados Santarém",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.5,
+        "ang": 3.12
+      },
+      {
+        "nome": "Fish King",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.2,
+        "ang": 2.55
+      },
+      {
+        "nome": "Mestre Brasileiro Costelaria",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.2,
+        "ang": 2.4
+      },
+      {
+        "nome": "Praça Maria Massarutti de Oliveira",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 1.4,
+        "ang": 0.14
+      },
+      {
+        "nome": "Posto Ipiranga",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.6,
+        "ang": 2.98
+      },
+      {
+        "nome": "Posto Cincão",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.7,
+        "ang": -0.38
+      },
+      {
+        "nome": "Auto Posto Leblon",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.1,
+        "ang": -0.16
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.3,
+        "ang": -1.72
+      }
+    ]
+  }
 }

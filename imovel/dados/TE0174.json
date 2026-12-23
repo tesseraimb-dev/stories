@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-09-28",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 138000,
@@ -77,5 +78,126 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Jardim Monte Verde I, em Ibiporã/PR. Num raio de 1,5 km há 5 escolas, 23 farmácias e clínicas, 12 mercados e padarias e 9 opções de lazer e alimentação. Distâncias medidas a partir do centro do bairro.",
+    "centro": {
+      "lat": -23.26673,
+      "lng": -51.06135,
+      "base": "bairro"
+    },
+    "proximidades": [
+      {
+        "nome": "Escola Rotary Club, E M-EF",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.4,
+        "ang": 0.76
+      },
+      {
+        "nome": "Colégio Santa Marta",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.5,
+        "ang": 2.2
+      },
+      {
+        "nome": "Colégio Ética",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.7,
+        "ang": -1.59
+      },
+      {
+        "nome": "UPA 24 horas",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.5,
+        "ang": -0.87
+      },
+      {
+        "nome": "Pronto Socorro (Hospital Cristo Rei)",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.7,
+        "ang": 0.47
+      },
+      {
+        "nome": "Cirurgia Plástica",
+        "categoria": "Clínica",
+        "tipo": "saude",
+        "km": 0.7,
+        "ang": 1.85
+      },
+      {
+        "nome": "Supersul",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.5,
+        "ang": 1.15
+      },
+      {
+        "nome": "Mercearia Estoril",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.5,
+        "ang": -0.66
+      },
+      {
+        "nome": "Super Muffato",
+        "categoria": "Supermercado",
+        "tipo": "compras",
+        "km": 0.9,
+        "ang": 1.45
+      },
+      {
+        "nome": "Praça Jacob Casagrande",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": 1.14
+      },
+      {
+        "nome": "Restaurante Souza Naves",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.8,
+        "ang": 0.17
+      },
+      {
+        "nome": "Bentô Sushi",
+        "categoria": "Restaurante",
+        "tipo": "lazer",
+        "km": 0.8,
+        "ang": 0.65
+      },
+      {
+        "nome": "Auto Posto Souza Naves",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 0.7,
+        "ang": -0.02
+      },
+      {
+        "nome": "Auto Posto Castelo Branco",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1,
+        "ang": 1.46
+      },
+      {
+        "nome": "Auto Posto Zapa",
+        "categoria": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1,
+        "ang": 0.98
+      },
+      {
+        "nome": "Ponto de ônibus",
+        "tipo": "transporte",
+        "km": 0.5,
+        "ang": 1.17
+      }
+    ]
+  }
 }

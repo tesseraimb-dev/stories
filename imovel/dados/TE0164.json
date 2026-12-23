@@ -14,7 +14,8 @@
   },
   "atualizadoEm": "2026-10-08",
   "fontes": {
-    "imovel": "Site Téssera"
+    "imovel": "Site Téssera",
+    "regiao": "OpenStreetMap"
   },
   "valores": {
     "venda": 725000,
@@ -73,5 +74,77 @@
     "telefone": "(43) 99987-7766",
     "whatsapp": "5543999877766"
   },
-  "fotosRemotas": true
+  "fotosRemotas": true,
+  "regiao": {
+    "sobre": "Ecovilas do Lago, em Sertanópolis/PR. Num raio de 1,5 km há 1 escola, 2 farmácias e clínicas e 12 opções de lazer e alimentação. Distâncias medidas a partir do centro de Sertanópolis.",
+    "centro": {
+      "lat": -23.06004,
+      "lng": -51.03735,
+      "base": "cidade"
+    },
+    "proximidades": [
+      {
+        "nome": "Colégio Estadual Machado de Assis",
+        "categoria": "Escola",
+        "tipo": "educacao",
+        "km": 0.3,
+        "ang": -1.59
+      },
+      {
+        "nome": "Farmácia São João",
+        "categoria": "Farmácia",
+        "tipo": "saude",
+        "km": 0.2,
+        "ang": -2.96
+      },
+      {
+        "nome": "Hospital São Lucas",
+        "categoria": "Hospital",
+        "tipo": "saude",
+        "km": 0.3,
+        "ang": -3.05
+      },
+      {
+        "nome": "Grupo Escolar - Escola Municipal Luiz Deliberador",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.1,
+        "ang": -1.55
+      },
+      {
+        "nome": "Estádio Municipal",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.3,
+        "ang": -0.75
+      },
+      {
+        "nome": "Ginásio de Esporte Amilton Texeira Martins (Teixeirão)",
+        "categoria": "Parque",
+        "tipo": "lazer",
+        "km": 0.6,
+        "ang": 3.03
+      },
+      {
+        "nome": "Caixa Econômica Federal",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.1,
+        "ang": -0.05
+      },
+      {
+        "nome": "Itaú",
+        "categoria": "Banco",
+        "tipo": "servicos",
+        "km": 0.1,
+        "ang": -2.7
+      },
+      {
+        "nome": "Posto de combustível",
+        "tipo": "servicos",
+        "km": 1.7,
+        "ang": -2.96
+      }
+    ]
+  }
 }
