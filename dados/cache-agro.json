@@ -44,16 +44,16 @@
     "praca": "média PR (21 praças)"
   },
   "soja__estado": {
-    "valor": 138.28571428571428,
-    "variacaoPct": -1.4214285714285713,
+    "valor": 139.85714285714286,
+    "variacaoPct": 0.3071428571428572,
     "data": "2026-12-23",
     "media": true,
     "uf": "PR",
     "n": 14,
-    "min": 135,
+    "min": 137,
     "max": 166,
     "valores": [
-      135,
+      137,
       140,
       145,
       166
@@ -78,17 +78,17 @@
     "praca": "média PR (14 praças)"
   },
   "trigo__estado": {
-    "valor": 83.07692307692308,
-    "variacaoPct": 1.8461538461538456,
+    "valor": 81.53846153846153,
+    "variacaoPct": 1.2461538461538462,
     "data": "2026-12-23",
     "media": true,
     "uf": "PR",
     "n": 13,
-    "min": 82,
-    "max": 84,
+    "min": 81,
+    "max": 82,
     "valores": [
-      82,
-      84
+      81,
+      82
     ],
     "praca": "média PR (13 praças)"
   },
