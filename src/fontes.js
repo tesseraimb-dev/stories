@@ -69,11 +69,7 @@ async function dolarGoogle() {
 
 export const dolar = () =>
   tentar('Dólar comercial', async () => {
-    try {
-      return await dolarGoogle();
-    } catch (e) {
-      console.warn(`    (Google Finance indisponível: ${e.message}; usando PTAX do Banco Central)`);
-    }
+    // Fonte oficial: PTAX do Banco Central (o Google Finance passou a bloquear acesso automático)
     const s = await get('https://api.bcb.gov.br/dados/serie/bcdata.sgs.1/dados/ultimos/20?formato=json');
     const fechamentos = s.map((d) => ({ data: dataBCB(d.data).slice(0, 10), valor: Number(d.valor) })); // BCB usa ponto decimal
     const hojeSP = new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' });

@@ -196,7 +196,7 @@ ${extras.length ? `<section class="band" style="padding-top:0"><div class="wrap"
     <p style="margin:0 0 10px">Agende sua visita com a Téssera.</p>
     <a class="tel" href="https://wa.me/55${esc(m.telefone.replace(/\D/g, ''))}">${esc(m.telefone)}</a>
     <div style="margin-top:6px;font-weight:600">${esc(m.instagram)}</div></div>
-  <div><small>Fontes: Fito App (boletim DERAL-PR/Integrada), Agrolink, Google Finance e Banco Central. Preços de referência do mercado físico; confirme com o comprador antes de negociar.</small>
+  <div><small>Fontes: Fito App (boletim DERAL-PR/Integrada), Agrolink e Banco Central (PTAX). Preços de referência do mercado físico; confirme com o comprador antes de negociar.</small>
     <small>Téssera Negócios Imobiliários · ${esc(m.creci)} · ${esc(m.cidade)}</small></div>
 </div></footer>
 
