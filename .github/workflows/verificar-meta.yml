@@ -1,0 +1,31 @@
+name: Verificar chaves da Meta (não posta nada)
+
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["src/verificar-meta.js", ".github/workflows/verificar-meta.yml"]
+
+permissions:
+  contents: read
+
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      META_TOKEN: ${{ secrets.META_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: 1 - Secrets cadastrados
+        run: node src/verificar-meta.js secrets
+      - name: 2 - Token valido
+        run: node src/verificar-meta.js token
+      - name: 3 - Conta do Instagram
+        run: node src/verificar-meta.js conta
+      - name: 4 - Permissao de publicar
+        run: node src/verificar-meta.js permissao
