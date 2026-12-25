@@ -33,22 +33,22 @@ const grupo = (g) => `<div class="painel grupo">
   ${g.itens.map(linha).join('')}</div>`;
 
 const CSS = `<style>
-.conteudo{top:290px;bottom:auto}
+.conteudo{top:270px;bottom:auto}
 .grupo{padding:4px 44px 6px;margin-top:20px}
 .g-tit{display:flex;justify-content:space-between;padding:22px 0 6px;font-size:22px;letter-spacing:.12em;text-transform:uppercase;color:var(--t3);font-weight:700}
-.lr{display:flex;justify-content:space-between;align-items:center;padding:15px 0;border-bottom:1.5px solid var(--linha)}
+.lr{display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1.5px solid var(--linha)}
 .lr:last-child{border-bottom:0}
 .lr-nome{font-size:31px;font-weight:700}
 .lr-un{font-size:21px;color:var(--t3);margin-top:3px;font-weight:500}
 .lr-dir{display:flex;align-items:baseline;gap:20px}
 .lr-var{font-size:23px;font-weight:600;min-width:140px;text-align:right}
-.lr-faixa{position:absolute;right:0;top:100%;white-space:nowrap;font-size:20px;font-weight:600;color:var(--t3);letter-spacing:0;margin-top:2px}
-.lr.base{padding-bottom:40px}
+.lr-faixa{position:absolute;right:0;top:100%;white-space:nowrap;font-size:18px;font-weight:600;color:var(--t3);letter-spacing:0;margin-top:0}
+.lr.base{padding-bottom:30px}
 .lr-num{position:relative;font-size:40px;font-weight:800;color:var(--creme);letter-spacing:-.02em;min-width:250px;text-align:right}
 .usd{display:flex;justify-content:space-between;align-items:center;padding:26px 44px;margin-top:30px;background:rgba(234,220,194,.10);border-color:rgba(234,220,194,.35)}
-.usd-rot{font-size:23px;letter-spacing:.12em;text-transform:uppercase;color:var(--t3);font-weight:700}
+.usd-rot{white-space:nowrap;font-size:22px;letter-spacing:.12em;text-transform:uppercase;color:var(--t3);font-weight:700}
 .usd-var{font-size:26px;font-weight:700;margin-top:8px}
-.usd-num{font-size:84px;font-weight:800;color:var(--creme);letter-spacing:-.03em}
+.usd-num{white-space:nowrap;font-size:84px;font-weight:800;color:var(--creme);letter-spacing:-.03em}
 .usd-num small{font-size:.42em}
 </style>`;
 
@@ -81,7 +81,7 @@ export function montarResumo(d, cfg, { hoje = new Date(), demo = false } = {}) {
     <h1 class="m">Dólar e agro hoje</h1>
     <div class="sub" style="font-size:30px;margin-top:14px">${legendaBoletim}</div>
     ${usd ? `<div class="painel usd">
-      <div><div class="usd-rot">Dólar comercial${usd.fonte.includes('Google') ? ` · ${new Date(usd.atualizadoEm).toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }).replace(',', ' ·')}` : usd.fonte.includes('PTAX') ? ` · PTAX ${usd.boletim ? usd.boletim + ' ' : ''}${dataCurta(usd.atualizadoEm)}` : ''}</div>
+      <div><div class="usd-rot">Dólar comercial${usd.fonte.includes('Google') ? ` · ${new Date(usd.atualizadoEm).toLocaleString('pt-BR', { timeZone: 'America/Sao_Paulo', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' }).replace(',', ' ·')}` : usd.fonte.includes('PTAX') ? ` · PTAX ${dataCurta(usd.atualizadoEm)}` : ''}</div>
         <div class="usd-var ${classe(usd.variacaoPct)}">${seta(usd.variacaoPct)} ${pct(usd.variacaoPct)} no dia</div></div>
       <div class="usd-num"><small>R$ </small>${brl(usd.venda, 3)}</div></div>` : ''}
     ${grupos.map(grupo).join('')}`;
