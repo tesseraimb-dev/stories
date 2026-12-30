@@ -32,7 +32,7 @@
   "novilha": {
     "valor": 386,
     "variacaoPct": -0.5,
-    "data": "2026-12-29",
+    "data": "2026-12-30",
     "media": true,
     "uf": "PR",
     "n": 21,
@@ -44,9 +44,9 @@
     "praca": "média PR (21 praças)"
   },
   "soja__estado": {
-    "valor": 139.14285714285714,
-    "variacaoPct": 0.5928571428571429,
-    "data": "2026-12-29",
+    "valor": 139.07142857142858,
+    "variacaoPct": 0.4928571428571429,
+    "data": "2026-12-30",
     "media": true,
     "uf": "PR",
     "n": 14,
@@ -55,15 +55,15 @@
     "valores": [
       136,
       140,
-      146,
+      145,
       166
     ],
     "praca": "média PR (14 praças)"
   },
   "milho__estado": {
-    "valor": 53.92857142857143,
-    "variacaoPct": -1.9428571428571426,
-    "data": "2026-12-29",
+    "valor": 54,
+    "variacaoPct": -1.7071428571428569,
+    "data": "2026-12-30",
     "media": true,
     "uf": "PR",
     "n": 14,
@@ -72,7 +72,7 @@
     "valores": [
       52,
       53,
-      60,
+      61,
       70
     ],
     "praca": "média PR (14 praças)"
@@ -80,7 +80,7 @@
   "trigo__estado": {
     "valor": 83.07692307692308,
     "variacaoPct": 1.8461538461538456,
-    "data": "2026-12-29",
+    "data": "2026-12-30",
     "media": true,
     "uf": "PR",
     "n": 13,
@@ -93,23 +93,23 @@
     "praca": "média PR (13 praças)"
   },
   "boi__estado": {
-    "valor": 396,
-    "variacaoPct": -0.5,
-    "data": "2026-12-29",
+    "valor": 398,
+    "variacaoPct": 0.5,
+    "data": "2026-12-30",
     "media": true,
     "uf": "PR",
     "n": 14,
-    "min": 396,
-    "max": 396,
+    "min": 398,
+    "max": 398,
     "valores": [
-      396
+      398
     ],
     "praca": "média PR (14 praças)"
   },
   "vaca__estado": {
     "valor": 366.5,
     "variacaoPct": 0.1,
-    "data": "2026-12-29",
+    "data": "2026-12-30",
     "media": true,
     "uf": "PR",
     "n": 14,
@@ -123,7 +123,7 @@
   "novilha__estado": {
     "valor": 386,
     "variacaoPct": -0.5,
-    "data": "2026-12-29",
+    "data": "2026-12-30",
     "media": true,
     "uf": "PR",
     "n": 21,
