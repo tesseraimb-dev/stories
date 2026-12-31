@@ -12,7 +12,7 @@
     "cidade": "Ibiporã",
     "uf": "PR"
   },
-  "atualizadoEm": "2026-11-24",
+  "atualizadoEm": "2026-12-30",
   "fontes": {
     "imovel": "Site Téssera",
     "regiao": "OpenStreetMap"
@@ -48,7 +48,6 @@
   "avisoDescricao": "Valores e disponibilidade do imóvel sujeito a alterações, sem consulta prévia, para mais informações, entre em contato. Entre em contato conosco hoje mesmo para mais informações ou para agendar uma visita com a TÉSSERA NEGÓCIOS IMOBILIÁRIOS!!!",
   "caracteristicas": {
     "Imóvel": [
-      "Imóvel com renda",
       "Porcelanato",
       "Piso laminado"
     ],
@@ -56,12 +55,12 @@
   },
   "fotos": [
     {
-      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2c26Yht2CoYzdALV+G+4HTawJWs3cyhoWG78bnkoI+C6Jv5fNbv7rsb0YvWQ3uSmYdrXN0-DWBVIuBLHxWxZtaaIH4OsT2FvnnCaqlcRUxe1DkpqkdLyGGDcMWs5k8o+ByOF+rUox+ycanfWBlmGLtHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1Y74N5A3g9gy+VGUY68jRe79duy7vKHr1m8-o7Sv5LX5eX5XuzX1NgagbHOOFP1naNnQ98FIxpTZ9hqGgGyQNqrO1EPmxiCimTQROpfZk5y8jACtE9U3V2+V5u0yX8H7CCmBtfRgXSybaq7WUdlQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
       "legenda": "Foto 1",
       "ambiente": "Fotos"
     },
     {
-      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu1Y74N5A3g9gy+VGUY68jRe79duy7vKHr1m8-o7Sv5LX5eX5XuzX1NgagbHOOFP1naNnQ98FIxpTZ9hqGgGyQNqrO1EPmxiCimTQROpfZk5y8jACtE9U3V2+V5u0yX8H7CCmBtfRgXSybaq7WUdlQPlLCdkx8QdQ8Bi1SUxy8h8d55m-oS7TO7S-K5+hxzlXFx5k9oa+Squ619jCLJU4Vr0lNm4L5VMZWe0S2-TJT-8+5wEDqv3JFhXchgzWgPAoc9j0QdtNmaICiFyRG7sYux-pxIWUhaCqa0mCN1FpoLub--S1O-unHK-1OV+kgY0Q143IEONWJI2jMjQVACQ6cGteuUbLu+-28RKnNm-UpApICFSQg9ottDNqMlpEq4gJoDHq1Z2uZhKAUsjamBYEbYevhC8jv-xYBw==.jpg",
+      "src": "https://img.kenlo.io/VWRCUkQ2Tnp3d1BJRDBJVe1szkhnWr9UfpZS9ftWwjXgr7v5Znen3XVcMHllDVRJJeIbi3YwVYEtu2c26Yht2CoYzdALV+G+4HTawJWs3cyhoWG78bnkoI+C6Jv5fNbv7rsb0YvWQ3uSmYdrXN0-DWBVIuBLHxWxZtaaIH4OsT2FvnnCaqlcRUxe1DkpqkdLyGGDcMWs5k8o+ByOF+rUox+ycanfWBlmGLtHR9o47l9MqBG1U1ByqR9Q9JG2ozrBZrT0PpW61WIYQklkpNCiTqzwi82OZ5htFvpqLHoC91cXWaoQmvqIQKNz8k8NqufBERmHlELVhPYgYMf+HIVXmaYGlg7cSOBO40jqx9bFhfatakuCN1c59+zK+-a2Ovr1Hfz1Ijzht5EC4o75P9pkDIenCmN6ACYlcn9Dsl2m7MTItH24MnTOoRxVQhyPicEnoDElJQVRr4QavnrtlYriLRLcH8uX0RZdbcivx31u9etST5Iw.jpg",
       "legenda": "Foto 2",
       "ambiente": "Fotos"
     },
